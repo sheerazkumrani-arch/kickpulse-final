@@ -7,6 +7,7 @@ updated: 2026-11-29
 author: "KickPulse Editorial Team"
 slug: charlotte-fc-chicago-fire-toklomati-urdu
 lang: ur
+translation: charlotte-fc-chicago-fire-toklomati-stoppage-time-winner
 category: MLS
 tags: ["MLS", "MLS Cup Playoffs", "Charlotte FC", "Chicago Fire", "Idan Toklomati"]
 keywords: ["چارلٹ ایف سی شکاگو فائر نتیجہ", "ٹوکلوماتی کا گول", "چارلٹ ایف سی سیمی فائنل", "لیوانڈوسکی پلے آف سے باہر", "charlotte fc chicago fire score", "chicago fire eliminated"]

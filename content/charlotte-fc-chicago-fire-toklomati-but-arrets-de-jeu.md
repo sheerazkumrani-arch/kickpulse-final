@@ -7,6 +7,7 @@ updated: 2026-11-29
 author: "KickPulse Editorial Team"
 slug: charlotte-fc-chicago-fire-toklomati-but-arrets-de-jeu
 lang: fr
+translation: charlotte-fc-chicago-fire-toklomati-stoppage-time-winner
 category: MLS
 tags: ["MLS", "Séries éliminatoires MLS", "Charlotte FC", "Chicago Fire", "Idan Toklomati"]
 keywords: ["charlotte fc chicago fire résultat", "but toklomati", "charlotte fc demi-finale de conférence", "lewandowski éliminé playoffs mls", "histoire charlotte fc", "chicago fire éliminé"]
