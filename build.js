@@ -335,15 +335,18 @@ const SEARCH = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stro
 // The old "Français" button is replaced by the small "FR" box (latest French articles) next to the search icon.
 const NAVCATS = 4;
 const frList = (n) => frArts.slice(0, n).map((a) => `<li><a href="/articles/${a.slug}/" lang="fr">${esc(a.title)}</a><small>${esc(fmtWhen(a.when, "fr"))}</small></li>`).join("");
-const LANGINFO = { fr: { name: "Français", url: "/fr/", pool: frArts }, es: { name: "Español", url: "/es/", pool: esArts }, ur: { name: "اردو", url: "/ur/", pool: urArts } };
+const LANGINFO = { en: { name: "English", url: "/", pool: arts }, fr: { name: "Français", url: "/fr/", pool: frArts }, es: { name: "Español", url: "/es/", pool: esArts }, ur: { name: "اردو", url: "/ur/", pool: urArts } };
 // Header language selector: same pill-button shape as the site's other nav controls (46px tall rounded box),
 // opens a drop-down panel below it using the SAME list styling as the sidebar boxes (.list), so it matches
-// the existing design instead of introducing a new widget style. On an article page that has a real
-// translation (ctx.alts, from that article's own "translation:" field) each language link goes straight to
-// THAT article's translated version; otherwise it falls back to the language's main section page (/fr/, /es/, /ur/).
+// the existing design instead of introducing a new widget style. Lists English plus every language that has
+// at least one article. On an article page that has a real translation (ctx.alts, from that article's own
+// "translation:" field) each language link goes straight to THAT article's translated version — English
+// points back to the English original the same way; otherwise it falls back to that language's main section
+// page (/, /fr/, /es/, /ur/). The current page's own language is skipped (no point linking to itself).
 const langDrop = (ctx) => {
   ctx = ctx || {};
-  const avail = Object.keys(LANGINFO).filter((k) => LANGINFO[k].pool.length);
+  const cur = ctx.lang || "en";
+  const avail = Object.keys(LANGINFO).filter((k) => k !== cur && (k === "en" || LANGINFO[k].pool.length));
   if (!avail.length) return "";
   const items = avail.map((k) => {
     const info = LANGINFO[k], alt = (ctx.alts || []).find((a) => a.lang === k), url = alt ? alt.url : info.url;
