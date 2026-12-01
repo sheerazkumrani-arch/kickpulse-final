@@ -3,6 +3,7 @@ title: "کوپا ڈیل ری آج: دوسرے راؤنڈ کا مکمل شیڈو�
 description: "کوپا ڈیل ری دوسرا راؤنڈ، یکم دسمبر 2026: تمام دس میچز، اوقات، نومانسیا بمقابلہ ایتھلیٹک، ایکسٹریمادورا بمقابلہ بیٹس، ہویسکا بمقابلہ جیرونا اور مزید۔"
 date: 2026-12-01
 time: "18:30"
+lang: ur
 author: "Sheeraz Khan"
 slug: copa-del-rey-second-round-aaj-1-december-2026
 translation: copa-del-rey-second-round-fixtures-today-1-december-2026

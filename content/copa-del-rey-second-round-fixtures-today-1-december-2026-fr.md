@@ -3,6 +3,7 @@ title: "Coupe du Roi Aujourd'hui : Calendrier Complet du Deuxième Tour et Cinq 
 description: "Coupe du Roi deuxième tour, 1er décembre 2026 : les dix matchs, horaires, Numancia-Athletic, Extremadura-Betis, Huesca-Girona et plus."
 date: 2026-12-01
 time: "18:30"
+lang: fr
 author: "Sheeraz Khan"
 slug: coupe-du-roi-deuxieme-tour-aujourdhui-1-decembre-2026
 translation: copa-del-rey-second-round-fixtures-today-1-december-2026

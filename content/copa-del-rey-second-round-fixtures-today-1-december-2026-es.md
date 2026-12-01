@@ -3,6 +3,7 @@ title: "Copa del Rey Hoy: Calendario Completo de Segunda Ronda y Cinco Partidos 
 description: "Copa del Rey segunda ronda, 1 de diciembre de 2026: los diez partidos, horarios, Numancia-Athletic, Extremadura-Betis, Huesca-Girona y más."
 date: 2026-12-01
 time: "18:30"
+lang: es
 author: "Sheeraz Khan"
 slug: copa-del-rey-segunda-ronda-hoy-1-diciembre-2026
 translation: copa-del-rey-second-round-fixtures-today-1-december-2026
