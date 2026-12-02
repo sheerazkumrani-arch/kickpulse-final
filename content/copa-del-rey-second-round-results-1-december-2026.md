@@ -1,4 +1,3 @@
-[copa-del-rey-second-round-results-1-december-2026.md](https://github.com/user-attachments/files/35755865/copa-del-rey-second-round-results-1-december-2026.md)
 ---
 title: "Copa del Rey Results: Comebacks, Shocks and Five Matches That Delivered"
 description: "Full results and match reports from the Copa del Rey second round on 1 December 2026, including Cartagena's 4-3 comeback win over Elche and Europa's penalty shootout win over Rayo Vallecano."
