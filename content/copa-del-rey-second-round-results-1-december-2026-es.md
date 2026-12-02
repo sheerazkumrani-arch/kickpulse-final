@@ -1,4 +1,3 @@
-[copa-del-rey-second-round-results-1-december-2026-es.md](https://github.com/user-attachments/files/35755978/copa-del-rey-second-round-results-1-december-2026-es.md)
 ---
 title: "Resultados de la Copa del Rey: Remontadas, Sorpresas y los Cinco Partidos Que Cumplieron"
 description: "Resultados completos y crónicas de la segunda ronda de la Copa del Rey del 1 de diciembre de 2026, incluyendo la remontada 4-3 del Cartagena ante el Elche y la victoria en penaltis del Europa ante el Rayo Vallecano."
@@ -44,7 +43,7 @@ canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round
 
 Cuatro de los diez cruces (Antequera, Reus Reddis, Europa, Cartagena) terminaron con victoria del equipo de categoría inferior — una tasa de sorpresas del 40%, coherente con la fama de esta competición.
 
-![Cuadro completo de resultados de los diez partidos de la segunda ronda de la Copa del Rey jugados el 1 de diciembre de 2026](/images/copa-del-rey-second-round-results-1-december-2026-schedule-es.jpg)
+![Banner de resultados del primer día de la Copa del Rey mostrando la remontada del Cartagena ante el Elche y la victoria en penaltis del Europa ante el Rayo Vallecano](/images/copa-del-rey-second-round-results-1-december-2026-schedule-es.jpg)
 *Los diez resultados de la ronda, de un vistazo.*
 
 ![Banner de resultados del primer día de la Copa del Rey mostrando la remontada del Cartagena ante el Elche y la victoria en penaltis del Europa ante el Rayo Vallecano](/images/copa-del-rey-second-round-results-1-december-2026-hero-es.jpg)
