@@ -4,7 +4,7 @@ description: "Résultats complets et comptes rendus du deuxième tour de la Coup
 slug: copa-del-rey-second-round-results-1-december-2026-fr
 lang: fr
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 décembre 2026, 19h10 PKT"
+date: "2 décembre 2026, 21h38 PKT"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [Coupe du Roi, Carthagène, Elche, CE Europa, Rayo Vallecano, Real Betis, Girona, Athletic Club]
