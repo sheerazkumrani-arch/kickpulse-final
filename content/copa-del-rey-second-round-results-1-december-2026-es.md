@@ -1,10 +1,12 @@
+[copa-del-rey-second-round-results-1-december-2026-es.md](https://github.com/user-attachments/files/35755978/copa-del-rey-second-round-results-1-december-2026-es.md)
 ---
 title: "Resultados de la Copa del Rey: Remontadas, Sorpresas y los Cinco Partidos Que Cumplieron"
 description: "Resultados completos y crónicas de la segunda ronda de la Copa del Rey del 1 de diciembre de 2026, incluyendo la remontada 4-3 del Cartagena ante el Elche y la victoria en penaltis del Europa ante el Rayo Vallecano."
 slug: copa-del-rey-second-round-results-1-december-2026-es
 lang: es
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 de diciembre de 2026, 21:39 PKT"
+date: "2026-12-02"
+time: "21:35"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [Copa del Rey, Cartagena, Elche, CE Europa, Rayo Vallecano, Real Betis, Girona, Athletic Club]
