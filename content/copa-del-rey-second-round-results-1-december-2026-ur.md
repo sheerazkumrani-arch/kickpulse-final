@@ -4,7 +4,7 @@ description: "1 دسمبر 2026 کے کوپا ڈیل ری دوسرے راؤنڈ 
 slug: copa-del-rey-second-round-results-1-december-2026-ur
 lang: ur
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 دسمبر 2026، 19:10 PKT"
+date: "2 دسمبر 2026، 21:36 PKT"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [کوپا ڈیل ری, کارٹاخینا, ایلچے, سی ای یورپا, رایو ویاکانو, ریال بیٹس, جیرونا, ایتھلیٹک کلب]
