@@ -1,10 +1,12 @@
+[copa-del-rey-second-round-results-1-december-2026-fr.md](https://github.com/user-attachments/files/35755941/copa-del-rey-second-round-results-1-december-2026-fr.md)
 ---
 title: "Résultats de la Coupe du Roi : Remontées, Surprises et les Cinq Matchs Qui Ont Tenu Leurs Promesses"
 description: "Résultats complets et comptes rendus du deuxième tour de la Coupe du Roi du 1er décembre 2026, dont la remontée 4-3 de Carthagène contre Elche et la victoire de l'Europa aux tirs au but contre le Rayo Vallecano."
 slug: copa-del-rey-second-round-results-1-december-2026-fr
 lang: fr
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 décembre 2026, 21h38 PKT"
+date: "2026-12-02"
+time: "21:35"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [Coupe du Roi, Carthagène, Elche, CE Europa, Rayo Vallecano, Real Betis, Girona, Athletic Club]
