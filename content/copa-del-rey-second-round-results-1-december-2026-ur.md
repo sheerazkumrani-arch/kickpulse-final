@@ -1,4 +1,3 @@
-[copa-del-rey-second-round-results-1-december-2026-ur.md](https://github.com/user-attachments/files/35755890/copa-del-rey-second-round-results-1-december-2026-ur.md)
 ---
 title: "کوپا ڈیل ری کے نتائج: کم بیکس، اپ سیٹس اور پانچ یادگار مقابلے"
 description: "1 دسمبر 2026 کے کوپا ڈیل ری دوسرے راؤنڈ کے مکمل نتائج اور میچ رپورٹس، بشمول کارٹاخینا کی ایلچے کے خلاف 4-3 کم بیک جیت اور یورپا کی رایو ویاکانو کے خلاف پینلٹی جیت۔"
@@ -44,7 +43,7 @@ canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round
 
 دس میں سے چار مقابلوں (انتیکیرا، ریوس ریڈس، یورپا، کارٹاخینا) میں کم درجے کی ٹیم نے کامیابی حاصل کی — 40 فیصد اپ سیٹ کی شرح، جو اس مقابلے کی شہرت کے عین مطابق ہے۔
 
-![1 دسمبر 2026 کو کھیلے گئے کوپا ڈیل ری کے دوسرے راؤنڈ کے تمام دس مقابلوں کے مکمل نتائج کا گرڈ](/images/copa-del-rey-second-round-results-1-december-2026-schedule-ur.jpg)
+![کوپا ڈیل ری کے پہلے دن کے نتائج کا ہیرو بینر جس میں کارٹاخینا کی ایلچے پر کم بیک جیت اور یورپا کی رایو ویاکانو پر پینلٹی جیت دکھائی گئی ہے](/images/copa-del-rey-second-round-results-1-december-2026-schedule-ur.jpg)
 *راؤنڈ کے تمام دس نتائج ایک نظر میں۔*
 
 ![کوپا ڈیل ری کے پہلے دن کے نتائج کا ہیرو بینر جس میں کارٹاخینا کی ایلچے پر کم بیک جیت اور یورپا کی رایو ویاکانو پر پینلٹی جیت دکھائی گئی ہے](/images/copa-del-rey-second-round-results-1-december-2026-hero-ur.jpg)
