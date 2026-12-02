@@ -1,10 +1,12 @@
+[copa-del-rey-second-round-results-1-december-2026-ur.md](https://github.com/user-attachments/files/35755890/copa-del-rey-second-round-results-1-december-2026-ur.md)
 ---
 title: "کوپا ڈیل ری کے نتائج: کم بیکس، اپ سیٹس اور پانچ یادگار مقابلے"
 description: "1 دسمبر 2026 کے کوپا ڈیل ری دوسرے راؤنڈ کے مکمل نتائج اور میچ رپورٹس، بشمول کارٹاخینا کی ایلچے کے خلاف 4-3 کم بیک جیت اور یورپا کی رایو ویاکانو کے خلاف پینلٹی جیت۔"
 slug: copa-del-rey-second-round-results-1-december-2026-ur
 lang: ur
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 دسمبر 2026، 21:36 PKT"
+date: "2026-12-02"
+time: "21:35"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [کوپا ڈیل ری, کارٹاخینا, ایلچے, سی ای یورپا, رایو ویاکانو, ریال بیٹس, جیرونا, ایتھلیٹک کلب]
