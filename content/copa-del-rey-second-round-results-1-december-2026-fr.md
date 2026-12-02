@@ -1,4 +1,3 @@
-[copa-del-rey-second-round-results-1-december-2026-fr.md](https://github.com/user-attachments/files/35755941/copa-del-rey-second-round-results-1-december-2026-fr.md)
 ---
 title: "Résultats de la Coupe du Roi : Remontées, Surprises et les Cinq Matchs Qui Ont Tenu Leurs Promesses"
 description: "Résultats complets et comptes rendus du deuxième tour de la Coupe du Roi du 1er décembre 2026, dont la remontée 4-3 de Carthagène contre Elche et la victoire de l'Europa aux tirs au but contre le Rayo Vallecano."
@@ -44,7 +43,7 @@ canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round
 
 Quatre des dix affiches (Antequera, Reus Reddis, Europa, Carthagène) ont vu la victoire d'un club de division inférieure — un taux de surprise de 40 %, cohérent avec la réputation de cette compétition.
 
-![Grille complète des résultats des dix matchs du deuxième tour de la Coupe du Roi joués le 1er décembre 2026](/images/copa-del-rey-second-round-results-1-december-2026-schedule-fr.jpg)
+![Bannière des résultats du premier jour de la Coupe du Roi montrant la remontée de Carthagène face à Elche et la victoire aux tirs au but de l'Europa contre le Rayo Vallecano](/images/copa-del-rey-second-round-results-1-december-2026-schedule-fr.jpg)
 *Les dix résultats du tour, en un coup d'œil.*
 
 ![Bannière des résultats du premier jour de la Coupe du Roi montrant la remontée de Carthagène face à Elche et la victoire aux tirs au but de l'Europa contre le Rayo Vallecano](/images/copa-del-rey-second-round-results-1-december-2026-hero-fr.jpg)
