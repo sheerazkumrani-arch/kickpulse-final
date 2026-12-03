@@ -3,7 +3,7 @@ title: "St. Louis CITY SC 1-0 LAFC: Măţan's Header Ends LAFC's Season in Game 
 description: "Alexandru Măţan's 57th-minute header gave St. Louis CITY SC a 1-0 win over LAFC in the decisive Game 3 of their MLS Cup Playoffs Round One series, sending LAFC out in its earliest playoff exit since 2021."
 slug: stlouis-city-vs-lafc-game-3-results-2-december-2026
 date: "2026-12-03"
-time: "09:30"
+time: "10:59"
 author: Sheeraz Khan
 category: MLS
 tags: [MLS, MLS Cup Playoffs, St. Louis CITY SC, LAFC, Alexandru Matan, Son Heung-min, Denis Bouanga]
