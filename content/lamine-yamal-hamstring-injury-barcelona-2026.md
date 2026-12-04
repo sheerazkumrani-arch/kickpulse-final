@@ -19,6 +19,8 @@ imageAlt: "Lamine Yamal injury headline graphic with next fixtures and kickoff t
 
 **Last updated: 4 December 2026, 11:58 PM PKT**
 
+![Lamine Yamal injury headline graphic with next fixtures and kickoff times](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-en.jpg)
+
 ## What happened, and what Barcelona said
 
 Yamal was substituted in the 62nd minute of Barcelona's 2-1 win over Atlético Madrid at Camp Nou on Wednesday 2 December. He had a big night before going off: he won the penalty Raphinha converted for the opener, then scored Barcelona's second goal himself after half-time.
@@ -28,6 +30,8 @@ Karim Adeyemi replaced him, and manager Hansi Flick said afterwards he didn't th
 Worth being precise here: in April 2026, Yamal tore the hamstring in his **left** leg, ending his 2025-26 club season (he recovered for the World Cup). This new injury is in his **right** leg — same muscle, opposite side, a separate issue, not a recurrence.
 
 ## Matches he will miss
+
+![Fixtures Lamine Yamal will miss, with dates and kickoff times in PKT](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-fixtures-en.jpg)
 
 | Competition | Fixture | Date | Kickoff (PKT) |
 |---|---|---|---|
@@ -43,6 +47,8 @@ Barcelona's earliest realistic return point is the league game at Espanyol, repo
 
 ## How good has his 2026-27 season been?
 
+![Lamine Yamal 2026-27 season stats card: goals and assists so far](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-stats-en.jpg)
+
 This is shaping up as Yamal's best statistical season yet. Using ESPN's player stats page (updated 4 Dec) as our primary tracker: in **La Liga** he has started all 15 games, with **12 goals and 11 assists**. In the **Champions League**, **3 goals and 4 assists in 4 appearances**.
 
 Combined, that's 15 goals and roughly 15-16 assists in 19 games (outlets differ by one assist depending on snapshot date — flagged rather than picked). Multiple outlets this week reported his 15 goals and 15 assists made him the **first player in Europe's top five leagues this season to reach 30 goal contributions in all competitions**, with Raphinha next closest on 26.
@@ -51,11 +57,15 @@ Last season he finished with 16 goals and 11-12 assists in La Liga on the way to
 
 ## What Barcelona lose without him
 
-**Confirmed facts:** Barcelona lead La Liga with 42 points from 15 games (14 wins, 1 loss) — six clear of Real Madrid, eight clear of third-placed Atlético. Karim Adeyemi, who replaced Yamal against Atlético, is widely reported as the likeliest option on the right, with Anthony Gordon also in the mix on the flanks.
+![Barcelona without Yamal: confirmed facts versus our own analysis](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-impact-en.jpg)
+
+**Confirmed facts:** Barcelona lead La Liga with 42 points from 15 games (14 wins, 1 loss) — six clear of Real Madrid, eight clear of third-placed Atlético. Check the [latest La Liga table](https://kickpulse-final.vercel.app/live-scores) for the current standings. Karim Adeyemi, who replaced Yamal against Atlético, is widely reported as the likeliest option on the right, with Anthony Gordon also in the mix on the flanks.
 
 **Our own reading:** Losing a player good for 30 goal contributions across four fixtures in a congested December, including the visit of Manchester City, is a real test of this squad's depth. The points cushion gives Barcelona more room to absorb a dip than a team fighting for position would have — though the Champions League game is where his absence will be most visible.
 
 ## His achievements so far
+
+![Lamine Yamal's honours timeline: club achievements in Barcelona colours, Spain in national colours](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-honours-en.jpg)
 
 - **World Cup winner, 2026**: Spain beat Argentina 1-0 after extra time on 19 July, Ferran Torres scoring the 106th-minute winner from a Nico Williams knockdown.
 - **Euro 2024 winner** with Spain.
@@ -65,6 +75,12 @@ Last season he finished with 16 goals and 11-12 assists in La Liga on the way to
 - **Ballon d'Or 2026**: third, behind Harry Kane and Kylian Mbappé.
 - **La Liga Player of the Season, 2025-26.**
 - Has not yet won the Champions League.
+
+Here's how this season's output compares with last year's, on a fair per-game basis:
+
+![Lamine Yamal 2026-27 vs 2025-26 season comparison, per-game rate](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-comparison-en.jpg)
+
+For more on how the rest of this season is shaping up, see our [full match coverage](https://kickpulse-final.vercel.app/) on Pitchside Notes.
 
 ## When could he return?
 

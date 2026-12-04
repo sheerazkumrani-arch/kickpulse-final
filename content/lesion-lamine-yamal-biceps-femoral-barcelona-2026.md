@@ -20,6 +20,8 @@ imageAlt: "Infografía de la lesión de Lamine Yamal con los próximos partidos 
 
 **Última actualización: 4 de diciembre de 2026, 11:54 PM PKT**
 
+![Infografía de la lesión de Lamine Yamal con los próximos partidos y horarios](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-es.jpg)
+
 ## Qué pasó, y qué dijo el Barça
 
 Yamal fue sustituido en el minuto 62 de la victoria 2-1 del Barça sobre el Atlético de Madrid en el Camp Nou, el miércoles 2 de diciembre. Vivió una gran noche antes de salir: provocó el penalti que transformó Raphinha para el 1-0, y luego marcó él mismo el segundo gol del Barça tras el descanso.
@@ -29,6 +31,8 @@ Karim Adeyemi lo sustituyó, y el técnico Hansi Flick dijo después que no cre�
 Precisión importante: en abril de 2026, Yamal se rompió el bíceps femoral de la pierna **izquierda**, acabando su temporada 2025-26 en el club. Esta nueva lesión es en su pierna **derecha** — mismo músculo, lado contrario, un problema distinto, no una recaída.
 
 ## Los partidos que se perderá
+
+![Partidos que se perderá Lamine Yamal, con fechas y horarios en PKT](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-fixtures-es.jpg)
 
 | Competición | Partido | Fecha | Horario (PKT) |
 |---|---|---|---|
@@ -42,6 +46,8 @@ El regreso realista más temprano sería el partido liguero en Espanyol, anuncia
 
 ## ¿Qué tan buena ha sido su temporada 2026-27?
 
+![Tarjeta de estadísticas de la temporada 2026-27 de Lamine Yamal: goles y asistencias hasta ahora](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-stats-es.jpg)
+
 Es su mejor temporada estadística hasta la fecha. Según ESPN (actualizada el 4 dic.): en **Liga**, ha sido titular en los 15 partidos, con **12 goles y 11 asistencias**. En **Champions**, **3 goles y 4 asistencias en 4 partidos**.
 
 En total: 15 goles y entre 15-16 asistencias en 19 partidos (la diferencia de una asistencia depende de la fecha exacta de cada fuente — lo señalamos en vez de elegir una). Varios medios informaron esta semana que sus 15 goles y 15 asistencias lo convirtieron en el **primer jugador de las cinco grandes ligas europeas esta temporada en alcanzar 30 contribuciones de gol en todas las competiciones**, con Raphinha como el más cercano con 26.
@@ -50,11 +56,15 @@ La temporada pasada terminó con 16 goles y 11-12 asistencias en Liga, camino a 
 
 ## Qué pierde el Barça sin él
 
-**Hechos confirmados:** el Barça lidera la Liga con 42 puntos en 15 partidos (14 victorias, 1 derrota) — seis puntos por delante del Real Madrid, ocho del Atlético, tercero. Karim Adeyemi, quien lo sustituyó ante el Atlético, es la opción más mencionada para el costado derecho, con Anthony Gordon también en la conversación.
+![Barcelona sin Yamal: hechos confirmados frente a nuestro propio análisis](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-impact-es.jpg)
+
+**Hechos confirmados:** el Barça lidera la Liga con 42 puntos en 15 partidos (14 victorias, 1 derrota) — seis puntos por delante del Real Madrid, ocho del Atlético, tercero. Consulta la [clasificación actual de Liga](https://kickpulse-final.vercel.app/live-scores) para ver las últimas posiciones. Karim Adeyemi, quien lo sustituyó ante el Atlético, es la opción más mencionada para el costado derecho, con Anthony Gordon también en la conversación.
 
 **Nuestra lectura:** perder a un jugador responsable de 30 contribuciones de gol en cuatro partidos de diciembre, incluida la visita del Manchester City, es una prueba real para la profundidad de esta plantilla. El colchón de puntos les da más margen para absorber una baja de forma — el partido de Champions será donde más se note su ausencia.
 
 ## Su palmarés hasta ahora
+
+![Cronología del palmarés de Lamine Yamal: palmarés de club en colores del Barça, España en colores nacionales](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-honours-es.jpg)
 
 - **Campeón del Mundo 2026**: España venció a Argentina 1-0 en la prórroga el 19 de julio, con el gol decisivo de Ferran Torres en el minuto 106 tras una asistencia de cabeza de Nico Williams.
 - **Campeón de la Eurocopa 2024** con España.
@@ -64,6 +74,12 @@ La temporada pasada terminó con 16 goles y 11-12 asistencias en Liga, camino a 
 - **Balón de Oro 2026**: tercero, detrás de Harry Kane y Kylian Mbappé.
 - **Mejor jugador de Liga, temporada 2025-26.**
 - Aún no ha ganado la Champions League.
+
+Así se compara su rendimiento esta temporada con el del año pasado, en una base justa por partido:
+
+![Comparación de temporada de Lamine Yamal 2026-27 vs. 2025-26, ritmo por partido](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-comparison-es.jpg)
+
+Para seguir el resto de la temporada, consulta nuestra [cobertura completa](https://kickpulse-final.vercel.app/) en Pitchside Notes.
 
 ## ¿Cuándo podría volver?
 
