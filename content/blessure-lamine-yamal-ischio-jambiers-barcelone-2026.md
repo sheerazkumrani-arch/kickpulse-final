@@ -1,0 +1,89 @@
+---
+title: "Blessure de Yamal : combien de temps absent, que perd Barcelone ?"
+description: "Le Barça confirme une blessure légère aux ischio-jambiers droits de Yamal, absent jusqu'après Noël. Tous les matchs manqués, et le bilan de sa saison."
+date: "2026-12-04"
+time: "23:52"
+updated: "2026-12-04"
+author: "KickPulse Editorial Team"
+slug: "blessure-lamine-yamal-ischio-jambiers-barcelone-2026"
+translation: "lamine-yamal-hamstring-injury-barcelona-2026"
+lang: "fr"
+category: "La Liga"
+tags: ["Lamine Yamal", "Barcelone", "Blessure", "La Liga"]
+keywords: ["blessure Lamine Yamal", "Yamal absence durée", "retour Yamal date", "matchs manqués par Yamal", "statistiques Yamal 2026-27", "Barcelone sans Yamal"]
+featured_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-fr.jpg"
+og_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-fr.jpg"
+imageAlt: "Infographie sur la blessure de Lamine Yamal avec les prochains matchs et horaires"
+---
+
+> **Réponse rapide :** Lamine Yamal va manquer tous les matchs restants de Barcelone en 2026 à cause d'une blessure légère aux ischio-jambiers droits, confirmée par le club le 3 décembre. Il est attendu à l'entraînement collectif seulement après la trêve de Noël. Les prochains matchs manqués sont Celta Vigo (5 déc., 1h00 PKT) et Manchester City en Ligue des champions (8 déc., 1h00 PKT).
+
+**Dernière mise à jour : 4 décembre 2026, 23h52 PKT**
+
+## Que s'est-il passé, et que dit le Barça ?
+
+Yamal a été remplacé à la 62e minute de la victoire 2-1 de Barcelone contre l'Atlético de Madrid au Camp Nou, mercredi 2 décembre. Il avait vécu une grande soirée avant sa sortie : il a provoqué le penalty transformé par Raphinha, puis a lui-même inscrit le second but après la pause.
+
+Karim Adeyemi l'a remplacé, et l'entraîneur Hansi Flick a déclaré ne pas penser la blessure sérieuse, qualifiant le changement de décision préventive. Les examens du lendemain ont révélé autre chose. Le jeudi 3 décembre, Barcelone a confirmé « une blessure légère aux ischio-jambiers droits », avec un retour à l'entraînement attendu après la trêve de Noël. Aucune date précise n'a été donnée.
+
+Précision : en avril 2026, Yamal s'était déchiré les ischio-jambiers de la jambe **gauche**, terminant sa saison 2025-26 en club. Cette nouvelle blessure touche sa jambe **droite** — même muscle, côté opposé, un problème distinct, pas une rechute.
+
+## Les matchs qu'il va manquer
+
+| Compétition | Match | Date | Horaire (PKT) |
+|---|---|---|---|
+| La Liga | Barcelone - Celta Vigo (domicile) | Sam. 5 déc. | 1h00, le 6 déc. |
+| Ligue des champions | Barcelone - Manchester City (domicile) | Mar. 8 déc. | 1h00, le 9 déc. |
+| La Liga | Málaga - Barcelone (extérieur) | Sam. 12 déc. | 22h30 |
+| Coupe du Roi, 32es de finale | Barcelone - adversaire à déterminer | 15-17 déc. | Tirage non effectué |
+| La Liga | Barcelone - Real Sociedad (domicile) | Sam. 19 déc. | 1h00, le 20 déc. |
+Le tirage était prévu le 4 décembre ; les analyses évoquaient un adversaire de division inférieure (Reus, Arosa ou Real Ávila), non confirmé à l'écriture.
+Le retour le plus tôt réaliste serait le déplacement à Espanyol, annoncé pour le 3 janvier 2027 — mentionné seulement comme la possibilité la plus précoce, pas une promesse.
+
+## Sa saison 2026-27 est-elle réussie ?
+
+C'est sa meilleure saison statistique à ce jour. Selon ESPN (mis à jour le 4 déc.) : en **Liga**, il a débuté les 15 matchs, avec **12 buts et 11 passes décisives**. En **Ligue des champions**, **3 buts et 4 passes décisives en 4 matchs**.
+
+Au total : 15 buts et environ 15-16 passes décisives sur 19 matchs (écart d'une passe selon la date exacte des sources — signalé plutôt que tranché). Plusieurs médias ont rapporté cette semaine que ses 15 buts et 15 passes décisives en faisaient le **premier joueur des cinq grands championnats européens cette saison à atteindre 30 contributions offensives toutes compétitions confondues**, Raphinha étant le plus proche avec 26.
+
+La saison dernière, il avait terminé avec 16 buts et 11-12 passes décisives en Liga, pour 24 buts toutes compétitions et le titre de meilleur joueur de Liga. Son rendement cette saison dépasse ce rythme.
+
+## Ce que perd Barcelone sans lui
+
+**Faits confirmés :** Barcelone est en tête de Liga avec 42 points en 15 matchs (14 victoires, 1 défaite) — six points d'avance sur le Real Madrid, huit sur l'Atlético, troisième. Karim Adeyemi, qui l'a remplacé contre l'Atlético, est cité comme l'option la plus probable à droite, Anthony Gordon étant aussi dans la discussion.
+
+**Notre analyse :** Perdre un joueur responsable de 30 contributions offensives sur quatre matchs de décembre, dont la réception de Manchester City, est un vrai test pour la profondeur de cet effectif. Le coussin de points leur donne plus de marge pour absorber un creux de forme — le match de Ligue des champions restant celui où son absence se fera le plus sentir.
+
+## Son palmarès à ce jour
+
+- **Champion du monde 2026** : l'Espagne a battu l'Argentine 1-0 après prolongation le 19 juillet, Ferran Torres marquant le but vainqueur à la 106e minute sur un centre de la tête de Nico Williams.
+- **Champion d'Europe 2024** avec l'Espagne.
+- **Au moins trois titres de Liga**, dont 2024-25 (triplé avec la Coupe du Roi et la Supercoupe d'Espagne) et 2025-26.
+- **Trophée Kopa** 2024, 2025 et 2026 — premier joueur à le remporter trois fois.
+- **Golden Boy 2024**, plus jeune vainqueur de l'histoire à 17 ans et 137 jours.
+- **Ballon d'Or 2026** : troisième, derrière Harry Kane et Kylian Mbappé.
+- **Meilleur joueur de Liga, saison 2025-26.**
+- N'a pas encore remporté la Ligue des champions.
+
+## Quand pourrait-il revenir ?
+
+Seule la formulation du Barça fait foi : retour à l'entraînement après la trêve de Noël, sans date de match précisée. Toute date évoquée ailleurs, y compris le match du 3 janvier contre Espanyol, doit être vue comme la possibilité la plus précoce, pas une promesse.
+
+## Questions fréquentes
+
+**Combien de temps Yamal sera-t-il absent ?**
+Retour à l'entraînement attendu après la trêve de Noël, sans date de match confirmée.
+
+**Quels matchs va-t-il manquer ?**
+Celta Vigo (5 déc.), Manchester City (8 déc.), Málaga (12 déc.), Real Sociedad (19 déc.), plus un match de Coupe du Roi entre le 15 et le 17 décembre contre un adversaire encore à déterminer.
+
+**Est-ce la même blessure qu'en avril 2026 ?**
+Non — celle d'avril touchait les ischio-jambiers gauches. Celle-ci touche les droits, une blessure différente.
+
+**Qui le remplace ?**
+Karim Adeyemi est l'option la plus citée, avec Anthony Gordon également dans la discussion.
+
+**Comment s'est déroulée sa saison ?**
+15 buts et environ 15-16 passes décisives en 19 matchs entre Liga et Ligue des champions — ce qui en ferait le premier joueur des cinq grands championnats européens cette saison à atteindre 30 contributions offensives toutes compétitions confondues.
+
+*Sources : ESPN, Goal.com, beIN Sports, Yahoo Sports, site officiel du FC Barcelone, SoccerNews, Wikipedia.*
