@@ -1,9 +1,9 @@
 ---
 title: "Charlotte FC vs FC Cincinnati: Kickoff Time & Preview"
 description: "Charlotte FC's first-ever Conference Semifinal meets FC Cincinnati, fresh off the biggest upset of the playoffs. Kickoff time, key players, and preview."
-date: "2026-12-04"
-time: "22:10"
-updated: "2026-12-04"
+date: "2026-12-05"
+time: "00:10"
+updated: "2026-12-05"
 author: "KickPulse Editorial Team"
 slug: "charlotte-fc-fc-cincinnati-conference-semifinal"
 lang: "en"
@@ -17,7 +17,7 @@ imageAlt: "Charlotte FC vs FC Cincinnati Eastern Conference Semifinal kickoff gr
 
 > **Quick answer:** Charlotte FC host FC Cincinnati in the Eastern Conference Semifinal on Sunday, 6 December, 12:00 PM ET (9:00 AM PT / 6:00 PM CET / 10:00 PM PKT) at Bank of America Stadium. It's single-elimination — extra time and penalties if level.
 
-**Last updated: 4 December 2026, 10:10 PM PKT**
+**Last updated: 5 December 2026, 00:10 AM PKT**
 
 ![Charlotte FC vs FC Cincinnati Eastern Conference Semifinal kickoff overview](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-hero-en.jpg)
 
