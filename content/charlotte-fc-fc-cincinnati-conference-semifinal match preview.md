@@ -5,10 +5,10 @@ date: "2026-12-04"
 time: "22:10"
 updated: "2026-12-04"
 author: "KickPulse Editorial Team"
-slug: "charlotte-fc-fc-cincinnati-conference-semifinal"
+slug: "charlotte-fc-fc-cincinnati-conference-semifinal match preview"
 lang: "en"
 category: "MLS Cup Playoffs"
-tags: ["Charlotte FC", "FC Cincinnati", "MLS Cup Playoffs", "Conference Semifinal"]
+tags: ["Charlotte FC", "FC Cincinnati", "MLS Cup Playoffs", "Conference Semifinal match preview"]
 keywords: ["Charlotte FC vs FC Cincinnati", "Charlotte FC first Conference Semifinal", "FC Cincinnati Nashville upset explained", "Evander Idan Toklomati comparison", "Charlotte Cincinnati kickoff time PKT"]
 featured_image: "/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-hero-en.jpg"
 og_image: "/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-hero-en.jpg"
