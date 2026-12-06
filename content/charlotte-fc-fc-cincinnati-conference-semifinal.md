@@ -1,79 +1,80 @@
 ---
-title: "Charlotte FC vs FC Cincinnati: Kickoff Time & Preview"
-description: "Charlotte FC's first-ever Conference Semifinal meets FC Cincinnati, fresh off the biggest upset of the playoffs. Kickoff time, key players, and preview."
-date: "2026-12-05"
-time: "00:10"
-updated: "2026-12-05"
+title: "Charlotte FC 3-1 FC Cincinnati: The Crown Makes History"
+description: "Charlotte FC beat FC Cincinnati 3-1 to reach their first Eastern Conference Final, ending Cincinnati's No.9-seed underdog run after a 72nd-minute red card."
+date: "2026-12-07"
+time: "00:14"
+updated: "2026-12-07"
 author: "KickPulse Editorial Team"
 slug: "charlotte-fc-fc-cincinnati-conference-semifinal"
 lang: "en"
 category: "MLS Cup Playoffs"
 tags: ["Charlotte FC", "FC Cincinnati", "MLS Cup Playoffs", "Conference Semifinal"]
-keywords: ["Charlotte FC vs FC Cincinnati", "Charlotte FC first Conference Semifinal", "FC Cincinnati Nashville upset explained", "Evander Idan Toklomati comparison", "Charlotte Cincinnati kickoff time PKT"]
-featured_image: "/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-hero-en.jpg"
-og_image: "/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-hero-en.jpg"
-imageAlt: "Charlotte FC vs FC Cincinnati Eastern Conference Semifinal kickoff graphic"
+keywords: ["Charlotte FC FC Cincinnati match report 2026", "Charlotte FC first Eastern Conference Final", "why FC Cincinnati lost to Charlotte FC", "Charlotte FC historic MLS playoff run", "FC Cincinnati Cinderella playoff run ends"]
+featured_image: "/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-hero-en.jpg"
+og_image: "/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-hero-en.jpg"
+imageAlt: "Charlotte FC 3-1 FC Cincinnati Eastern Conference Semifinal final score graphic"
 ---
 
-> **Quick answer:** Charlotte FC host FC Cincinnati in the Eastern Conference Semifinal on Sunday, 6 December, 12:00 PM ET (9:00 AM PT / 6:00 PM CET / 10:00 PM PKT) at Bank of America Stadium. It's single-elimination — extra time and penalties if level.
+> **Quick answer:** Charlotte FC beat FC Cincinnati 3-1 on Sunday, December 6, 2026 at Bank of America Stadium to reach their first-ever Eastern Conference Final. Allan Saint-Maximin (64'), Rodolfo Aloko (74') and Pep Biel (89') scored for Charlotte after Cincinnati's Julián Malatini was sent off in the 72nd minute; Kévin Denkey's stoppage-time goal (90+4') was a consolation. Charlotte now travel to face New England Revolution on Saturday, December 12, 6:30 PM ET at Gillette Stadium.
 
-**Last updated: 5 December 2026, 00:10 AM PKT**
+**Last updated: 7 December 2026, 12:14 AM PKT**
 
-![Charlotte FC vs FC Cincinnati Eastern Conference Semifinal kickoff overview](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-hero-en.jpg)
+![Charlotte FC 3-1 FC Cincinnati Eastern Conference Semifinal final score graphic](/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-hero-en.jpg)
 
-## Fixture overview
+## How Charlotte FC Reached Their First Eastern Conference Final
 
-No. 5 seed Charlotte FC host No. 9 seed FC Cincinnati in the Audi 2026 MLS Cup Playoffs Eastern Conference Semifinal — the first Conference Semifinal appearance in Charlotte's five-year club history. Like every round from here on, it's single-elimination: one match, extra time and a shootout if it's level after 90 minutes. The match airs on Apple TV.
+For a club that only entered MLS in 2022, Sunday's win is the deepest the Crown have ever gone in the playoffs. Charlotte finished fifth in the Eastern Conference this season with 54 points from a 15-10-9 record, good enough to host a Round One series rather than face the Wild Card round. They swept Chicago Fire 2-1 and 2-1, needing stoppage time in both legs — Pep Biel's 102nd-minute winner sealed Game 1 on the road, and Idan Toklomati curled in the winner in Game 2 to send Bank of America Stadium into delirium. Reaching an Eastern Conference Final after those two nerve-shredding escapes is no small jump; it's the furthest this franchise has ever advanced.
 
-## Charlotte FC: first-time semifinalists
+![Charlotte's road to history: regular season to the Chicago Fire sweep to the first Eastern Conference Final](/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-road-en.jpg)
 
-Charlotte finished 5th in the Eastern Conference with 54 points (15-10-9), a result built on a strong second half of the season — the club's own numbers show an 11-4-6 run (39 points) across their closing stretch after a slower start. In Round One, they eliminated a Chicago Fire side led by Robert Lewandowski in what MLS Soccer described as an "unreal" comeback performance, with forward Idan Toklomati and winger Allan Saint-Maximin central to the win.
+## From Stoppage-Time Heroes to Genuine Contenders
 
-![How Charlotte FC and FC Cincinnati each reached the semifinal](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-road-en.jpg)
+Sunday looked, for long stretches, like it might need a third stoppage-time hero. Cincinnati actually out-shot Charlotte 11-9 and led on corners, and the match was scoreless at halftime. The breakthrough came from Allan Saint-Maximin in the 64th minute — his first shot on target of the match — and Rodolfo Aloko doubled it just three minutes after coming off the bench in the 74th. By the time Pep Biel curled in a third in the 89th, assisted by Saint-Maximin, the result was secure. Cincinnati's Kévin Denkey pulled one back in the fourth minute of stoppage time, but it changed nothing. Two goals arriving after Cincinnati went down to ten men in the 72nd minute (Julián Malatini's second yellow card) is a pattern worth naming plainly: Charlotte capitalized on the sending-off, not before it.
 
-Charlotte's attack has only recently found its full shape. Toklomati, Saint-Maximin, and Liel Abada started combining regularly as a front three in the back half of the season, and the numbers back up the chemistry: Toklomati is the club's leading scorer, Pep Biel leads the team in assists with 14-15 depending on the exact cutoff date, and Saint-Maximin has added a goal and five assists since the trio clicked. Head coach Dean Smith, now in his third season in charge, has Charlotte playing their best football of the year at exactly the right time.
+## Why Cincinnati's Remarkable Underdog Journey Finally Ended
 
-## FC Cincinnati: fresh off the biggest upset of the playoffs
+It would be a mistake to let this result erase what Cincinnati actually did this postseason. The No. 9 seed finished ninth in the East with 46 points — the lowest-seeded team left in the competition going into this round — yet got here by beating Orlando City 3-1 in the Wild Card match, Evander scoring twice, and then sweeping Supporters' Shield winners Nashville SC 1-0 and 1-0 in Round One. That's two wins over the best regular-season team in the league, on the road to a result nobody outside Cincinnati expected. Roman Celentano's goalkeeping and a defense that found its form at exactly the right moment carried that run. It ended here, against a Charlotte side playing at home with the better squad depth, but a ninth seed reaching a Conference Semifinal — and nearly taking it to the wire — is still one of the more notable underdog runs of this MLS postseason.
 
-FC Cincinnati arrive having just pulled off what multiple outlets are calling one of the biggest upsets in MLS playoff history. The No. 9 seed swept Nashville SC — the Supporters' Shield winners who set an all-time MLS record with 27 wins and 85 goals across all competitions in 2026 — in Round One, winning both legs 1-0. Samuel Gidi scored the series-clinching goal in the 88th minute of Game 2. The reversal is especially striking because Nashville had beaten Cincinnati twice in the regular season by a combined 6-0.
+![Cincinnati's underdog journey: ninth place, the Orlando Wild Card win, the Nashville sweep, and the semifinal elimination](/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-underdog-en.jpg)
 
-![Head-to-head: both regular-season meetings between Charlotte and Cincinnati ended level](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-form-en.jpg)
+## The Tactical Battle Between Dean Smith and Pat Noonan
 
-This isn't new territory for Cincinnati, though — this is their fourth Eastern Conference Semifinal appearance in five seasons, under head coach Pat Noonan, one of the longest-serving coaches in MLS. Their attack is led by Evander, a genuine league-wide star with 14 goals and 17 assists this season (31 goal contributions, tied for the 2nd-most in MLS) and a 2026 MLS Best XI selection. Kévin Denkey leads the team in scoring with 17 goals, and Samuel Gidi adds 6 more plus that crucial playoff winner. One thing worth watching: Cincinnati have picked up the second-most red cards in MLS this season, a discipline issue their own coach has called a "collective concern."
+**Confirmed:** both sides lined up in a 4-2-3-1. Cincinnati controlled more of the match statistically (shots, corners) without converting that into a first-half lead, and the contest turned once they played the final 18 minutes a man down. **KickPulse analysis:** Dean Smith's substitutions were decisive — Aloko scored three minutes after entering, and the double change in the 71st minute (Aloko and Abdoulaye Doucouré on for Liel Abada and Djibril Diani) directly produced Charlotte's second goal. Whether Noonan's pre-match system would have held at 11 men for the full 90 is something we can't know; the red card removed that test. Neither manager had publicly commented on the match at the time of writing — this section reflects the tactical picture visible from the match data, not post-match remarks.
 
-![Tactical battle: how Charlotte FC and FC Cincinnati need to win this match](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-tactics-en.jpg)
+![Tactical battle: Charlotte FC and FC Cincinnati's formations and the key statistical and match-state factors](/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-tactics-en.jpg)
 
-## Head-to-head: genuinely even
+## Pep Biel, Evander and the Individual Battles That Shaped the Semifinal
 
-Unlike some other Conference Semifinals this round, there's no head-to-head edge here. Charlotte and Cincinnati met twice in the regular season and drew both matches — 2-2 at Bank of America Stadium in May (Kévin Denkey and Evander scoring either side of half-time for Cincinnati) and 3-3 at TQL Stadium in September, a result that extended Charlotte's unbeaten run to seven games at the time. Whatever happens on Sunday, it won't be decided by history.
+**Pep Biel** again proved his knack for the big moment, setting up Aloko's chance before scoring himself in the 89th — his third decisive playoff contribution in two rounds. **Allan Saint-Maximin**, Charlotte's marquee summer addition from Newcastle United, broke the deadlock with his first shot on target of the match and then teed up Biel's clincher. For Cincinnati, **Evander** remained their creative focal point even in defeat, forcing a blocked chance from the edge of the box; **Kévin Denkey** at least got his name on the scoresheet with the stoppage-time consolation. Goalkeepers Kristijan Kahlina and Roman Celentano were each tested, with Kahlina required to deny a Cincinnati effort from range in the first half.
 
-## Key players and individual battles
+![Key players and match winners: Saint-Maximin, Biel, Aloko and Denkey's verified contributions](/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-players-en.jpg)
 
-For Charlotte, **Idan Toklomati** is the player Cincinnati need to contain, with **Pep Biel** supplying most of the chances and **Allan Saint-Maximin** adding directness and unpredictability on the wing. For Cincinnati, everything flows through **Evander**, whose 31 goal contributions put him among the best attacking players in the league this season; **Kévin Denkey**'s 17 goals make him Cincinnati's most clinical finisher, while **Samuel Gidi** has shown he can produce the moment that matters most, as he did against Nashville.
+## Charlotte's Home Advantage and Cincinnati's Unfinished Business
 
-![Star players head-to-head data: Toklomati, Biel, Evander, Denkey](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-players-en.jpg)
+Charlotte FC vs FC Cincinnati in the Eastern Conference Semifinal was declared sold out ahead of kickoff, with the club projecting over 35,000 fans at Bank of America Stadium — a confirmed pre-match sellout, though the final attendance figure has not yet been officially published. For Cincinnati, this marks the fourth time in five seasons they've reached the Conference Semifinals, underlining a club that keeps arriving at this stage without yet breaking through to a final.
 
-## Championship significance
+## Charlotte FC vs New England Revolution: What Comes Next?
 
-![Championship significance: key factors that could decide the Eastern Conference Semifinal](/images/charlotte-fc-fc-cincinnati-conference-semifinal/cltcin-stakes-en.jpg)
+Charlotte's reward is a trip to Foxborough. New England Revolution, the No. 3 seed, eliminated Columbus Crew 2-1 on an 89th-minute Carles Gil penalty on Saturday and will host the Eastern Conference Final on **Saturday, December 12, 6:30 PM ET at Gillette Stadium**. The winner advances to MLS Cup on December 18.
 
-This is a genuinely open tie between a club making its first appearance at this stage and a club that has been here four times in five years but has never gone further than this round. Cincinnati's win over Nashville removed the Supporters' Shield winners from the postseason entirely, continuing a pattern of upsets across both conferences this playoff run. For Charlotte, reaching the Conference Final for the first time would be the biggest result in the club's short history; for Cincinnati, it would be their chance to finally break through to a stage they've reached the doorstep of before.
+![The road to MLS Cup: Charlotte's Eastern Conference Final matchup and championship path](/images/charlotte-fc-fc-cincinnati-conference-semifinal/ccfc-cup-en.jpg)
 
-## FAQ
+## Can Charlotte FC Win Their First MLS Cup?
 
-**When do Charlotte FC play FC Cincinnati?**
-Sunday, 6 December 2026, 12:00 PM ET (10:00 PM PKT) at Bank of America Stadium.
+That question is now a live one rather than hypothetical. Charlotte have never been this close to a title in their five-year history, and a win over a Revolution side that has twice needed late dramatics of its own to get this far is far from unthinkable. Nothing here is a prediction — only four years removed from their first MLS season, Charlotte are one result away from their first MLS Cup appearance.
 
-**Has Charlotte FC reached the Conference Semifinal before?**
-No — this is the first time in the club's five-year history.
+## Frequently Asked Questions
 
-**How big was FC Cincinnati's win over Nashville SC?**
-Several outlets are calling it one of the biggest upsets in MLS playoff history — Cincinnati swept the Supporters' Shield winners and all-time points record holders 2-0.
+**What was the final score between Charlotte FC and FC Cincinnati?**
+Charlotte FC won 3-1. Goals: Saint-Maximin (64'), Aloko (74'), Biel (89'), Denkey (90+4').
 
-**Who has the head-to-head edge this season?**
-Neither team — they drew both regular-season meetings, 2-2 and 3-3.
+**Why was FC Cincinnati reduced to ten men?**
+Julián Malatini received a second yellow card and was sent off in the 72nd minute.
 
-**Who are the key players to watch?**
-Idan Toklomati and Pep Biel for Charlotte; Evander and Kévin Denkey for FC Cincinnati.
+**Who does Charlotte FC play next?**
+New England Revolution, away, in the Eastern Conference Final on Saturday, December 12, 6:30 PM ET at Gillette Stadium.
 
-*Sources: MLS Soccer, Charlotte Football Club official site, FC Cincinnati official site, ESPN, Cincinnati.com, Nashville SC official site, Tennessean, beIN Sports.*
+**Is this Charlotte FC's deepest playoff run in club history?**
+Yes — this is their first appearance in a Conference Final since entering MLS in 2022.
+
+*Sources: MLS Soccer, Charlotte FC official site, FC Cincinnati official site, ESPN, VAVEL, New England Revolution official site, CBS Sports, beIN Sports.*
