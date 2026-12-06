@@ -1,76 +1,81 @@
 ---
-title: "Columbus Crew vs New England Revolution: Kickoff Time & Preview"
-description: "Columbus Crew's 8-game winning run meets New England Revolution in the Eastern Conference Semifinal. Kickoff time, key players, and what's at stake."
-date: "2026-12-05"
-time: "00:15"
-updated: "2026-12-05"
+title: "Columbus Crew vs New England Revolution: Final Score & Report"
+description: "New England Revolution beat Columbus Crew 2-1 on an 89th-minute penalty, ending the Crew's 8-game run and reaching the Eastern Conference Final."
+date: "2026-12-06"
+time: "09:29"
+updated: "2026-12-06"
 author: "KickPulse Editorial Team"
 slug: "columbus-crew-new-england-revolution-conference-semifinal"
 lang: "en"
 category: "MLS Cup Playoffs"
 tags: ["Columbus Crew", "New England Revolution", "MLS Cup Playoffs", "Conference Semifinal"]
-keywords: ["Columbus Crew winning streak playoffs", "Columbus Crew vs New England kickoff time", "Columbus Crew MLS Cup contenders", "New England Revolution Columbus Crew prediction", "Carles Gil vs Brais Mendez"]
+keywords: ["Columbus Crew New England Revolution final score", "why did Columbus Crew lose to New England", "Columbus Crew eliminated MLS playoffs", "Carles Gil penalty Columbus Crew", "Columbus Crew 8 game winning streak ends"]
 featured_image: "/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-hero-en.jpg"
 og_image: "/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-hero-en.jpg"
-imageAlt: "Columbus Crew vs New England Revolution Eastern Conference Semifinal kickoff graphic"
+imageAlt: "Columbus Crew 1-2 New England Revolution Eastern Conference Semifinal final score graphic"
 ---
 
-> **Quick answer:** Columbus Crew travel to face New England Revolution in the Eastern Conference Semifinal on Saturday, 5 December, 7:30 PM ET (4:30 PM PT / 1:30 AM CET / 5:30 AM PKT, Sunday 6 Dec) at Gillette Stadium. It's single-elimination — extra time and penalties if level.
+> **Quick answer:** New England Revolution beat Columbus Crew 2-1 in the Eastern Conference Semifinal on Saturday, 5 December, at Gillette Stadium. Jack Harrison opened the scoring in the 8th minute, Gonzalo Tapia equalised from the penalty spot in the 40th, and Carles Gil won it for New England with an 89th-minute penalty awarded after a VAR review. Columbus Crew's 8-game winning run and playoff run are over; New England advance to their first Eastern Conference Final since 2020.
 
-**Last updated: 5 December 2026, 00:15 AM PKT**
+**Last updated: 6 December 2026, 9:29 AM PKT**
 
-![Columbus Crew vs New England Revolution Eastern Conference Semifinal kickoff overview](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-hero-en.jpg)
+![Columbus Crew 1-2 New England Revolution Eastern Conference Semifinal final score graphic](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-hero-en.jpg)
 
-## Fixture overview
+## Fixture result
 
-No. 7 seed Columbus Crew go to Foxborough to face No. 3 seed New England Revolution in the Audi 2026 MLS Cup Playoffs Eastern Conference Semifinal. Unlike Round One's best-of-three format, this round is single-elimination — one match decides who advances, with extra time and a shootout if it's still level. The match airs on Apple TV.
+No. 7 seed Columbus Crew travelled to Foxborough to face No. 3 seed New England Revolution in the Audi 2026 MLS Cup Playoffs Eastern Conference Semifinal. Unlike Round One's best-of-three format, this round was single-elimination — one match to decide who advanced, with extra time and a shootout if level after 90. It did not reach that point: a stoppage-time VAR penalty settled it. The match aired on Apple TV.
 
-## Columbus Crew's remarkable turnaround
+## Columbus Crew's remarkable turnaround, and where it ended
 
-Columbus arrive on an 8-game winning run, but it's worth being precise about what that streak actually is: 6 consecutive regular-season wins to close the year, followed by 2 playoff wins over Inter Miami — not 8 playoff victories in a row. No shootouts were involved in any of the 8 games.
+Columbus arrived on an 8-game winning run, and it's worth being precise about what that streak actually was: 6 consecutive regular-season wins to close the year, followed by 2 playoff wins over Inter Miami — not 8 playoff victories in a row. No shootouts were involved in any of the 8 games. That run is now over at eight, ended by New England in Foxborough.
 
-![Columbus Crew's season turnaround timeline, from last place to an 8-game winning run](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-road-en.jpg)
+![Columbus Crew's season turnaround timeline, from last place to an 8-game winning run that ended in the semifinal](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-road-en.jpg)
 
-The turnaround itself is dramatic and fully verified. On 30 August, a 3-1 home loss — to New England, their upcoming opponent — left Columbus dead last in the Eastern Conference. From 1 September, they went 8-1-0, outscoring opponents 24-10, to climb into the playoffs with a game to spare. On the final day of the regular season, they came back from three separate deficits to beat Chicago Fire 4-3, jumping from 9th to 7th and avoiding the play-in round entirely. That's only the third time in the club's 31-year history they've won 8 of 9 matches, and it set an all-time MLS record of 24 points from a possible 27 to close a season.
+The turnaround itself remains dramatic and fully verified, even with the season now finished. On 30 August, a 3-1 home loss — to New England, the same opponent that eliminated them three months later — left Columbus dead last in the Eastern Conference. From 1 September, they went 8-1-0, outscoring opponents 24-10, to climb into the playoffs with a game to spare. On the final day of the regular season, they came back from three separate deficits to beat Chicago Fire 4-3, jumping from 9th to 7th and avoiding the play-in round entirely. That was only the third time in the club's 31-year history they've won 8 of 9 matches, and it set an all-time MLS record of 24 points from a possible 27 to close a season.
 
-In Round One, Columbus swept defending champions Inter Miami 2-0, keeping back-to-back clean sheets against a team that scored 80 goals in the regular season — a genuine upset given the seeding gap. Interim head coach Laurent Courtois, promoted after Henrik Rydström was fired in May following a 3-4-7 start, said after the Decision Day win that his players "can be really proud" of the turnaround.
+In Round One, Columbus swept defending champions Inter Miami 2-0, keeping back-to-back clean sheets against a team that scored 80 goals in the regular season — a genuine upset given the seeding gap. Interim head coach Laurent Courtois, promoted after Henrik Rydström was fired in May following a 3-4-7 start, had said after the Decision Day win that his players "can be really proud" of the turnaround. That pride is now the headline takeaway from a season that ended one round short of the Conference Final, not a stepping stone to it.
 
-## New England Revolution: the form team
+## New England Revolution: the form team that proved it
 
-![Recent form comparison: Columbus Crew's final 9 matches vs New England Revolution's full season](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-form-en.jpg)
+![Recent form comparison: Columbus Crew's final 9 matches vs New England Revolution's full season, and the Dec 5 result](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-form-en.jpg)
 
-New England finished 3rd in the Eastern Conference with 58 points (18-12-4) — a top-four finish that also earned them a 2027 Concacaf Champions Cup berth. First-year head coach Marko Mitrović, a former U.S. youth national team manager, has them playing as genuine contenders rather than underdogs this round. They beat Philadelphia Union 2-1 in a decisive Game 3 of Round One, Carles Gil scoring an 89th-minute free kick after assisting Jack Harrison's opener.
+New England finished 3rd in the Eastern Conference with 58 points (18-12-4) — a top-four finish that also earned them a 2027 Concacaf Champions Cup berth. First-year head coach Marko Mitrović, a former U.S. youth national team manager, has them playing like genuine contenders rather than underdogs this postseason. They beat Philadelphia Union 2-1 in a decisive Game 3 of Round One, Carles Gil scoring an 89th-minute free kick after assisting Jack Harrison's opener — and then repeated the late-goal trick four days later against Columbus.
 
-The head-to-head record favours New England directly: they beat Columbus twice in the regular season, 2-1 in April and 3-1 on 30 August — the very game that sent Columbus to the bottom of the table. That's a meaningful counter-weight to any "Columbus has all the momentum" framing: the team now standing in their way is the same one that put them there in the first place.
+The head-to-head record favoured New England all year, and the semifinal confirmed it. They beat Columbus twice in the regular season, 2-1 in April and 3-1 on 30 August — the very game that sent Columbus to the bottom of the table — then beat them a third time when it mattered most, in the Eastern Conference Semifinal itself. Jack Harrison struck early in the 8th minute, Gonzalo Tapia's 40th-minute penalty levelled it, and the match stayed at 1-1 until Carles Gil converted a stoppage-time penalty in the 89th minute, awarded after a VAR review for a handball by Crew captain Sean Zawadzki. Columbus Crew's own match recap and several outlets described the sequence behind both decisive goals as controversial. Goalkeeper Matt Turner made six saves to protect the result.
 
-![Tactical battle: how each team needs to win, confirmed facts versus KickPulse analysis](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-tactics-en.jpg)
+![Tactical battle: how each team needed to win, confirmed facts versus KickPulse analysis](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-tactics-en.jpg)
 
 ## Key players and individual battles
 
-![Star players head-to-head data: Carles Gil, Brais Mendez, Jack Harrison, Santiago Rodriguez](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-players-en.jpg)
+![Star players head-to-head data: Carles Gil, Brais Mendez, Jack Harrison, Santiago Rodriguez, updated with Dec 5 match involvement](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-players-en.jpg)
 
-**Carles Gil** is the player this match turns on for New England — 13 goals, 13 assists this season, a third MLS Best XI selection, and a new personal record of 7 assists across 11 career playoff appearances after his Game 3 showing. **Jack Harrison**, a mid-season addition, has added 6 assists in just 7 regular-season games.
+**Carles Gil** was the player this match turned on for New England — 13 goals, 13 assists on the season, a third MLS Best XI selection, and now the scorer of the winning goal in back-to-back playoff matches after his Game 3 and semifinal penalties. **Jack Harrison**, a mid-season addition, opened the scoring for the second straight knockout game.
 
-For Columbus, **Brais Méndez** is the most productive attacking threat, while Designated Player **Santiago Rodríguez** scored the series-clinching goal against Inter Miami — fittingly, since five years ago as an NYCFC player he scored the goal that eliminated that season's best regular-season team in the playoffs. Goalkeeper **Patrick Schulte** kept 8 clean sheets across the season and delivered one against Inter Miami's high-powered attack in Round One.
+For Columbus, **Brais Méndez** started and was part of an attacking group — alongside Taha Habroune, Santiago Rodríguez and Gonzalo Tapia — that could not find a second goal after Tapia's equaliser. **Santiago Rodríguez**, who scored the series-clinching goal against Inter Miami, could not add to that moment against New England. Goalkeeper **Patrick Schulte**, who kept 8 clean sheets across the season and delivered one against Inter Miami's high-powered attack in Round One, conceded the Crew's first goal of the entire playoffs in Harrison's 8th-minute strike.
 
 ## Championship significance
 
-![Championship significance: key factors that could decide the Eastern Conference Semifinal](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-stakes-en.jpg)
+![Championship significance: what the result means for the Eastern Conference and the MLS Cup race](/images/columbus-crew-new-england-revolution-conference-semifinal/ccnered-stakes-en.jpg)
 
-Inter Miami were the defending MLS Cup champions before Columbus eliminated them. This postseason has been unusually chaotic across both conferences — Supporters' Shield winners Nashville SC, LAFC, and Chicago Fire have all already been knocked out — so Columbus's run fits a wider pattern of upsets rather than standing alone. New England, by contrast, are a genuinely top-seeded team playing like favourites, not a trap game for Columbus to spring.
+Inter Miami were the defending MLS Cup champions before Columbus eliminated them. This postseason has been unusually chaotic across both conferences — Supporters' Shield winners Nashville SC, LAFC, and Chicago Fire were all knocked out before the semifinal round — so Columbus's Round One upset fits a wider pattern rather than standing alone. New England, by contrast, have now backed up a genuinely top-seeded season with a second straight late-goal playoff win, and advance to their first Eastern Conference Final since 2020.
+
+For Columbus Crew, the season ends as a story that will be remembered regardless of the final scoreline: a team that sat last in the East in late August, then produced an MLS-record points haul, eliminated the reigning champions, and pushed the Conference's form team to the 89th minute before falling.
 
 ## FAQ
 
-**When do Columbus Crew play New England Revolution?**
-Saturday, 5 December 2026, 7:30 PM ET (5:30 AM PKT, Sunday 6 Dec) at Gillette Stadium.
+**What was the final score between Columbus Crew and New England Revolution?**
+New England Revolution won 2-1. Goals: Jack Harrison (8'), Gonzalo Tapia (40', penalty), Carles Gil (89', penalty).
 
-**Is Columbus Crew's winning streak all in the playoffs?**
-No — it's 6 consecutive regular-season wins plus 2 playoff wins over Inter Miami, for 8 total. No shootouts were involved.
+**Is Columbus Crew's winning streak all playoff wins?**
+No — it was 6 consecutive regular-season wins plus 2 playoff wins over Inter Miami, for 8 total. No shootouts were involved, and the run ended at eight with the 5 December loss.
 
-**Who has the better regular-season head-to-head record?**
-New England, who beat Columbus twice in 2026, including the 3-1 win that sent Columbus to last place in August.
+**Did this result eliminate Columbus Crew from the 2026 MLS Cup Playoffs?**
+Yes. The Eastern Conference Semifinal was single-elimination; Columbus Crew's season is over.
 
-**Who are the key players to watch?**
-Carles Gil for New England; Brais Méndez, Santiago Rodríguez, and goalkeeper Patrick Schulte for Columbus.
+**Who has the better regular-season and overall head-to-head record?**
+New England, who beat Columbus three times in 2026 in all competitions: 2-1 in April, 3-1 on 30 August, and 2-1 in the Eastern Conference Semifinal.
 
-*Sources: MLS Soccer, Columbus Crew official site, New England Revolution official site, ESPN, CBS Sports, Yahoo Sports, USA Today.*
+**Who are the key players from this match?**
+Carles Gil for New England, who scored the winning goal in back-to-back playoff games; Brais Méndez, Santiago Rodríguez, Gonzalo Tapia, and goalkeeper Patrick Schulte for Columbus.
+
+*Sources: MLS Soccer, Columbus Crew official site, New England Revolution official site, ESPN, AP, CBS Sports, Yahoo Sports, Boston.com, The Columbus Dispatch.*
