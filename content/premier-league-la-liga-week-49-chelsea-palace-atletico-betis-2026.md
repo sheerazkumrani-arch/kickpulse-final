@@ -1,6 +1,6 @@
 ---
 title: "Chelsea's Comeback and Atletico 5-6 Betis: Week 49 Roundup"
-description: "Chelsea's 96th-minute comeback, Atletico's wild 5-6 loss to Betis, and Real Madrid's 10-man draw — the biggest football results from 30 Nov–6 Dec, with PKT times."
+description: "Chelsea's 96th-minute comeback, Atletico's wild 5-6 loss to Betis, and Real Madrid's 10-man draw — the biggest football results from 30 Nov–6 Dec."
 date: 2026-12-07
 lang: en
 ---
