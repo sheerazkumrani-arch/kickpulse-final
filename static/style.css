@@ -244,3 +244,42 @@ footer .kpfoot a{margin-right:12px}
 .byline .au a{color:inherit;text-decoration:none}.byline .au a:hover{text-decoration:underline}
 /* Archive page numbers */
 .pager{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:2em;font:500 14px var(--sans)}
+
+/* ---------- December 2026: navigation drop-downs (Leagues, Competitions, Live scores) ----------
+   Uses <details>, so it works without JavaScript and with the keyboard (Enter/Space opens, Escape closes).
+   Desktop (>1300px): a small panel under the menu word. Mobile: the items open inside the burger menu. */
+:root{--link:#07734a}
+.body a,.dek a,.topic-links a,.crumbs a{color:var(--link)}
+.topicnav{position:relative;flex:0 0 auto}
+.topicnav summary{list-style:none;cursor:pointer;color:var(--ink);font:400 19px/1 var(--disp);letter-spacing:.04em;text-transform:uppercase;padding:26px 11px 23px;white-space:nowrap;border-bottom:3px solid transparent;display:flex;align-items:center;gap:6px}
+.topicnav summary::-webkit-details-marker{display:none}
+.topicnav summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-3px)}
+.topicnav[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.topicnav summary:hover,.topicnav[open] summary{color:var(--acc-d);border-bottom-color:var(--acc)}
+.topicnav summary:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.topicnav-pop{position:absolute;left:0;top:100%;min-width:230px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:0 0 14px 14px;box-shadow:0 16px 38px rgba(6,40,28,.16);padding:8px;z-index:60}
+.nav .topicnav-pop a{display:block;padding:11px 12px;font:500 15px/1.3 var(--sans);letter-spacing:0;text-transform:none;border:0;border-radius:8px;white-space:normal}
+.nav .topicnav-pop a:hover,.nav .topicnav-pop a:focus-visible{background:var(--soft);color:var(--link)}
+@media(min-width:1301px){.nav{overflow:visible}}
+@media(max-width:1300px){
+  .js .topicnav{border-bottom:1px solid var(--line)}
+  .js .topicnav summary{padding:15px 4px;font-size:21px;border-bottom:0;justify-content:space-between}
+  .js .topicnav-pop{position:static;box-shadow:none;border:0;border-left:3px solid var(--acc);border-radius:0;padding:0 0 10px 12px;min-width:0}
+  .js .nav .topicnav-pop a{padding:10px 6px;font-size:16px;border-bottom:0}
+}
+[dir=rtl] .topicnav-pop{left:auto;right:0}
+/* hub pages, article extras */
+.topic-links{padding:14px 0 0}
+.hub-intro{max-width:820px;margin-top:14px}
+.hub-intro p{margin-top:.7em}
+.kpbox{margin-top:22px}
+.kpbox p{margin-top:6px}
+.cta .kpmore{margin-top:10px}
+ul.also{list-style:none;padding:0;display:grid;gap:10px}
+ul.also li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;line-height:1.5}
+ul.also li b{display:block;color:var(--dk)}
+ul.also li span{display:block;color:var(--mut);font-size:14px}
+ul.also small{display:block}
+.morecomp p{margin-top:12px}
+.sec[id]{scroll-margin-top:90px}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none!important}}
