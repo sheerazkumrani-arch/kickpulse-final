@@ -10,6 +10,10 @@ category: "Copa del Rey"
 tags: ["Alcoyano 1-3 Mallorca", "Copa del Rey 2026", "Adam Buksa", "Adrián Fuentes", "Abdón Prats", "Guille Andrés", "El Collao", "match report"]
 image: "/images/copa-del-rey-alcoyano-vs-mallorca-hero-banner.jpg"
 image_alt: "Alcoyano 1-3 Mallorca Copa del Rey 2026 final score banner after extra time"
+competition: "Copa del Rey"
+content_type: "report"
+teams: "Alcoyano, Mallorca"
+season: "2026-27"
 ---
 
 # Alcoyano 1-3 Mallorca (AET): Copa del Rey Live on KickPulse

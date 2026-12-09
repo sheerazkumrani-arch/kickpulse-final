@@ -8,6 +8,10 @@ image: /images/orlando-city-vs-fc-cincinnati.jpg
 imageAlt: Orlando City SC vs FC Cincinnati MLS Cup Playoffs Wild Card match preview
 author: Sheeraz Khan
 seo_title: "Orlando City vs FC Cincinnati: Preview and Team News"
+competition: "MLS"
+content_type: "preview"
+teams: "Orlando City, FC Cincinnati"
+season: "2026"
 ---
 
 > **Final result:** Orlando City 1-3 FC Cincinnati. [Read the full match report](/articles/orlando-city-1-3-fc-cincinnati-wild-card-report/).

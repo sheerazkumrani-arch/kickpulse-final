@@ -13,6 +13,12 @@ og_image: images/nor-eng-nl-2027-hero-banner.jpg
 focus_keyword: Norway vs England Nations League
 tags: [Nations League, Norway, England, Haaland, Kane, Ødegaard, Bellingham, quarter-final, Tuchel, Solbakken]
 featured_image: images/nor-eng-nl-2027-hero-banner.jpg
+competition: "Nations League"
+content_type: "preview"
+teams: "Norway, England"
+players: "Erling Haaland, Harry Kane"
+managers: "Thomas Tuchel"
+season: "2026-27"
 ---
 
 # Norway vs England Nations League 2027: Can Haaland and Ødegaard Break England’s Hearts?

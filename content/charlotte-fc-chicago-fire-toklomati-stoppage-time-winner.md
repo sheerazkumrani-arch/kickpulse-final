@@ -1,6 +1,6 @@
 ---
 title: "Charlotte FC 2-1 Chicago Fire: Toklomati's Stoppage-Time Winner Makes History"
-description: "Charlotte FC vs Chicago Fire: Idan Toklomati's 90+5 stunner completes a Round One sweep, eliminates Lewandowski's Chicago Fire and sends Charlotte to their first-ever conference semi-final."
+description: "Charlotte FC 2-1 Chicago Fire: Idan Toklomati's 90+5 winner completes a Round One sweep and sends Charlotte to their first conference semifinal."
 date: 2026-11-29
 time: "11:10"
 updated: 2026-11-29
@@ -10,16 +10,22 @@ lang: en
 category: MLS
 tags: ["MLS", "MLS Cup Playoffs", "Charlotte FC", "Chicago Fire", "Idan Toklomati"]
 keywords: ["charlotte fc chicago fire score", "toklomati winner", "charlotte fc eastern conference semifinal", "lewandowski eliminated mls playoffs", "charlotte fc history", "chicago fire eliminated"]
-featured_image: /images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-game-2-hero-en.jpg
-og_image: /images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-game-2-hero-en.jpg
+featured_image: /images/charlotte-fc-chicago-fire-game-2-hero-en.jpg
+og_image: /images/charlotte-fc-chicago-fire-game-2-hero-en.jpg
 imageAlt: "Charlotte FC 2-1 Chicago Fire: Idan Toklomati's 90+5 winner seals a series sweep and sends Charlotte through"
+competition: "MLS"
+content_type: "report"
+teams: "Charlotte FC, Chicago Fire"
+players: "Idan Toklomati, Robert Lewandowski"
+season: "2026"
+seo_title: "Charlotte FC 2-1 Chicago Fire: Toklomati's 90+5 Winner"
 ---
 
 # Charlotte FC 2-1 Chicago Fire: Toklomati's Stoppage-Time Winner Makes History
 
 Bank of America Stadium has never seen anything like it. Idan Toklomati struck in the fifth minute of stoppage time to beat Chicago Fire 2-1, sweep the Round One series and send Charlotte FC into their first-ever Eastern Conference Semifinal. Robert Lewandowski and Chicago's season ended in the cruellest way: beaten by the same trick twice, a stoppage-time dagger, in back-to-back games.
 
-![Charlotte FC 2-1 Chicago Fire, Game 2: Toklomati's 90+5 winner seals a series sweep](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-game-2-hero-en.jpg)
+![Charlotte FC 2-1 Chicago Fire, Game 2: Toklomati's 90+5 winner seals a series sweep](/images/charlotte-fc-chicago-fire-game-2-hero-en.jpg)
 *Game 2 at Bank of America Stadium: Charlotte sweep the series 2-0 with another stoppage-time strike.*
 
 ## Charlotte FC vs Chicago Fire: A Series Built on Late Drama
@@ -36,7 +42,7 @@ Chicago responded with patience rather than panic. The visitors dominated posses
 
 From there the game turned into a tense, back-and-forth battle, with Chicago's possession camped around Charlotte's box. The match looked destined for penalties. Then, in the fifth minute of second-half stoppage time, Toklomati won the ball in the Chicago half, drove into the box, laid it off to Pep Biel, and finished the backheeled return from the top of the box.
 
-![Charlotte vs Chicago Fire match timeline from Saint-Maximin's opener to Toklomati's winner](/images/charlotte-fc-chicago-fire-game-2/charlotte-chicago-match-timeline-en.jpg)
+![Charlotte vs Chicago Fire match timeline from Saint-Maximin's opener to Toklomati's winner](/images/charlotte-chicago-match-timeline-en.jpg)
 *The three goals that decided Game 2, minute by minute.*
 
 ## Idan Toklomati's Moment, and Where Lewandowski Fits In
@@ -47,7 +53,7 @@ Pep Biel's fingerprints are all over this series. He scored the Game 1 winner hi
 
 For Chicago, Robert Lewandowski played the full match but was not directly involved in either goal. The real contributors going forward were Zinckernagel, who claimed his fourth assist in as many playoff games, and Haile-Selassie, who finished the season with 14 goals and 25 goal contributions in all competitions. Lewandowski's playoff debut goal came in Game 1, not here.
 
-![Idan Toklomati's stoppage-time winner against Chicago Fire: the move that sealed Charlotte's series](/images/charlotte-fc-chicago-fire-game-2/idan-toklomati-stoppage-time-winner-en.jpg)
+![Idan Toklomati's stoppage-time winner against Chicago Fire: the move that sealed Charlotte's series](/images/idan-toklomati-stoppage-time-winner-en.jpg)
 *Toklomati's goal, Biel's assist, and the series context either side of it.*
 
 ## Tactical Analysis: Why Chicago Couldn't Hold On
@@ -60,7 +66,7 @@ Charlotte's game management mattered too. They committed 18 fouls to Chicago's 1
 
 Chicago's late siege on Charlotte's box never found the final pass. That missing piece is what separated the sides.
 
-![Charlotte FC vs Chicago Fire tactical stats: possession, shots and passing accuracy](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-lewandowski-tactical-stats-en.jpg)
+![Charlotte FC vs Chicago Fire tactical stats: possession, shots and passing accuracy](/images/charlotte-fc-lewandowski-tactical-stats-en.jpg)
 *Game 2 team stats: Chicago controlled territory, Charlotte controlled the moments that mattered.*
 
 ## A Series of Two Stoppage-Time Sucker Punches
@@ -71,7 +77,7 @@ For Gregg Berhalter's Chicago side, this is a brutal way to end a second straigh
 
 For Charlotte, under Dean Smith, this sweep is a landmark. It's the first time in club history that Charlotte have reached a conference semi-final, built on a level of late-game composure that now looks like a genuine identity rather than a lucky run.
 
-![Charlotte FC vs Chicago Fire 2026 series: two games, two stoppage-time winners](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-series-history-en.jpg)
+![Charlotte FC vs Chicago Fire 2026 series: two games, two stoppage-time winners](/images/charlotte-fc-chicago-fire-series-history-en.jpg)
 *Both legs of the series, decided in the dying minutes both times.*
 
 ## What Next for Charlotte FC and Chicago Fire?
@@ -84,7 +90,7 @@ For Charlotte, the challenge now is proving this run is more than storybook stop
 
 Follow the rest of the playoffs on our [MLS live scores page](https://kickpulse-football.vercel.app/mls-live-scores/), and read more match analysis on the [KickPulse homepage](https://kickpulse-final.vercel.app/).
 
-![Charlotte FC's Eastern Conference Semifinal: next opponent and dates](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-eastern-conference-semifinal-en.jpg)
+![Charlotte FC's Eastern Conference Semifinal: next opponent and dates](/images/charlotte-fc-eastern-conference-semifinal-en.jpg)
 *Charlotte's road ahead after their historic series sweep.*
 
 ### Frequently asked questions

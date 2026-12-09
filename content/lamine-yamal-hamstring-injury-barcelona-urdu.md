@@ -11,8 +11,8 @@ lang: "ur"
 category: "La Liga"
 tags: ["Lamine Yamal", "Barcelona", "Injury News", "La Liga"]
 keywords: ["lamine yamal injury urdu", "yamal kab wapas aayenge", "yamal kon se match miss karenge", "barcelona yamal ke baghair", "yamal stats 2026-27", "yamal hamstring injury"]
-featured_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-ur.jpg"
-og_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-ur.jpg"
+featured_image: "/images/yamal-injury-hero-ur.jpg"
+og_image: "/images/yamal-injury-hero-ur.jpg"
 imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گرافک، اگلے میچز اور اوقات کے ساتھ"
 ---
 
@@ -20,7 +20,7 @@ imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گراف�
 
 **آخری اپڈیٹ: 4 دسمبر 2026، رات 11:56 PKT**
 
-![لامینے یامال کی انجری کا ہیڈلائن گرافک، اگلے میچز اور اوقات کے ساتھ](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-ur.jpg)
+![لامینے یامال کی انجری کا ہیڈلائن گرافک، اگلے میچز اور اوقات کے ساتھ](/images/yamal-injury-hero-ur.jpg)
 
 ## کیا ہوا، اور بارسلونا نے کیا کہا
 
@@ -32,7 +32,7 @@ imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گراف�
 
 ## وہ کون سے میچ مس کریں گے
 
-![لامینے یامال کون سے میچ مس کریں گے، تاریخوں اور PKT اوقات کے ساتھ](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-fixtures-ur.jpg)
+![لامینے یامال کون سے میچ مس کریں گے، تاریخوں اور PKT اوقات کے ساتھ](/images/yamal-injury-fixtures-ur.jpg)
 
 | مقابلہ | میچ | تاریخ | وقت (PKT) |
 |---|---|---|---|
@@ -46,7 +46,7 @@ imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گراف�
 
 ## ان کا 2026-27 سیزن کیسا رہا؟
 
-![لامینے یامال کے 2026-27 سیزن کے اعدادوشمار: گول اور اسسٹ ابھی تک](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-stats-ur.jpg)
+![لامینے یامال کے 2026-27 سیزن کے اعدادوشمار: گول اور اسسٹ ابھی تک](/images/yamal-injury-stats-ur.jpg)
 
 یہ ان کا بہترین اعدادوشمار والا سیزن ہے۔ ESPN (4 دسمبر اپڈیٹ) کے مطابق: **La Liga** میں 15 میچ شروع کیے، **12 گول اور 11 اسسٹ**۔ **چیمپیئنز لیگ** میں 4 میچوں میں **3 گول اور 4 اسسٹ**۔
 
@@ -56,7 +56,7 @@ imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گراف�
 
 ## یامال کے بغیر بارسلونا کو کیا نقصان
 
-![یامال کے بغیر بارسلونا: تصدیق شدہ حقائق بمقابلہ ہمارا اپنا تجزیہ](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-impact-ur.jpg)
+![یامال کے بغیر بارسلونا: تصدیق شدہ حقائق بمقابلہ ہمارا اپنا تجزیہ](/images/yamal-injury-impact-ur.jpg)
 
 **تصدیق شدہ حقائق:** بارسلونا 15 میچوں میں 42 پوائنٹس (14 جیت، 1 ہار) کے ساتھ La Liga میں سرفہرست ہے — ریال میڈرڈ سے چھ اور تیسرے نمبر اتلیتیکو سے آٹھ پوائنٹس آگے۔ تازہ ترین پوزیشنز کے لیے [La Liga کی موجودہ ٹیبل](https://kickpulse-final.vercel.app/live-scores) دیکھیں۔ کریم اڈیمی، جنہوں نے اتلیتیکو کے خلاف یامال کی جگہ لی، دائیں جانب کے لیے سب سے زیادہ متوقع آپشن ہیں، اینتھنی گورڈن بھی ایک آپشن ہیں۔
 
@@ -64,7 +64,7 @@ imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گراف�
 
 ## ان کی کامیابیاں، اب تک
 
-![لامینے یامال کے اعزازات کی ٹائم لائن: کلب کی کامیابیاں بارسلونا کے رنگوں میں، سپین قومی رنگوں میں](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-honours-ur.jpg)
+![لامینے یامال کے اعزازات کی ٹائم لائن: کلب کی کامیابیاں بارسلونا کے رنگوں میں، سپین قومی رنگوں میں](/images/yamal-injury-honours-ur.jpg)
 
 - **ورلڈ کپ 2026 کے فاتح**: سپین نے 19 جولائی کو ارجنٹائن کو 1-0 سے ہرایا، فیرن ٹوریس نے 106ویں منٹ میں گول کیا، نیکو ولیمز کا ہیڈر اسسٹ۔
 - سپین کے ساتھ **یورو 2024 کے فاتح**۔
@@ -77,7 +77,7 @@ imageAlt: "لامینے یامال کی انجری کا ہیڈلائن گراف�
 
 یہ ہے کہ اس سیزن کی کارکردگی پچھلے سال کے مقابلے میں فی میچ کی منصفانہ بنیاد پر کیسی ہے:
 
-![لامینے یامال کا 2026-27 بمقابلہ 2025-26 سیزن موازنہ، فی میچ ریٹ](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-comparison-ur.jpg)
+![لامینے یامال کا 2026-27 بمقابلہ 2025-26 سیزن موازنہ، فی میچ ریٹ](/images/yamal-injury-comparison-ur.jpg)
 
 باقی سیزن کی کوریج کے لیے Pitchside Notes پر ہماری [مکمل کوریج](https://kickpulse-final.vercel.app/) دیکھیں۔
 

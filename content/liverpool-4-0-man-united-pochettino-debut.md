@@ -11,6 +11,11 @@ focus_keyword: "Liverpool 4-0 Man United"
 featured_image: /images/liverpool-4-0-man-united-pochettino-debut-scoreline-card.jpg
 og_image: /images/liverpool-4-0-man-united-pochettino-debut-scoreline-card.jpg
 imageAlt: "Liverpool 4-0 Man United scoreline card: goals from Szoboszlai, Wirtz, Ngumoha and Muñoz, Yoro red card in the 8th minute, Anfield, 22 November 2026"
+competition: "Premier League"
+content_type: "report"
+teams: "Liverpool, Manchester United"
+managers: "Mauricio Pochettino"
+season: "2026-27"
 ---
 
 > **Quick answer:** Liverpool beat Manchester United 4-0 at Anfield on Sunday 22 November 2026. Leny Yoro was sent off after eight minutes, and Liverpool were 2-0 up by the 13th minute through Dominik Szoboszlai and Florian Wirtz. Rio Ngumoha and substitute Victor Muñoz added the rest in Mauricio Pochettino's first match as United manager.

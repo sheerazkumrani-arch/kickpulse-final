@@ -13,6 +13,7 @@ focus_keyword: "Copa del Rey hoy"
 featured_image: /images/copa-del-rey-second-round-fixtures-today-1-december-2026-hero-es.jpg
 og_image: /images/copa-del-rey-second-round-fixtures-today-1-december-2026-hero-es.jpg
 imageAlt: "Banner de la segunda ronda de Copa del Rey, 1 de diciembre de 2026, diez partidos en España"
+seo_title: "Copa del Rey hoy: horarios de la segunda ronda, 1 de diciembre"
 ---
 
 > **Respuesta rápida:** Diez eliminatorias de segunda ronda de Copa del Rey se juegan hoy martes 1 de diciembre de 2026, con Numancia-Athletic Club, Extremadura-Real Betis y Huesca-Girona como los más destacados. Real Madrid, Barcelona, Atlético de Madrid y Real Sociedad no participan hoy: entran directamente en dieciseisavos tras clasificarse para la Supercopa de España.

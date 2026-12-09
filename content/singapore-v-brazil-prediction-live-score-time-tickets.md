@@ -8,6 +8,11 @@ image2Alt: Confirmed line-ups for Singapore v Brazil, 17 November 2026
 image3Alt: Singapore vs Brazil kickoff time in Singapore, UK, Pakistan and Brazil
 image4Alt: Singapore vs Brazil ticket price guide for the National Stadium
 seo_title: "Singapore v Brazil: Prediction, Team News and Time"
+competition: "International friendlies"
+content_type: "preview"
+teams: "Singapore, Brazil"
+managers: "Carlo Ancelotti"
+season: "2026"
 ---
 
 > **Final result:** Singapore 0-7 Brazil. This match has been played, so the ticket and kickoff details below are no longer current. [Read the full match report](/articles/singapore-0-7-brazil-highlights-vinicius-jr-hat-trick/).

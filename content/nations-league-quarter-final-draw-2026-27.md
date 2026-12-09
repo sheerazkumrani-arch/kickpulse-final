@@ -13,6 +13,11 @@ og_image: /images/nl-qf-2026-27-hero-banner.jpg
 focus_keyword: Nations League quarter-final draw
 tags: [Nations League, quarter-final draw, England, Germany, France, Portugal, Norway, Haaland, Kane, Ronaldo]
 featured_image: /images/nl-qf-2026-27-hero-banner.jpg
+competition: "Nations League"
+content_type: "analysis"
+teams: "England, Germany, France, Portugal, Norway"
+players: "Erling Haaland, Harry Kane, Cristiano Ronaldo"
+season: "2026-27"
 ---
 
 # Nations League Quarter-Final Draw 2026/27: Who Faces Who?

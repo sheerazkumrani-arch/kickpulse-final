@@ -11,6 +11,11 @@ focus_keyword: "Copa del Rey fixtures today"
 featured_image: /images/copa-del-rey-second-round-fixtures-today-1-december-2026-hero-en.jpg
 og_image: /images/copa-del-rey-second-round-fixtures-today-1-december-2026-hero-en.jpg
 imageAlt: "Copa del Rey second round hero banner, 1 December 2026, ten fixtures across Spain"
+competition: "Copa del Rey"
+content_type: "preview"
+teams: "Athletic Club, Real Betis, Girona, Elche, Cartagena, Numancia, Extremadura, Huesca"
+season: "2026-27"
+seo_title: "Copa del Rey Second Round Fixtures and Times: 1 December"
 ---
 
 > **Quick answer:** Ten Copa del Rey second-round ties kick off across Spain on Tuesday 1 December 2026, headlined by Numancia vs Athletic Club, Extremadura vs Real Betis and Huesca vs Girona. Real Madrid, Barcelona, Atlético Madrid and Real Sociedad sit out today — exempt until the round of 32 via the Supercopa de España.

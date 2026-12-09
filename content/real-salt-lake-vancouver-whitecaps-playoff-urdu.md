@@ -11,16 +11,17 @@ translation: real-salt-lake-vs-vancouver-whitecaps-playoff-analysis
 category: MLS
 tags: ["MLS", "MLS Cup Playoffs", "Vancouver Whitecaps", "Real Salt Lake", "Emmanuel Sabbi"]
 keywords: ["ریئل سالٹ لیک بمقابلہ وینکوور وائٹ کیپس", "ایم ایل ایس پلے آف 2026", "ایمانوئل سابی کا گول", "ریئل سالٹ لیک باہر", "وینکوور وائٹ کیپس سیمی فائنل", "real salt lake vs vancouver"]
-featured_image: /images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-ur.jpg
-og_image: /images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-ur.jpg
+featured_image: /images/real-salt-lake-vs-vancouver-whitecaps-hero-ur.jpg
+og_image: /images/real-salt-lake-vs-vancouver-whitecaps-hero-ur.jpg
 imageAlt: "ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس: گیم 2 کا نتیجہ، وینکوور نے سیریز 2-0 سے جیت لی"
+seo_title: "ریئل سالٹ لیک بمقابلہ وینکوور: سابی کے گول سے وینکوور آگے"
 ---
 
 # ریئل سالٹ لیک بمقابلہ وینکوور وائٹ کیپس: سابی کے گول نے وینکوور کو اگلے راؤنڈ میں پہنچا دیا
 
 وینکوور وائٹ کیپس ویسٹرن کانفرنس سیمی فائنل میں پہنچ گئی ہے۔ ایمانوئل سابی نے امریکہ فرسٹ فیلڈ میں 58ویں منٹ میں گول کیا، اور ٹاپ سیڈ نے گیم 2 میں 1-0 سے جیت کر ریئل سالٹ لیک کو سیریز میں 2-0 سے ہرا دیا۔ یہ باہر کے میدان پر صبر اور کنٹرول والی جیت تھی۔ جیتنے پر مجبور ریئل سالٹ لیک ایک بھی شاٹ ہدف پر نہ لے جا سکی۔
 
-![ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس، گیم 2: وینکوور نے سیریز 2-0 سے جیت لی](/images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-ur.jpg)
+![ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس، گیم 2: وینکوور نے سیریز 2-0 سے جیت لی](/images/real-salt-lake-vs-vancouver-whitecaps-hero-ur.jpg)
 *یوٹاہ کے شہر سینڈی میں گیم 2: ایک گول، اور ہدف پر شاٹس پانچ کے مقابلے میں صفر۔*
 
 ## ریئل سالٹ لیک بمقابلہ وینکوور وائٹ کیپس: جیت یا باہر
@@ -41,7 +42,7 @@ imageAlt: "ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس: گیم
 
 پھر یسپر سورینسن کی ٹیم نے میچ سنبھالا۔ آخری لمحات میں تبدیلیاں کیں اور اضافی وقت میں پیچھے رہ کر دفاع کیا۔ یادالی دیابی کو اضافی وقت کے چھٹے منٹ میں پیلا کارڈ ملا، اور پھر فائنل وسل نے وینکوور کی جیت پکی کر دی۔
 
-![ریئل سالٹ لیک بمقابلہ وینکوور: کوئنٹن کے پیلے کارڈ سے فائنل وسل تک میچ کی ٹائم لائن](/images/real-salt-lake-vancouver-game-2/rsl-vancouver-match-timeline-ur.jpg)
+![ریئل سالٹ لیک بمقابلہ وینکوور: کوئنٹن کے پیلے کارڈ سے فائنل وسل تک میچ کی ٹائم لائن](/images/rsl-vancouver-match-timeline-ur.jpg)
 *گیم 2 کے اہم لمحات، منٹ بہ منٹ۔*
 
 ## ایمانوئل سابی اور وینکوور کے اہم کھلاڑی
@@ -56,7 +57,7 @@ imageAlt: "ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس: گیم
 
 آر ایس ایل کی طرف سے گول کیپر رافیل کیبرال نے پانچ شاٹس کا سامنا کیا اور اسکور 1-0 تک محدود رکھا۔
 
-![ریئل سالٹ لیک کے خلاف ایمانوئل سابی کا گول: اسسٹ، منٹ اور اثر](/images/real-salt-lake-vancouver-game-2/emmanuel-sabbi-goal-vs-real-salt-lake-ur.jpg)
+![ریئل سالٹ لیک کے خلاف ایمانوئل سابی کا گول: اسسٹ، منٹ اور اثر](/images/emmanuel-sabbi-goal-vs-real-salt-lake-ur.jpg)
 *سابی کا گول، کائسیڈو کا اسسٹ اور سیریز کی صورتحال۔*
 
 ## ٹیکٹیکل تجزیہ: ریئل سالٹ لیک وینکوور کا دفاع کیوں نہ توڑ سکی
@@ -69,7 +70,7 @@ imageAlt: "ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس: گیم
 
 وینکوور نے 16 اور آر ایس ایل نے 12 فاؤل کیے۔ اس میں سے کچھ شاید جان بوجھ کر کیا گیا میچ مینجمنٹ تھا: کھیل کی رفتار توڑنا اور برتری بچانا۔
 
-![وینکوور بمقابلہ ریئل سالٹ لیک کے ٹیکٹیکل اعداد: قبضہ، شاٹس اور پاس](/images/real-salt-lake-vancouver-game-2/vancouver-real-salt-lake-tactical-stats-ur.jpg)
+![وینکوور بمقابلہ ریئل سالٹ لیک کے ٹیکٹیکل اعداد: قبضہ، شاٹس اور پاس](/images/vancouver-real-salt-lake-tactical-stats-ur.jpg)
 *گیم 2 کے ٹیم اعداد و شمار اور فارمیشنز۔*
 
 ## وینکوور کا پلے آف سفر اور ریئل سالٹ لیک کی جدوجہد
@@ -82,7 +83,7 @@ imageAlt: "ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس: گیم
 
 اس تحریر کے وقت دونوں کوچز کے تصدیق شدہ بیانات نہیں ملے، اس لیے کوئی بیان شامل نہیں کیا گیا۔
 
-![ریئل سالٹ لیک بمقابلہ وینکوور وائٹ کیپس 2026: چار میچ، چاروں میں وینکوور کی جیت](/images/real-salt-lake-vancouver-game-2/real-salt-lake-vancouver-2026-head-to-head-ur.jpg)
+![ریئل سالٹ لیک بمقابلہ وینکوور وائٹ کیپس 2026: چار میچ، چاروں میں وینکوور کی جیت](/images/real-salt-lake-vancouver-2026-head-to-head-ur.jpg)
 *2026 کے تمام مقابلے: مجموعی طور پر وینکوور 7-0 سے آگے۔*
 
 ## وینکوور وائٹ کیپس اور ریئل سالٹ لیک کے لیے آگے کیا؟
@@ -97,7 +98,7 @@ imageAlt: "ریئل سالٹ لیک 0-1 وینکوور وائٹ کیپس: گیم
 
 باقی پلے آف میچز ہمارے [ایم ایل ایس لائیو اسکور پیج](https://kickpulse-football.vercel.app/mls-live-scores/) پر دیکھیں، اور مزید تجزیے [کک پلس ہوم پیج](https://kickpulse-final.vercel.app/) پر پڑھیں۔
 
-![وینکوور وائٹ کیپس کا ویسٹرن کانفرنس سیمی فائنل: اگلا حریف اور تاریخیں](/images/real-salt-lake-vancouver-game-2/vancouver-whitecaps-western-conference-semifinal-ur.jpg)
+![وینکوور وائٹ کیپس کا ویسٹرن کانفرنس سیمی فائنل: اگلا حریف اور تاریخیں](/images/vancouver-whitecaps-western-conference-semifinal-ur.jpg)
 *ایم ایل ایس کپ پلے آف میں وینکوور کا اگلا سفر۔*
 
 ### اکثر پوچھے جانے والے سوالات

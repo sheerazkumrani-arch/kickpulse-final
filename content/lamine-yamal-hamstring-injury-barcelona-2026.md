@@ -10,16 +10,22 @@ lang: "en"
 category: "La Liga"
 tags: ["Lamine Yamal", "Barcelona", "Injury News", "La Liga"]
 keywords: ["Lamine Yamal injury", "how long will Yamal be out", "Yamal return date", "matches Yamal will miss", "Yamal stats 2026-27", "Barcelona without Yamal"]
-featured_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-en.jpg"
-og_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-en.jpg"
+featured_image: "/images/yamal-injury-hero-en.jpg"
+og_image: "/images/yamal-injury-hero-en.jpg"
 imageAlt: "Lamine Yamal injury headline graphic with next fixtures and kickoff times"
+competition: "La Liga"
+content_type: "news"
+teams: "Barcelona"
+players: "Lamine Yamal"
+season: "2026-27"
+seo_title: "Lamine Yamal Injury: How Long Is He Out?"
 ---
 
 > **Quick answer:** Lamine Yamal will miss Barcelona's remaining fixtures in 2026 with a minor right hamstring injury, confirmed by the club on 3 December. He is expected back in training only after the Christmas break. The next matches he misses are Celta Vigo (5 Dec, 1:00 AM PKT) and Manchester City in the Champions League (8 Dec, 1:00 AM PKT).
 
 **Last updated: 4 December 2026, 11:58 PM PKT**
 
-![Lamine Yamal injury headline graphic with next fixtures and kickoff times](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-en.jpg)
+![Lamine Yamal injury headline graphic with next fixtures and kickoff times](/images/yamal-injury-hero-en.jpg)
 
 ## What happened, and what Barcelona said
 
@@ -31,7 +37,7 @@ Worth being precise here: in April 2026, Yamal tore the hamstring in his **left*
 
 ## Matches he will miss
 
-![Fixtures Lamine Yamal will miss, with dates and kickoff times in PKT](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-fixtures-en.jpg)
+![Fixtures Lamine Yamal will miss, with dates and kickoff times in PKT](/images/yamal-injury-fixtures-en.jpg)
 
 | Competition | Fixture | Date | Kickoff (PKT) |
 |---|---|---|---|
@@ -47,7 +53,7 @@ Barcelona's earliest realistic return point is the league game at Espanyol, repo
 
 ## How good has his 2026-27 season been?
 
-![Lamine Yamal 2026-27 season stats card: goals and assists so far](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-stats-en.jpg)
+![Lamine Yamal 2026-27 season stats card: goals and assists so far](/images/yamal-injury-stats-en.jpg)
 
 This is shaping up as Yamal's best statistical season yet. Using ESPN's player stats page (updated 4 Dec) as our primary tracker: in **La Liga** he has started all 15 games, with **12 goals and 11 assists**. In the **Champions League**, **3 goals and 4 assists in 4 appearances**.
 
@@ -57,7 +63,7 @@ Last season he finished with 16 goals and 11-12 assists in La Liga on the way to
 
 ## What Barcelona lose without him
 
-![Barcelona without Yamal: confirmed facts versus our own analysis](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-impact-en.jpg)
+![Barcelona without Yamal: confirmed facts versus our own analysis](/images/yamal-injury-impact-en.jpg)
 
 **Confirmed facts:** Barcelona lead La Liga with 42 points from 15 games (14 wins, 1 loss) — six clear of Real Madrid, eight clear of third-placed Atlético. Check the [latest La Liga table](https://kickpulse-final.vercel.app/live-scores) for the current standings. Karim Adeyemi, who replaced Yamal against Atlético, is widely reported as the likeliest option on the right, with Anthony Gordon also in the mix on the flanks.
 
@@ -65,7 +71,7 @@ Last season he finished with 16 goals and 11-12 assists in La Liga on the way to
 
 ## His achievements so far
 
-![Lamine Yamal's honours timeline: club achievements in Barcelona colours, Spain in national colours](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-honours-en.jpg)
+![Lamine Yamal's honours timeline: club achievements in Barcelona colours, Spain in national colours](/images/yamal-injury-honours-en.jpg)
 
 - **World Cup winner, 2026**: Spain beat Argentina 1-0 after extra time on 19 July, Ferran Torres scoring the 106th-minute winner from a Nico Williams knockdown.
 - **Euro 2024 winner** with Spain.
@@ -78,7 +84,7 @@ Last season he finished with 16 goals and 11-12 assists in La Liga on the way to
 
 Here's how this season's output compares with last year's, on a fair per-game basis:
 
-![Lamine Yamal 2026-27 vs 2025-26 season comparison, per-game rate](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-comparison-en.jpg)
+![Lamine Yamal 2026-27 vs 2025-26 season comparison, per-game rate](/images/yamal-injury-comparison-en.jpg)
 
 For more on how the rest of this season is shaping up, see our [full match coverage](https://kickpulse-final.vercel.app/) on Pitchside Notes.
 

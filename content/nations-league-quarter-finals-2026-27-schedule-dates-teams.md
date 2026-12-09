@@ -1,11 +1,19 @@
 ---
 title: Nations League quarter finals 2026/27: schedule, dates, teams and draw
-description: UEFA Nations League quarter finals 2026/27: dates, schedule, qualified teams, format, the 20 November draw and how to follow the March 2027 matches.
+description: "Nations League quarter-finals 2027: Spain vs France, Norway vs England, Netherlands vs Portugal and Belgium vs Germany, with March dates and the June Finals."
 date: 2026-11-17
 category: Guides
 image: /images/nations-league-quarter-finals-hero.jpg
 imageAlt: Illustration of a football pitch for the UEFA Nations League quarter finals 2026/27
+competition: "Nations League"
+content_type: "guide"
+season: "2026-27"
+updated: "2026-12-09"
+seo_title: "Nations League Quarter-Finals 2027: Ties, Dates & Schedule"
 ---
+
+> **Update, 9 December 2026: the quarter-final draw is done.** The four League A ties are **Spain vs France** (25 and 28 March 2027), **Norway vs England** (27 and 30 March), **Netherlands vs Portugal** (27 and 30 March) and **Belgium vs Germany** (25 and 28 March). The group winner hosts the second leg. The Nations League Finals follow on 9 to 13 June 2027. Previews: [Norway vs England](/articles/norway-vs-england-nations-league-quarter-final-2026-27/) and [Netherlands vs Portugal](/articles/portugal-vs-netherlands-nations-league-quarter-final-2027/). The guide below was written before the draw.
+
 The UEFA Nations League quarter finals are almost set. Seven of the eight teams are already through, the last place is decided tonight, and the Nations League quarter-finals 2027 matches will be played in March. This guide covers the schedule, the teams, the format and the draw in one place.
 
 ![Nations League quarter finals 2026/27 at a glance: draw date, first legs and second legs](/images/nations-league-quarter-finals-2026-27.jpg "Nations League quarter finals 2026/27 at a glance.")

@@ -1,17 +1,18 @@
 ---
 title: "Resultados de la Copa del Rey: Remontadas, Sorpresas y los Cinco Partidos Que Cumplieron"
-description: "Resultados completos y crónicas de la segunda ronda de la Copa del Rey del 1 de diciembre de 2026, incluyendo la remontada 4-3 del Cartagena ante el Elche y la victoria en penaltis del Europa ante el Rayo Vallecano."
+description: "Resultados de la segunda ronda de la Copa del Rey del 1 de diciembre de 2026: la remontada 4-3 del Cartagena ante el Elche y el Europa en penaltis."
 slug: copa-del-rey-second-round-results-1-december-2026-es
 lang: es
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 de diciembre de 2026"
-time: "19:10 PKT"
+date: "2026-12-02"
+time: "19:10"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [Copa del Rey, Cartagena, Elche, CE Europa, Rayo Vallecano, Real Betis, Girona, Athletic Club]
 image: /images/copa-del-rey-second-round-results-1-december-2026-hero-es.jpg
 imageAlt: "Banner de resultados del primer día de la Copa del Rey mostrando la remontada del Cartagena ante el Elche y la victoria en penaltis del Europa ante el Rayo Vallecano"
 canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round-results-1-december-2026-es/
+seo_title: "Resultados de la Copa del Rey: segunda ronda, 1 de diciembre"
 ---
 
 > **Respuesta rápida:** La segunda ronda de la Copa del Rey del martes trajo dos sorpresas de verdad — el Cartagena remontó un 0-3 para ganar 4-3 al Elche tras la prórroga, y el Europa, de Segunda Federación, eliminó al Rayo Vallecano en la tanda de penaltis — mientras el Real Betis, el Girona, el Athletic Club y otros seis equipos avanzaron sin sorpresas.

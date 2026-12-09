@@ -1,6 +1,6 @@
 ---
 title: "Charlotte FC 2-1 Chicago Fire : le but de Toklomati fait l'histoire"
-description: "Charlotte FC – Chicago Fire : le but de Toklomati à la 90e+5 boucle un sweep du premier tour, élimine Lewandowski et envoie Charlotte dans sa première demi-finale de conférence."
+description: "Charlotte FC – Chicago Fire : le but de Toklomati à la 90e+5 conclut le sweep du premier tour et envoie Charlotte en demi-finale de conférence."
 date: 2026-11-29
 time: "11:15"
 updated: 2026-11-29
@@ -11,16 +11,17 @@ translation: charlotte-fc-chicago-fire-toklomati-stoppage-time-winner
 category: MLS
 tags: ["MLS", "Séries éliminatoires MLS", "Charlotte FC", "Chicago Fire", "Idan Toklomati"]
 keywords: ["charlotte fc chicago fire résultat", "but toklomati", "charlotte fc demi-finale de conférence", "lewandowski éliminé playoffs mls", "histoire charlotte fc", "chicago fire éliminé"]
-featured_image: /images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-game-2-hero-fr.jpg
-og_image: /images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-game-2-hero-fr.jpg
+featured_image: /images/charlotte-fc-chicago-fire-game-2-hero-fr.jpg
+og_image: /images/charlotte-fc-chicago-fire-game-2-hero-fr.jpg
 imageAlt: "Charlotte FC 2-1 Chicago Fire : le but de Toklomati à la 90e+5 boucle un sweep de la série"
+seo_title: "Charlotte FC 2-1 Chicago Fire : le but de Toklomati à la 90e+5"
 ---
 
 # Charlotte FC 2-1 Chicago Fire : le but de Toklomati fait l'histoire
 
 Le Bank of America Stadium n'avait jamais vécu ça. Idan Toklomati a frappé à la 5e minute du temps additionnel pour battre Chicago Fire 2-1, boucler un sweep du premier tour et envoyer Charlotte FC dans sa première demi-finale de conférence. La saison de Robert Lewandowski et de Chicago s'achève de la pire des manières : battus deux fois par le même scénario, un coup de poignard dans les arrêts de jeu, lors de deux matchs consécutifs.
 
-![Charlotte FC 2-1 Chicago Fire, Match 2 : le but de Toklomati à la 90e+5 boucle le sweep de la série](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-game-2-hero-fr.jpg)
+![Charlotte FC 2-1 Chicago Fire, Match 2 : le but de Toklomati à la 90e+5 boucle le sweep de la série](/images/charlotte-fc-chicago-fire-game-2-hero-fr.jpg)
 *Match 2 au Bank of America Stadium : Charlotte boucle la série 2-0 avec un nouveau but dans les arrêts de jeu.*
 
 ## Charlotte FC – Chicago Fire : une série forgée dans le temps additionnel
@@ -37,7 +38,7 @@ Chicago a répondu avec patience plutôt qu'avec panique. Les visiteurs ont domi
 
 Le match s'est ensuite transformé en un bras de fer tendu, Chicago installé autour de la surface de Charlotte. Tout semblait filer vers les tirs au but. Puis, à la 5e minute du temps additionnel de la seconde période, Toklomati a récupéré le ballon dans le camp de Chicago, s'est engouffré dans la surface, a servi Pep Biel, et a conclu le retour en une touche depuis l'entrée de la surface.
 
-![Chronologie du Match 2 Charlotte – Chicago Fire, de l'ouverture de Saint-Maximin au but de Toklomati](/images/charlotte-fc-chicago-fire-game-2/charlotte-chicago-match-timeline-fr.jpg)
+![Chronologie du Match 2 Charlotte – Chicago Fire, de l'ouverture de Saint-Maximin au but de Toklomati](/images/charlotte-chicago-match-timeline-fr.jpg)
 *Les trois buts qui ont décidé le Match 2, minute par minute.*
 
 ## Le moment d'Idan Toklomati, et la place de Lewandowski
@@ -48,7 +49,7 @@ L'empreinte de Pep Biel est partout dans cette série. Il a lui-même marqué le
 
 Côté Chicago, Robert Lewandowski a joué tout le match sans être impliqué directement dans aucun des deux buts. Les vrais artisans offensifs ont été Zinckernagel, auteur de sa quatrième passe décisive en autant de matchs de playoffs, et Haile-Selassie, meilleur buteur du club avec 14 buts et 25 buts ou passes cette saison. Le but de Lewandowski en playoffs remonte au Match 1, pas à celui-ci.
 
-![Le but de Toklomati dans le temps additionnel contre Chicago Fire : l'action qui a scellé la série](/images/charlotte-fc-chicago-fire-game-2/idan-toklomati-stoppage-time-winner-fr.jpg)
+![Le but de Toklomati dans le temps additionnel contre Chicago Fire : l'action qui a scellé la série](/images/idan-toklomati-stoppage-time-winner-fr.jpg)
 *Le but de Toklomati, la passe de Biel, et le contexte de la série autour.*
 
 ## Analyse tactique : pourquoi Chicago n'a pas tenu
@@ -61,7 +62,7 @@ La gestion du match par Charlotte a aussi compté. L'équipe a commis 18 fautes 
 
 Le siège final de Chicago autour de la surface de Charlotte n'a jamais trouvé la dernière passe. C'est ce détail qui a séparé les deux équipes.
 
-![Statistiques tactiques Charlotte FC – Chicago Fire : possession, tirs et précision des passes](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-lewandowski-tactical-stats-fr.jpg)
+![Statistiques tactiques Charlotte FC – Chicago Fire : possession, tirs et précision des passes](/images/charlotte-fc-lewandowski-tactical-stats-fr.jpg)
 *Les statistiques du Match 2 : Chicago a maîtrisé le territoire, Charlotte les moments qui comptaient.*
 
 ## Une série à deux coups de poignard dans le temps additionnel
@@ -72,7 +73,7 @@ Pour l'équipe de Gregg Berhalter, c'est une fin brutale à une deuxième partic
 
 Pour Charlotte, sous les ordres de Dean Smith, ce sweep est historique. C'est la première fois du club que Charlotte atteint une demi-finale de conférence, porté par un sang-froid en fin de match qui ressemble désormais à une vraie identité plutôt qu'à un coup de chance.
 
-![Série Charlotte FC – Chicago Fire 2026 : deux matchs, deux buts dans le temps additionnel](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-chicago-fire-series-history-fr.jpg)
+![Série Charlotte FC – Chicago Fire 2026 : deux matchs, deux buts dans le temps additionnel](/images/charlotte-fc-chicago-fire-series-history-fr.jpg)
 *Les deux manches de la série, décidées dans les derniers instants à chaque fois.*
 
 ## Et maintenant, pour Charlotte FC et Chicago Fire ?
@@ -85,7 +86,7 @@ Pour Charlotte, le défi est désormais de prouver que ce parcours est plus qu'u
 
 Suivez la suite des séries sur notre [page des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/) et retrouvez nos analyses sur la [page d'accueil de KickPulse](https://kickpulse-final.vercel.app/).
 
-![Demi-finale de conférence Est de Charlotte FC : prochain adversaire et dates](/images/charlotte-fc-chicago-fire-game-2/charlotte-fc-eastern-conference-semifinal-fr.jpg)
+![Demi-finale de conférence Est de Charlotte FC : prochain adversaire et dates](/images/charlotte-fc-eastern-conference-semifinal-fr.jpg)
 *La suite du parcours de Charlotte après ce sweep historique.*
 
 ### Questions fréquentes

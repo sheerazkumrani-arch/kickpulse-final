@@ -7,6 +7,11 @@ focus_keyword: "Argentina vs Costa Rica 7-0"
 tags: [Argentina, Costa Rica, Nico Paz, Mastantuono, Julián Álvarez, international friendly]
 featured_image: images/argentina-vs-costa-rica-7-0.jpg
 date: 2026-11-18T07:45:00+05:00
+competition: "International friendlies"
+content_type: "report"
+teams: "Argentina, Costa Rica"
+season: "2026"
+seo_title: "Argentina 7-0 Costa Rica: Goals, Scorers and Ratings"
 ---
 
 # Argentina Bounce Back After Uruguay Loss with 7-0 Rout of Costa Rica

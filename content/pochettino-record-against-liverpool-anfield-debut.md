@@ -11,6 +11,11 @@ focus_keyword: "Pochettino record against Liverpool"
 featured_image: /images/pochettino-record-against-liverpool-anfield-debut-hero-banner.jpg
 og_image: /images/pochettino-record-against-liverpool-anfield-debut-hero-banner.jpg
 imageAlt: "Pochettino record against Liverpool infographic: Liverpool vs Manchester United at Anfield, 22 November 2026, with key stats for both teams"
+competition: "Premier League"
+content_type: "preview"
+teams: "Liverpool, Manchester United"
+managers: "Mauricio Pochettino"
+season: "2026-27"
 ---
 
 > **Quick answer:** Mauricio Pochettino's record against Liverpool is 3 wins, 5 draws and 11 defeats in 19 matches, and he is winless in his last eight against them. He makes his Manchester United debut at Anfield today, Sunday 22 November 2026, at 4:30pm UK time (9:30pm PKT). Opta's model makes Liverpool favourites, but their home form this season is poor.

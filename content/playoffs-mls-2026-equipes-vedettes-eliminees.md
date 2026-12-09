@@ -1,6 +1,6 @@
 ---
 title: "Playoffs MLS 2026 : Messi, Lewandowski, Griezmann tous éliminés"
-description: "Toutes les stars ne survivent pas aux playoffs MLS 2026 : Inter Miami, Chicago Fire, Orlando City et le vainqueur du Shield Nashville sont éliminés, tandis que Son (LAFC) et Vancouver restent en lice."
+description: "Playoffs MLS 2026 : Inter Miami, Chicago Fire, Orlando City et Nashville, vainqueur du Shield, sont éliminés. Le LAFC de Son et Vancouver restent en lice."
 date: 2026-11-29
 time: "11:45"
 updated: 2026-11-29
@@ -11,8 +11,8 @@ translation: mls-playoffs-2026-star-teams-eliminated
 category: MLS
 tags: ["MLS", "Séries éliminatoires MLS", "Inter Miami", "Chicago Fire", "Nashville SC", "Orlando City"]
 keywords: ["playoffs mls 2026 surprises", "messi éliminé mls", "lewandowski playoffs mls", "nashville sc éliminé", "griezmann orlando éliminé", "équipes vedettes mls éliminées"]
-featured_image: /images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-hero-fr.jpg
-og_image: /images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-hero-fr.jpg
+featured_image: /images/mls-playoffs-2026-star-teams-eliminated-hero-fr.jpg
+og_image: /images/mls-playoffs-2026-star-teams-eliminated-hero-fr.jpg
 imageAlt: "Playoffs MLS 2026 : Messi, Lewandowski et Griezmann tous éliminés, tandis que Son et Vancouver restent en lice"
 ---
 
@@ -20,7 +20,7 @@ imageAlt: "Playoffs MLS 2026 : Messi, Lewandowski et Griezmann tous éliminés, 
 
 Toutes les grandes stars ne survivent pas aux playoffs MLS 2026. L'Inter Miami de Lionel Messi, le Chicago Fire de Robert Lewandowski, l'Orlando City d'Antoine Griezmann et le vainqueur du Supporters' Shield, Nashville SC, sont tous éliminés. Mais ce n'est pas une déroute totale : Son Heung-min (LAFC) et les Whitecaps de Vancouver, tête de série n°1, sont toujours en lice.
 
-![Infographie Playoffs MLS 2026 : Messi, Lewandowski et Griezmann tous éliminés, tandis que Son et Vancouver restent en lice](/images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-hero-fr.jpg)
+![Infographie Playoffs MLS 2026 : Messi, Lewandowski et Griezmann tous éliminés, tandis que Son et Vancouver restent en lice](/images/mls-playoffs-2026-star-teams-eliminated-hero-fr.jpg)
 *Trois équipes vedettes sont éliminées, deux des plus grands noms de la ligue luttent encore pour la Coupe MLS.*
 
 ## Les plus grandes surprises du premier tour
@@ -29,7 +29,7 @@ Ces playoffs ont été brutaux pour les grands noms. Orlando City est tombé en 
 
 Le point commun : des têtes de série inférieures qui ont frappé. Columbus (n°7) a battu Miami (n°2). Cincinnati (n°9) a battu à la fois Orlando et Nashville, meilleure équipe de la saison régulière. Charlotte (n°5) a battu Chicago (n°4).
 
-![Tableau comparatif des équipes MLS éliminées : Orlando, Inter Miami, Nashville, Chicago Fire et Seattle, avec le tour, l'adversaire et le score](/images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-table-fr.jpg)
+![Tableau comparatif des équipes MLS éliminées : Orlando, Inter Miami, Nashville, Chicago Fire et Seattle, avec le tour, l'adversaire et le score](/images/mls-playoffs-2026-star-teams-eliminated-table-fr.jpg)
 *Chaque équipe vedette éliminée jusqu'ici, et qui l'a battue.*
 
 ## Inter Miami : la deuxième sortie au premier tour de Messi en trois ans
@@ -38,7 +38,7 @@ L'élimination de Miami a été sans appel. La tête de série n°2 a perdu le M
 
 Les chiffres de fond expliquent pourquoi. Miami a encaissé 59 buts cette saison, le pire total de la ligue, malgré 80 buts marqués, le meilleur total. L'exclusion de Gonzalo Luján au Match 1 a privé l'équipe d'un défenseur pour le Match 2, l'arrière gauche Sergio Reguilón s'est blessé, et le club a utilisé trois entraîneurs différents dans la saison. Columbus arrivait sur cinq victoires consécutives. C'est la deuxième fois depuis l'arrivée de Messi en 2023 que Miami sort au premier tour, après une élimination par l'Atlanta United en 2024.
 
-![Infographie des faits clés : les playoffs sans but de Messi, le but de Lewandowski au Match 1, les points record de Nashville, la saison de Griezmann et l'absence de New York en playoffs](/images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-facts-fr.jpg)
+![Infographie des faits clés : les playoffs sans but de Messi, le but de Lewandowski au Match 1, les points record de Nashville, la saison de Griezmann et l'absence de New York en playoffs](/images/mls-playoffs-2026-star-teams-eliminated-facts-fr.jpg)
 *Les chiffres derrière chaque choc, vérifiés auprès des sources officielles.*
 
 ## Nashville SC : une saison record qui se termine sans but
@@ -51,7 +51,7 @@ Ce ne fut pas à sens unique. Nashville a tiré 26 fois sur les deux matchs, plu
 
 L'élimination de Chicago, elle, n'était pas vraiment une surprise : la tête de série n°4 a perdu contre la n°5, Charlotte FC, un écart de classement minime. Lewandowski a marqué au Match 1, perdu 2-1, inscrivant le premier but de sa carrière en playoffs MLS. Au Match 2, également perdu 2-1, il a joué tout le match sans être impliqué dans un but : c'est le but d'Idan Toklomati à la 90e+5, sur une passe de Pep Biel, qui a scellé la rencontre. Sur l'ensemble de la saison régulière, Lewandowski a marqué 10 buts en 21 matchs de championnat.
 
-![Chronologie des éliminations en playoffs MLS : Orlando le 19 novembre, l'Inter Miami le 27 novembre, puis Nashville et Chicago Fire le 28 novembre](/images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-timeline-fr.jpg)
+![Chronologie des éliminations en playoffs MLS : Orlando le 19 novembre, l'Inter Miami le 27 novembre, puis Nashville et Chicago Fire le 28 novembre](/images/mls-playoffs-2026-star-teams-eliminated-timeline-fr.jpg)
 *L'ordre dans lequel les grands noms sont tombés.*
 
 ## Les tueurs de géants : Columbus, Cincinnati et Charlotte
@@ -60,7 +60,7 @@ Trois clubs ont fait le ménage. Columbus Crew a éliminé le champion en titre,
 
 Les playoffs ont aussi été difficiles pour certains des plus grands marchés de la MLS : Red Bull New York, NYCFC, le Toronto FC, San Diego FC, Austin FC, l'Atlanta United, le LA Galaxy et le Minnesota United ont tous manqué les playoffs. C'est la première fois depuis 2009 qu'aucun club de la région de New York ne s'est qualifié. San Diego a connu neuf matchs sans victoire et huit cartons rouges malgré les 14 buts et 14 passes d'Anders Dreyer ; Nicolás Fernández (NYCFC) a inscrit 16 buts et 11 passes, mais son équipe n'a gagné que deux fois après le 31 juillet ; Austin a perdu ses neuf premiers matchs de la saison.
 
-![Projecteur sur les outsiders : Columbus Crew, FC Cincinnati et Charlotte FC, les équipes moins bien classées qui ont éliminé les favoris vedettes de la MLS](/images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-underdogs-fr.jpg)
+![Projecteur sur les outsiders : Columbus Crew, FC Cincinnati et Charlotte FC, les équipes moins bien classées qui ont éliminé les favoris vedettes de la MLS](/images/mls-playoffs-2026-star-teams-eliminated-underdogs-fr.jpg)
 *Les têtes de série inférieures qui ont fait les dégâts cette saison.*
 
 ## Toutes les stars ne sont pas éliminées : qui reste en lice
@@ -69,7 +69,7 @@ Malgré ce carnage, deux des noms les plus connus de la ligue restent en course.
 
 La leçon de ces playoffs est simple : aucune équipe n'est à l'abri grâce à sa seule notoriété. La défense de Miami, le manque de réalisme de Nashville et les occasions manquées d'Orlando dans un seul match décisif ont chacun suffi à mettre fin à une saison vedette. Comme dit l'adage, il n'y a pas de match facile en playoffs — les résultats de cette année le prouvent.
 
-![Infographie des leçons : pourquoi les équipes vedettes de la MLS ont échoué — l'effondrement défensif de Miami, les occasions manquées de Nashville et les problèmes de finition d'Orlando](/images/mls-playoffs-2026-star-teams-eliminated/mls-playoffs-2026-star-teams-eliminated-lessons-fr.jpg)
+![Infographie des leçons : pourquoi les équipes vedettes de la MLS ont échoué — l'effondrement défensif de Miami, les occasions manquées de Nashville et les problèmes de finition d'Orlando](/images/mls-playoffs-2026-star-teams-eliminated-lessons-fr.jpg)
 *Ce qui n'a pas fonctionné pour chacun des plus grands noms de ces playoffs.*
 
 Suivez la suite des séries sur notre [page des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/) et retrouvez nos comptes rendus complets sur la [page d'accueil de KickPulse](https://kickpulse-final.vercel.app/).

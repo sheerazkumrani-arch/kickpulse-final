@@ -3,6 +3,12 @@ title: "Chelsea's Comeback and Atletico 5-6 Betis: Week 49 Roundup"
 description: "Chelsea's 96th-minute comeback, Atletico's wild 5-6 loss to Betis, and Real Madrid's 10-man draw — the biggest football results from 30 Nov–6 Dec."
 date: 2026-12-07
 lang: en
+competition: "Premier League, La Liga"
+content_type: "report"
+teams: "Chelsea, Crystal Palace, Atlético Madrid, Real Betis, Real Madrid"
+season: "2026-27"
+category: "Match reports"
+time: "11:36"
 ---
 
 # KickPulse Final Weekly Roundup: Chelsea's Comeback, Atletico 5-6 Betis and Week 49's Biggest Results
@@ -137,7 +143,7 @@ Real Betis kept scoring. After Atletico built a 2-0 lead and later a 5-4 lead, B
 **What's next for Inter after the Frosinone draw?**
 Inter travel to Borussia Dortmund in the Champions League on Wednesday 9 December, level with Roma on 33 points in Serie A after their 4-4 escape.
 
-Want to follow next week's fixtures as they happen? Check [live scores across all major leagues](/soccer-live-scores/) or jump straight to [Real Madrid's live score page](/real-madrid-live-score/) for their Copa del Rey tie.
+Want to follow next week's fixtures as they happen? Check [live scores across all major leagues](https://kickpulse-football.vercel.app/soccer-live-scores/) or jump straight to [Real Madrid's live score page](https://kickpulse-football.vercel.app/real-madrid-live-score/) for their Copa del Rey tie.
 
 ---
 

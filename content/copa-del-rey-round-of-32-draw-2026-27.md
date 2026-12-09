@@ -9,6 +9,9 @@ category: "Copa del Rey"
 competition: "Copa del Rey"
 image: "/images/copa-del-rey-round-of-32-draw-2026-27-hero-en.jpg"
 imageAlt: "Copa del Rey Round of 32 draw 2026-27 bracket graphic showing Real Madrid, Barcelona, Atletico Madrid and Real Sociedad fixtures"
+content_type: "guide"
+teams: "Real Madrid, Barcelona, Real Ávila, Zaragoza"
+season: "2026-27"
 ---
 
 # Copa del Rey Round of 32 Draw 2026-27: Full Fixtures

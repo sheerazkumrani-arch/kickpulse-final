@@ -1,6 +1,7 @@
 ---
+seo_title: "Blessure de Lamine Yamal : combien de temps sera-t-il absent ?"
 title: "Blessure de Yamal : combien de temps absent, que perd Barcelone ?"
-description: "Le Barça confirme une blessure légère aux ischio-jambiers droits de Yamal, absent jusqu'après Noël. Tous les matchs manqués, et le bilan de sa saison."
+description: "Combien de temps Lamine Yamal sera-t-il absent ? Blessure légère aux ischio-jambiers droits, retour après la trêve de Noël. Matchs manqués et bilan de saison."
 date: "2026-12-04"
 time: "23:52"
 updated: "2026-12-04"
@@ -11,8 +12,8 @@ lang: "fr"
 category: "La Liga"
 tags: ["Lamine Yamal", "Barcelone", "Blessure", "La Liga"]
 keywords: ["blessure Lamine Yamal", "Yamal absence durée", "retour Yamal date", "matchs manqués par Yamal", "statistiques Yamal 2026-27", "Barcelone sans Yamal"]
-featured_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-fr.jpg"
-og_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-fr.jpg"
+featured_image: "/images/yamal-injury-hero-fr.jpg"
+og_image: "/images/yamal-injury-hero-fr.jpg"
 imageAlt: "Infographie sur la blessure de Lamine Yamal avec les prochains matchs et horaires"
 ---
 
@@ -20,7 +21,7 @@ imageAlt: "Infographie sur la blessure de Lamine Yamal avec les prochains matchs
 
 **Dernière mise à jour : 4 décembre 2026, 23h52 PKT**
 
-![Infographie sur la blessure de Lamine Yamal avec les prochains matchs et horaires](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-fr.jpg)
+![Infographie sur la blessure de Lamine Yamal avec les prochains matchs et horaires](/images/yamal-injury-hero-fr.jpg)
 
 ## Que s'est-il passé, et que dit le Barça ?
 
@@ -32,7 +33,7 @@ Précision : en avril 2026, Yamal s'était déchiré les ischio-jambiers de la j
 
 ## Les matchs qu'il va manquer
 
-![Matchs que Lamine Yamal va manquer, avec dates et horaires en PKT](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-fixtures-fr.jpg)
+![Matchs que Lamine Yamal va manquer, avec dates et horaires en PKT](/images/yamal-injury-fixtures-fr.jpg)
 
 | Compétition | Match | Date | Horaire (PKT) |
 |---|---|---|---|
@@ -46,7 +47,7 @@ Le retour le plus tôt réaliste serait le déplacement à Espanyol, annoncé po
 
 ## Sa saison 2026-27 est-elle réussie ?
 
-![Carte des statistiques de la saison 2026-27 de Lamine Yamal : buts et passes jusqu'ici](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-stats-fr.jpg)
+![Carte des statistiques de la saison 2026-27 de Lamine Yamal : buts et passes jusqu'ici](/images/yamal-injury-stats-fr.jpg)
 
 C'est sa meilleure saison statistique à ce jour. Selon ESPN (mis à jour le 4 déc.) : en **Liga**, il a débuté les 15 matchs, avec **12 buts et 11 passes décisives**. En **Ligue des champions**, **3 buts et 4 passes décisives en 4 matchs**.
 
@@ -56,7 +57,7 @@ La saison dernière, il avait terminé avec 16 buts et 11-12 passes décisives e
 
 ## Ce que perd Barcelone sans lui
 
-![Barcelone sans Yamal : faits confirmés contre notre propre analyse](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-impact-fr.jpg)
+![Barcelone sans Yamal : faits confirmés contre notre propre analyse](/images/yamal-injury-impact-fr.jpg)
 
 **Faits confirmés :** Barcelone est en tête de Liga avec 42 points en 15 matchs (14 victoires, 1 défaite) — six points d'avance sur le Real Madrid, huit sur l'Atlético, troisième. Consultez le [classement actuel de Liga](https://kickpulse-final.vercel.app/live-scores) pour les dernières positions. Karim Adeyemi, qui l'a remplacé contre l'Atlético, est cité comme l'option la plus probable à droite, Anthony Gordon étant aussi dans la discussion.
 
@@ -64,7 +65,7 @@ La saison dernière, il avait terminé avec 16 buts et 11-12 passes décisives e
 
 ## Son palmarès à ce jour
 
-![Chronologie du palmarès de Lamine Yamal : palmarès club aux couleurs du Barça, Espagne aux couleurs nationales](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-honours-fr.jpg)
+![Chronologie du palmarès de Lamine Yamal : palmarès club aux couleurs du Barça, Espagne aux couleurs nationales](/images/yamal-injury-honours-fr.jpg)
 
 - **Champion du monde 2026** : l'Espagne a battu l'Argentine 1-0 après prolongation le 19 juillet, Ferran Torres marquant le but vainqueur à la 106e minute sur un centre de la tête de Nico Williams.
 - **Champion d'Europe 2024** avec l'Espagne.
@@ -77,7 +78,7 @@ La saison dernière, il avait terminé avec 16 buts et 11-12 passes décisives e
 
 Voici comment son rendement cette saison se compare à celui de l'an dernier, sur une base équitable par match :
 
-![Comparaison saison 2026-27 vs 2025-26 de Lamine Yamal, rythme par match](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-comparison-fr.jpg)
+![Comparaison saison 2026-27 vs 2025-26 de Lamine Yamal, rythme par match](/images/yamal-injury-comparison-fr.jpg)
 
 Pour suivre la suite de la saison, consultez notre [couverture complète](https://kickpulse-final.vercel.app/) sur Pitchside Notes.
 

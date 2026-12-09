@@ -6,6 +6,11 @@ category: Match previews
 image: /images/japan-vs-paraguay-friendly-preview.jpg
 imageAlt: Japan vs Paraguay international friendly match preview
 author: Pitchside Notes
+competition: "International friendlies"
+content_type: "preview"
+teams: "Japan, Paraguay"
+season: "2026"
+seo_title: "Japan vs Paraguay Preview: Lineups, Form and Kickoff Time"
 ---
 
 International breaks always offer revealing tactical tests, and **Japan vs Paraguay** is one of the sharpest intercontinental matchups on the **International Friendlies** calendar. While Japan bring quick combination play and relentless midfield energy, Paraguay arrive with disciplined defensive organization and physical steel. Before kickoff, walk through these six essential checks for **Japan vs Paraguay today match** coverage and follow [Japan vs Paraguay live score updates on KickPulse](https://kickpulse-football.vercel.app/).

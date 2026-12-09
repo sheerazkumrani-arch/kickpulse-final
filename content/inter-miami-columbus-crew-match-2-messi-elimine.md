@@ -11,8 +11,8 @@ translation: inter-miami-vs-columbus-crew-game-2-messi-eliminated
 category: MLS
 tags: ["MLS", "Playoffs MLS", "Inter Miami", "Columbus Crew", "Lionel Messi"]
 keywords: ["inter miami columbus crew", "inter miami éliminé", "messi éliminé playoffs mls", "pourquoi inter miami a perdu", "messi columbus crew", "avenir messi inter miami"]
-featured_image: /images/inter-miami-columbus-game-2/inter-miami-columbus-crew-game-2-hero-fr.jpg
-og_image: /images/inter-miami-columbus-game-2/inter-miami-columbus-crew-game-2-hero-fr.jpg
+featured_image: /images/inter-miami-columbus-crew-game-2-hero-fr.jpg
+og_image: /images/inter-miami-columbus-crew-game-2-hero-fr.jpg
 imageAlt: "Columbus Crew 1-0 Inter Miami : infographie du Match 2, Miami éliminé 2-0 dans la série"
 ---
 
@@ -20,7 +20,7 @@ imageAlt: "Columbus Crew 1-0 Inter Miami : infographie du Match 2, Miami élimin
 
 L'Inter Miami ne défendra pas son titre. Le champion MLS en titre s'est incliné 1-0 sur la pelouse de Columbus Crew, vendredi soir, lors du Match 2 du premier tour des playoffs. Le but de Santiago Rodríguez, deux minutes après le début du temps additionnel, clôt la série 2-0. Miami a souvent eu le ballon et les meilleures occasions. Voici pourquoi cela n'a pas suffi.
 
-![Columbus Crew 1-0 Inter Miami, Match 2 : Miami éliminé 2-0 dans la série](/images/inter-miami-columbus-game-2/inter-miami-columbus-crew-game-2-hero-fr.jpg)
+![Columbus Crew 1-0 Inter Miami, Match 2 : Miami éliminé 2-0 dans la série](/images/inter-miami-columbus-crew-game-2-hero-fr.jpg)
 *Match 2 au ScottsMiracle-Gro Field : Columbus remporte la série 2-0 grâce à un but à la 92e minute.*
 
 ## Inter Miami – Columbus Crew : la nuit où le champion est tombé
@@ -39,7 +39,7 @@ La seconde période a été une suite d'occasions manquées. À la 64e, St. Clai
 
 Puis, à la 92e minute, Anass Zaroury a centré et Rodríguez a conclu de près après un cafouillage.
 
-![Chronologie de Columbus – Inter Miami, du coup franc de Messi au but de Rodríguez](/images/inter-miami-columbus-game-2/columbus-inter-miami-match-timeline-fr.jpg)
+![Chronologie de Columbus – Inter Miami, du coup franc de Messi au but de Rodríguez](/images/columbus-inter-miami-match-timeline-fr.jpg)
 *Les six moments qui ont décidé le Match 2.*
 
 ## La performance de Lionel Messi : a-t-il été assez soutenu ?
@@ -50,7 +50,7 @@ ESPN souligne que Columbus a réduit ses espaces sur les deux matchs. L'entraîn
 
 Le vrai problème était autour de lui. Berterame, la grande recrue de l'intersaison, a manqué deux occasions, dont cette tête tardive. Messi a fini la saison 2026 avec 26 buts et 17 passes décisives. En deux matchs de playoffs, Miami n'a pas marqué.
 
-![Performance de Lionel Messi contre Columbus Crew : les chiffres clés](/images/inter-miami-columbus-game-2/messi-performance-vs-columbus-fr.jpg)
+![Performance de Lionel Messi contre Columbus Crew : les chiffres clés](/images/messi-performance-vs-columbus-fr.jpg)
 *La soirée de Messi en chiffres, avec son bilan de la saison régulière.*
 
 ## Analyse tactique : où l'Inter Miami a perdu le contrôle
@@ -63,7 +63,7 @@ Notre analyse : la clé, c'est l'endroit où Columbus a défendu. Le Crew a lais
 
 Columbus n'avait besoin que de quelques attaques propres. Rodríguez a réussi sept dribbles et tenté quatre tirs, selon Athlon. Quand Miami s'est découvert en fin de match, il était au bon endroit.
 
-![Analyse tactique Inter Miami – Columbus Crew : possession, tirs et coups de pied arrêtés](/images/inter-miami-columbus-game-2/inter-miami-columbus-tactical-stats-fr.jpg)
+![Analyse tactique Inter Miami – Columbus Crew : possession, tirs et coups de pied arrêtés](/images/inter-miami-columbus-tactical-stats-fr.jpg)
 *Les statistiques du Match 2 : un duel équilibré, tranché dans la surface.*
 
 ## L'élimination de l'Inter Miami : une saison à court de réponses
@@ -76,7 +76,7 @@ L'équipe s'est-elle battue ? Son entraîneur le pense. González estime que ses
 
 Courtois a salué un groupe resté fidèle à son plan. Columbus a gagné huit matchs de suite et a battu le champion 4-0 sur l'ensemble de la série.
 
-![Élimination de l'Inter Miami : Match 1 et Match 2 contre Columbus Crew](/images/inter-miami-columbus-game-2/inter-miami-playoff-elimination-series-fr.jpg)
+![Élimination de l'Inter Miami : Match 1 et Match 2 contre Columbus Crew](/images/inter-miami-playoff-elimination-series-fr.jpg)
 *Deux matchs, aucun but : comment la série a échappé à Miami.*
 
 ## Et maintenant, quel avenir pour Messi et l'Inter Miami ?
@@ -89,7 +89,7 @@ La leçon est claire : Miami doit trouver comment percer une défense basse et o
 
 Suivez la suite du premier tour sur notre [page des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/) et retrouvez nos analyses sur la [page d'accueil de KickPulse](https://kickpulse-final.vercel.app/).
 
-![Avenir de Messi et de l'Inter Miami : calendrier et compétitions 2027](/images/inter-miami-columbus-game-2/what-next-messi-inter-miami-fr.jpg)
+![Avenir de Messi et de l'Inter Miami : calendrier et compétitions 2027](/images/what-next-messi-inter-miami-fr.jpg)
 *Prochaines étapes pour Miami : décisions d'effectif, puis reprise le 19 février.*
 
 ### Questions fréquentes

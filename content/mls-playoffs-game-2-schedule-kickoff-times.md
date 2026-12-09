@@ -1,27 +1,34 @@
 ---
+seo_title: "MLS Playoffs Game 2 Schedule: Kickoff Times & Results"
 title: "MLS Playoffs Game 2 Schedule: Kickoff Times, Series Scores and Who Can Go Out"
-description: "MLS playoffs Game 2 schedule for 27-28 Nov 2026: all eight Round One kickoff times in ET, UK and Pakistan time, series scores and who faces elimination."
+description: "MLS playoffs Game 2 schedule (27-28 Nov 2026): kickoff times in ET, UK and Pakistan time, series scores, every Game 2 result and the Conference Finals."
 date: 2026-11-27
 time: "14:55"
-updated: 2026-11-27
+updated: "2026-12-09"
 author: "Sheeraz Khan"
 slug: mls-playoffs-game-2-schedule-kickoff-times
 lang: en
 category: Guides
 tags: ["MLS", "MLS Cup Playoffs", "Inter Miami", "Nashville SC", "Schedule"]
 keywords: ["mls playoffs game 2 schedule", "mls games tonight", "mls matches today", "mls playoffs schedule this weekend", "mls kickoff time pakistan"]
-featured_image: /images/mls-playoffs-game-2/mls-playoffs-game-2-schedule-en.jpg
-og_image: /images/mls-playoffs-game-2/mls-playoffs-game-2-schedule-en.jpg
+featured_image: /images/mls-playoffs-game-2-schedule-en.jpg
+og_image: /images/mls-playoffs-game-2-schedule-en.jpg
 imageAlt: "MLS playoffs Game 2 schedule with kickoff times for all eight Round One series"
+competition: "MLS"
+content_type: "guide"
+teams: "Inter Miami, Nashville SC"
+season: "2026"
 ---
 
 # MLS Playoffs Game 2 Schedule: Kickoff Times, Series Scores and Who Can Go Out
+
+> **Update, 9 December 2026:** Round One is finished, and so are the Conference Semifinals. Both **Conference Finals are on Saturday 12 December**: New England Revolution vs Charlotte FC at 6:30 PM ET (11:30 PM UK, Sunday 4:30 AM PKT) and Vancouver Whitecaps vs St. Louis CITY SC at 9:00 PM ET (Sunday 2:00 AM UK, 7:00 AM PKT). MLS Cup is on Friday 18 December. Game 2 reports: [Inter Miami vs Columbus Crew](/articles/inter-miami-vs-columbus-crew-game-2-messi-eliminated/), [Charlotte FC 2-1 Chicago Fire](/articles/charlotte-fc-chicago-fire-toklomati-stoppage-time-winner/), [FC Dallas vs Portland Timbers](/articles/fc-dallas-portland-timbers-shootout-western-semifinal-preview/), [Real Salt Lake vs Vancouver Whitecaps](/articles/real-salt-lake-vs-vancouver-whitecaps-playoff-analysis/). Full guide: [MLS Cup Playoffs 2026 schedule and format](/articles/mls-cup-playoffs-2026-schedule-format-round-one/).
 
 > **Quick answer:** All eight MLS Cup Playoffs Round One Game 2 matches are played on Friday 27 and Saturday 28 November 2026 (US time). The weekend opens with Columbus Crew vs Inter Miami at 8:00 PM ET on Friday, which is 1:00 AM UK time and 6:00 AM Pakistan time on Saturday. Every Game 1 produced a winner, so all eight leaders can finish their series this weekend.
 
 *Last updated: 27 November 2026, 2:00 PM PKT. Times checked against the KickPulse fixture feed and official club announcements. Kickoff times can change, so check the live page on match day.*
 
-![MLS playoffs Game 2 schedule for all eight Round One series](/images/mls-playoffs-game-2/mls-playoffs-game-2-schedule-en.jpg)
+![MLS playoffs Game 2 schedule for all eight Round One series](/images/mls-playoffs-game-2-schedule-en.jpg)
 *All eight Game 2 fixtures, with kickoff times in ET and Pakistan time and the series score.*
 
 ## Why this weekend matters
@@ -49,7 +56,7 @@ The table lists every Game 2 in kickoff order. The first named team is the home 
 
 You can follow every one of these on our [MLS live scores page](https://kickpulse-football.vercel.app/mls-live-scores/), where kickoff times are shown in your own time zone automatically.
 
-![Timeline of MLS playoff Game 2 kickoff times from Friday to Saturday night](/images/mls-playoffs-game-2/mls-game-2-kickoff-timeline-en.jpg)
+![Timeline of MLS playoff Game 2 kickoff times from Friday to Saturday night](/images/mls-game-2-kickoff-timeline-en.jpg)
 *Game 2 kickoff timeline, from Friday night to late Saturday (US Eastern time).*
 
 ## How the Round One series work
@@ -58,7 +65,7 @@ Each Round One series is best of three. A win earns the series point, and a draw
 
 That is why so many Game 2s are on the road for the leaders. If the trailing team wins on Saturday, the series goes to Game 3. Inter Miami vs Columbus Game 3 is already set for Wednesday 2 December at 7:30 PM ET (Thursday 3 December, 5:30 AM in Pakistan). According to the KickPulse fixture feed, New England vs Philadelphia would be played at 7:00 PM ET the same evening.
 
-![MLS Round One best-of-three series format diagram](/images/mls-playoffs-game-2/mls-round-one-best-of-three-format-en.jpg)
+![MLS Round One best-of-three series format diagram](/images/mls-round-one-best-of-three-format-en.jpg)
 *How a Round One series works: three games at most, and a draw goes straight to penalties.*
 
 ## Eastern Conference: can Miami and Nashville survive?
@@ -71,7 +78,7 @@ That is why so many Game 2s are on the road for the leaders. If the trailing tea
 
 **Philadelphia vs New England** is a different story. New England, the higher seed, won 2-0 at home and can close the series at Subaru Park.
 
-![Eastern Conference Game 1 results showing Inter Miami and Nashville must win Game 2](/images/mls-playoffs-game-2/mls-eastern-conference-game-2-stakes-en.jpg)
+![Eastern Conference Game 1 results showing Inter Miami and Nashville must win Game 2](/images/mls-eastern-conference-game-2-stakes-en.jpg)
 *Eastern Conference: three higher seeds lost Game 1. Points are from the regular-season table.*
 
 ## Western Conference: the favourites are in control
@@ -80,7 +87,7 @@ The West has gone mostly to plan. Vancouver, the top seed in the West, beat Real
 
 The late games are worth noting for viewers in Pakistan and South Asia. LAFC vs St. Louis and Portland vs Dallas start at 6:30 AM and 8:30 AM PKT on Sunday morning, which is easier to watch than the Saturday-night games in the middle of the night.
 
-![Western Conference Game 1 winners with regular-season points](/images/mls-playoffs-game-2/mls-western-conference-game-1-results-en.jpg)
+![Western Conference Game 1 winners with regular-season points](/images/mls-western-conference-game-1-results-en.jpg)
 *Western Conference Game 1 winners and their regular-season points.*
 
 ## What to watch for
@@ -89,7 +96,7 @@ The late games are worth noting for viewers in Pakistan and South Asia. LAFC vs 
 - **Penalty shootouts:** a draw goes straight to penalties, so late-game drama is built into every match.
 - **Time zone traps:** the Saturday games run from midday to late night in the US, which means the early hours of Sunday in the UK and Pakistan.
 
-![MLS kickoff times converted to US Eastern, UK and Pakistan time](/images/mls-playoffs-game-2/mls-kickoff-times-et-uk-pakistan-en.jpg)
+![MLS kickoff times converted to US Eastern, UK and Pakistan time](/images/mls-kickoff-times-et-uk-pakistan-en.jpg)
 *How the same kickoff looks in US Eastern, UK and Pakistan time (winter offsets).*
 
 ## Follow every Game 2 live

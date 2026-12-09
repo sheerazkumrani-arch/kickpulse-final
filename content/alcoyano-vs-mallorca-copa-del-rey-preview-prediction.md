@@ -11,6 +11,10 @@ category: "Copa del Rey"
 tags: ["Alcoyano vs Mallorca", "Alcoyano vs Mallorca prediction", "Copa del Rey 2026", "Copa del Rey first round", "Copa del Rey prediction", "Alcoyano", "Mallorca", "Estadio El Collao", "football preview"]
 image: "/images/copa-del-rey-alcoyano-vs-mallorca-hero-banner.jpg"
 image_alt: "Alcoyano vs Mallorca Copa del Rey 2026 first round banner with date, kick-off time and Estadio El Collao"
+competition: "Copa del Rey"
+content_type: "preview"
+teams: "Alcoyano, Mallorca"
+season: "2026-27"
 ---
 
 # Alcoyano vs Mallorca Prediction, Kick-Off Time, TV & Team News – Copa del Rey 2026

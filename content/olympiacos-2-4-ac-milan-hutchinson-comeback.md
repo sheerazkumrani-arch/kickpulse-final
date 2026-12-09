@@ -12,6 +12,10 @@ focus_keyword: "Olympiacos 2-4 AC Milan"
 featured_image: /images/olympiacos-milan-uel-md5-hero.jpg
 og_image: /images/olympiacos-milan-uel-md5-hero.jpg
 imageAlt: "Olympiacos 2-4 AC Milan result graphic: Milan came from 2-0 down in Europa League matchday 5"
+competition: "Europa League"
+content_type: "report"
+teams: "Olympiacos, AC Milan"
+season: "2026-27"
 ---
 
 # Olympiacos 2-4 AC Milan: Hutchinson Inspires a Wild Europa League Comeback
@@ -103,74 +107,3 @@ On six points, 21st on the night according to Sky Sports and Goal. Follow every 
 - Goal, table positions after the match (26 Nov 2026): https://www.goal.com/en-in/news/ac-milan-thank-hutchinson-for-phenomenal-comeback-in-greece/blta99e006f514bda6c
 - Sky Sports Europa League table (updated 26 Nov 2026, 7:22 PM UK): https://www.skysports.com/europa-league-table
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "NewsArticle",
-      "headline": "Olympiacos 2-4 AC Milan: Hutchinson Inspires Comeback",
-      "description": "Olympiacos 2-4 AC Milan: Milan came from 2-0 down in Piraeus as Hutchinson scored one and made two. Goals, timeline, key stats and table impact.",
-      "datePublished": "2026-11-27T01:15:00+05:00",
-      "dateModified": "2026-11-27T01:15:00+05:00",
-      "author": {
-        "@type": "Person",
-        "name": "Sheeraz Khan"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "KickPulse",
-        "url": "https://kickpulse-football.vercel.app/"
-      },
-      "mainEntityOfPage": "https://kickpulse-football.vercel.app/articles/olympiacos-2-4-ac-milan-hutchinson-comeback/",
-      "image": [
-        "https://kickpulse-football.vercel.app/images/olympiacos-milan-uel-md5-hero.jpg",
-        "https://kickpulse-football.vercel.app/images/olympiacos-milan-uel-md5-section-1-timeline.jpg",
-        "https://kickpulse-football.vercel.app/images/olympiacos-milan-uel-md5-section-2-score-card.jpg",
-        "https://kickpulse-football.vercel.app/images/olympiacos-milan-uel-md5-section-3-hutchinson-pulisic.jpg",
-        "https://kickpulse-football.vercel.app/images/olympiacos-milan-uel-md5-section-4-milan-season.jpg",
-        "https://kickpulse-football.vercel.app/images/olympiacos-milan-uel-md5-section-5-europa-league-table.jpg"
-      ],
-      "inLanguage": "en",
-      "keywords": "Olympiacos 2-4 AC Milan, Olympiacos vs AC Milan score, Hutchinson, Pulisic, Milan Europa League comeback, Europa League table"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What was the Olympiacos vs AC Milan score?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AC Milan won 4-2 away to Olympiacos on 26 November 2026, in Europa League matchday 5. Milan had trailed 2-0."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who scored in Olympiacos 2-4 AC Milan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For Milan: Hutchinson (56'), Cissè (63'), Pulisic (71') and Moreira (90+5'). For Olympiacos: a Maignan own goal (31') and Jota Silva (49')."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who was the star player in Olympiacos vs AC Milan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Omari Hutchinson, with one goal and two assists. Pulisic also scored and set up the fourth goal."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where is AC Milan in the Europa League table?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "On six points, 21st on the night according to Sky Sports and Goal. Follow every result on our live football scores page."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>

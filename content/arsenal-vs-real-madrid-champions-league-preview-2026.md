@@ -8,11 +8,17 @@ seo_title: "Arsenal vs Real Madrid Preview: Perfect vs Unbeaten, Matchday 6"
 meta_description: "Unbeaten Arsenal host perfect Real Madrid at the Emirates. Records, head-to-head, team news, predicted lineups and kickoff times including Pakistan time."
 author: "KickPulse Final Editorial Team"
 category: "Champions League"
+competition: "Champions League"
+content_type: "preview"
+teams: "Arsenal, Real Madrid"
+players: "Kylian Mbappé"
+managers: "Mikel Arteta, José Mourinho"
+season: "2026-27"
 ---
 
 # Arsenal vs Real Madrid: Europe's Perfect Leaders Meet the Tightest Defence at the Emirates
 
-![Hero banner reading PERFECT vs UNBEATEN for Arsenal vs Real Madrid, Champions League Matchday 6, with kickoff times in CET, GMT, ET and PKT](/static/images/arsenal-real-madrid-hero-en.jpg "Arsenal vs Real Madrid, Emirates Stadium, Matchday 6")
+![Hero banner reading PERFECT vs UNBEATEN for Arsenal vs Real Madrid, Champions League Matchday 6, with kickoff times in CET, GMT, ET and PKT](/images/arsenal-real-madrid-hero-en.jpg "Arsenal vs Real Madrid, Emirates Stadium, Matchday 6")
 
 Real Madrid have won all five of their Champions League games this season. Arsenal have not lost any of theirs. On Wednesday night at the Emirates Stadium, one of those records could end. The match also brings back one of football's longest-running rivalries in the dugout: Mikel Arteta against José Mourinho, a manager who has caused Arsenal problems for two decades.
 
@@ -26,7 +32,7 @@ For Madrid, the game is about the race for first place. Paris Saint-Germain are 
 
 ## Perfect vs Unbeaten: Two Very Different Records
 
-![Record comparison graphic showing Real Madrid five wins from five and Arsenal three wins and two draws, with goals scored and conceded](/static/images/arsenal-real-madrid-records-en.jpg "Perfect vs unbeaten: the two league-phase records")
+![Record comparison graphic showing Real Madrid five wins from five and Arsenal three wins and two draws, with goals scored and conceded](/images/arsenal-real-madrid-records-en.jpg "Perfect vs unbeaten: the two league-phase records")
 
 The two records look similar at first, but the numbers behind them are very different. Madrid have beaten Inter Milan, Roma, AEK Athens, RB Leipzig and, most recently, PSV Eindhoven 5-1. They have scored 18 goals. But they have also conceded eight and have not kept a single Champions League clean sheet this season.
 
@@ -36,7 +42,7 @@ One more statistic adds to the intrigue: Real Madrid have not drawn any of their
 
 ## Arsenal's Draw Problem: Solid at the Back, Short of Goals
 
-![Bar graphic comparing Real Madrid's 18 goals scored and 8 conceded with Arsenal's 9 scored and 4 conceded in the league phase](/static/images/arsenal-real-madrid-attack-defence-en.jpg "Attack vs defence: goals for and against after five matchdays")
+![Bar graphic comparing Real Madrid's 18 goals scored and 8 conceded with Arsenal's 9 scored and 4 conceded in the league phase](/images/arsenal-real-madrid-attack-defence-en.jpg "Attack vs defence: goals for and against after five matchdays")
 
 According to ESPN, this is Arsenal's first run of five straight draws in the 2000s. Four of those draws came in the Premier League and one in the Champions League, a 1-1 at home to Borussia Dortmund. Arsenal have conceded in all five, which is unusual for a team known for its defensive organisation.
 
@@ -54,7 +60,7 @@ Madrid's European pattern is clear: they score freely, but they also concede. Th
 
 ## A History Madrid Can't Shake
 
-![Head-to-head timeline showing Arsenal's 2006 win at the Bernabeu and 2025 quarter-final victory, with Real Madrid yet to beat Arsenal in four UEFA meetings](/static/images/arsenal-real-madrid-h2h-en.jpg "Arsenal vs Real Madrid: four UEFA meetings, no Madrid wins")
+![Head-to-head timeline showing Arsenal's 2006 win at the Bernabeu and 2025 quarter-final victory, with Real Madrid yet to beat Arsenal in four UEFA meetings](/images/arsenal-real-madrid-h2h-en.jpg "Arsenal vs Real Madrid: four UEFA meetings, no Madrid wins")
 
 Few clubs have a better record against Real Madrid than Arsenal. The clubs have met four times in UEFA competition. Arsenal have won three and drawn one, and Madrid have never beaten them in a competitive match.
 
@@ -64,7 +70,7 @@ Arteta's record against Spanish clubs is also strong: eight wins and one draw fr
 
 ## Key Battles: Rice vs Bellingham, Gabriel vs Mbappé
 
-![Streaks panel showing Arsenal's five straight draws, Real Madrid's 35 Champions League games without a draw, Mbappe on 76 Champions League goals and Arteta's unbeaten record against Spanish clubs](/static/images/arsenal-real-madrid-streaks-en.jpg "The streaks and records at stake at the Emirates")
+![Streaks panel showing Arsenal's five straight draws, Real Madrid's 35 Champions League games without a draw, Mbappe on 76 Champions League goals and Arteta's unbeaten record against Spanish clubs](/images/arsenal-real-madrid-streaks-en.jpg "The streaks and records at stake at the Emirates")
 
 The midfield battle is likely to decide this game. Declan Rice has to stop Bellingham finding space between Arsenal's lines, while also providing the forward passing that Arsenal have lacked. In defence, Gabriel's duel with Mbappé, or with Vinícius if Mbappé is not fully fit, will test Arsenal's back line. Expect Arsenal to defend in a compact shape and press high only at selected moments, to avoid leaving space behind for Madrid's fast forwards.
 
@@ -95,7 +101,7 @@ Viewers in Pakistan should note that the match starts after midnight, early on T
 
 ## What the Result Means for the Top Eight
 
-![League-phase table showing Real Madrid top and Arsenal seventh with the top-eight automatic qualification line](/static/images/arsenal-real-madrid-table-en.jpg "The race for the top eight after Matchday 5")
+![League-phase table showing Real Madrid top and Arsenal seventh with the top-eight automatic qualification line](/images/arsenal-real-madrid-table-en.jpg "The race for the top eight after Matchday 5")
 
 A Madrid win would take them to 18 points and keep their perfect record. It would also leave Arsenal relying on other results to stay in the top eight. A draw would end Madrid's 35-game run without a draw and keep Arsenal's unbeaten record, though Arsenal would remain under pressure from the teams just below them. An Arsenal win would take them to 14 points and end Madrid's perfect start.
 

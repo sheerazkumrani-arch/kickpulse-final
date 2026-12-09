@@ -1,17 +1,18 @@
 ---
 title: "Résultats de la Coupe du Roi : Remontées, Surprises et les Cinq Matchs Qui Ont Tenu Leurs Promesses"
-description: "Résultats complets et comptes rendus du deuxième tour de la Coupe du Roi du 1er décembre 2026, dont la remontée 4-3 de Carthagène contre Elche et la victoire de l'Europa aux tirs au but contre le Rayo Vallecano."
+description: "Résultats du deuxième tour de la Coupe du Roi du 1er décembre 2026 : la remontée 4-3 de Carthagène contre Elche et l'Europa aux tirs au but."
 slug: copa-del-rey-second-round-results-1-december-2026-fr
 lang: fr
 translation: copa-del-rey-second-round-results-1-december-2026
-date: "2 décembre 2026"
-time: "19h10 PKT"
+date: "2026-12-02"
+time: "19:10"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [Coupe du Roi, Carthagène, Elche, CE Europa, Rayo Vallecano, Real Betis, Girona, Athletic Club]
 image: /images/copa-del-rey-second-round-results-1-december-2026-hero-fr.jpg
 imageAlt: "Bannière des résultats du premier jour de la Coupe du Roi montrant la remontée de Carthagène face à Elche et la victoire aux tirs au but de l'Europa contre le Rayo Vallecano"
 canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round-results-1-december-2026-fr/
+seo_title: "Coupe du Roi : résultats du deuxième tour du 1er décembre"
 ---
 
 > **Réponse rapide :** Le deuxième tour de la Coupe du Roi de mardi a livré deux véritables surprises — Carthagène est revenu de 3-0 pour battre Elche 4-3 après prolongation, et l'Europa de troisième division a éliminé le Rayo Vallecano aux tirs au but — tandis que le Real Betis, le Girona, l'Athletic Club et six autres clubs se sont qualifiés sans encombre.

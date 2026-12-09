@@ -5,7 +5,12 @@ description: Write 120-155 characters: what the reader gets from this article, w
 date: 2026-11-24
 time: 18:30
 category: Match previews
-competition:
+competition: MLS
+content_type: preview
+teams: Team A, Team B
+players:
+managers:
+season: 2026-27
 image: /images/team-a-vs-team-b.jpg
 imageAlt: Describe what the picture shows
 key_takeaways: First key point | Second key point | Third key point

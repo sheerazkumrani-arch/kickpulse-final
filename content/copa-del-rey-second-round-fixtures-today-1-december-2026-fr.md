@@ -13,6 +13,7 @@ focus_keyword: "Coupe du Roi aujourd'hui"
 featured_image: /images/copa-del-rey-second-round-fixtures-today-1-december-2026-hero-fr.jpg
 og_image: /images/copa-del-rey-second-round-fixtures-today-1-december-2026-hero-fr.jpg
 imageAlt: "Bannière du deuxième tour de la Coupe du Roi, 1er décembre 2026, dix matchs en Espagne"
+seo_title: "Coupe du Roi : programme du deuxième tour du 1er décembre"
 ---
 
 > **Réponse rapide :** Dix matchs du deuxième tour de la Coupe du Roi se jouent en Espagne ce mardi 1er décembre 2026, avec en tête d'affiche Numancia-Athletic Club, Extremadura-Real Betis et Huesca-Girona. Le Real Madrid, le Barça, l'Atlético de Madrid et la Real Sociedad sont absents aujourd'hui : exemptés jusqu'aux seizièmes de finale grâce à leur qualification pour la Supercoupe d'Espagne.

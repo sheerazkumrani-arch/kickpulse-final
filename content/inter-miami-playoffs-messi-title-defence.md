@@ -8,6 +8,11 @@ tags: ["Inter Miami", "Lionel Messi", "MLS Cup Playoffs", "Columbus Crew", "MLS 
 focus_keyword: "Inter Miami playoffs"
 featured_image: /images/inter-miami-playoffs-crisis-hero-banner.jpg
 og_image: /images/inter-miami-playoffs-crisis-hero-banner.jpg
+competition: "MLS"
+content_type: "analysis"
+teams: "Inter Miami, Columbus Crew"
+players: "Lionel Messi"
+season: "2026"
 ---
 
 # Inter Miami Playoffs: Can Messi Save the Title Defence?

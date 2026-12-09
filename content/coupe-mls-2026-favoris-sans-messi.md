@@ -11,8 +11,8 @@ translation: mls-cup-2026-without-messi-crown
 category: MLS
 tags: ["Coupe MLS", "Séries éliminatoires MLS", "Inter Miami", "Columbus Crew", "Lionel Messi"]
 keywords: ["Coupe MLS 2026 sans Messi", "favoris Coupe MLS 2026", "Messi éliminé MLS", "qui peut gagner la Coupe MLS 2026", "surprises séries éliminatoires MLS 2026", "Inter Miami éliminé"]
-featured_image: /images/mls-cup-2026-without-messi-crown/mls-crown-hero-fr.jpg
-og_image: /images/mls-cup-2026-without-messi-crown/mls-crown-hero-fr.jpg
+featured_image: /images/mls-crown-hero-fr.jpg
+og_image: /images/mls-crown-hero-fr.jpg
 imageAlt: "Le Columbus Crew élimine Lionel Messi et l'Inter Miami des séries éliminatoires de la Coupe MLS 2026"
 ---
 
@@ -20,7 +20,7 @@ imageAlt: "Le Columbus Crew élimine Lionel Messi et l'Inter Miami des séries �
 
 Lionel Messi et le champion en titre, l'Inter Miami, sont éliminés des séries éliminatoires de la Coupe MLS 2026, balayés 2-0 par le Columbus Crew au premier tour. Avec la plus grande star de la ligue hors course, le Vancouver Whitecaps FC, le FC Dallas, le Charlotte FC et le FC Cincinnati ont déjà obtenu leur place en demi-finale de conférence, tandis que trois matchs décisifs le 3 décembre détermineront qui les rejoint. Voici où en est vraiment la course à la couronne.
 
-![Le Columbus Crew élimine Lionel Messi et l'Inter Miami des séries éliminatoires de la Coupe MLS 2026](/images/mls-cup-2026-without-messi-crown/mls-crown-hero-fr.jpg)
+![Le Columbus Crew élimine Lionel Messi et l'Inter Miami des séries éliminatoires de la Coupe MLS 2026](/images/mls-crown-hero-fr.jpg)
 *La défense du titre de Messi s'est arrêtée à Columbus : la course à la Coupe MLS 2026 est désormais totalement ouverte.*
 
 ## Comment l'Inter Miami de Messi a tout gagné en 2025, et comment Columbus y a mis fin en 2026
@@ -29,7 +29,7 @@ Il y a un an, cette ligue appartenait à Messi, à lui de la perdre. Le 6 décem
 
 Douze mois plus tard, l'histoire s'est inversée. L'Inter Miami abordait les séries éliminatoires 2026 comme deuxième tête de série à l'Est, face à un Columbus Crew septième tête de série. Columbus a remporté le Match 1, 3-0, au Nu Stadium le 21 novembre, puis a bouclé la série avec une victoire 1-0 au ScottsMiracle-Gro Field le 27 novembre : Santiago Rodríguez a marqué deux minutes après le début du temps additionnel, le gardien Patrick Schulte complétant le blanchissage. Notre analyse : ESPN a lui-même décrit une équipe sans identité propre au-delà de sa plus grande star, un constat juste pour un Miami qui n'a jamais retrouvé son meilleur niveau sur les deux matchs.
 
-![Comparaison de forme tactique des quatre équipes qui ont balayé leur série du premier tour dans les séries éliminatoires de la Coupe MLS 2026](/images/mls-cup-2026-without-messi-crown/mls-crown-form-fr.jpg)
+![Comparaison de forme tactique des quatre équipes qui ont balayé leur série du premier tour dans les séries éliminatoires de la Coupe MLS 2026](/images/mls-crown-form-fr.jpg)
 *FC Dallas, Vancouver, Charlotte et Columbus ont tous remporté leur série du premier tour sans perdre un seul match.*
 
 ## Qui joue le meilleur football en ce moment
@@ -38,7 +38,7 @@ En retirant l'équipe de Messi de l'équation, un autre groupe d'équipes semble
 
 À l'Est, le Charlotte FC a vécu son meilleur parcours de séries éliminatoires de l'histoire du club, balayant le Chicago Fire 2-0 pour atteindre une première demi-finale de conférence, où il recevra le FC Cincinnati, pour la toute première confrontation en séries éliminatoires entre les deux clubs. Le Columbus Crew, qui vient d'éliminer Messi, recevra en demi-finale de l'Est l'équipe qui survivra entre le New England Revolution et le Philadelphia Union lors de leur propre Match 3.
 
-![FC Dallas, Vancouver Whitecaps, Charlotte FC et Columbus Crew en tête des nouveaux favoris de la Coupe MLS 2026](/images/mls-cup-2026-without-messi-crown/mls-crown-favourites-fr.jpg)
+![FC Dallas, Vancouver Whitecaps, Charlotte FC et Columbus Crew en tête des nouveaux favoris de la Coupe MLS 2026](/images/mls-crown-favourites-fr.jpg)
 *Quatre équipes ont déjà obtenu leur billet pour les demi-finales de conférence.*
 
 ## Les outsiders et les plus grandes surprises du tableau
@@ -47,7 +47,7 @@ Aucune histoire ne résume mieux l'imprévisibilité des séries éliminatoires 
 
 Le parcours de Cincinnati et la première demi-finale de conférence de Charlotte sont les histoires d'« outsiders » les plus évidentes encore en lice. Ajoutez à cela ce fait historique : il s'agit de la première phase finale depuis 2009 sans aucune équipe de la région métropolitaine de New York (ni les Red Bulls ni le NYCFC n'ont été qualifiés), et l'Est en particulier ne ressemble en rien à ce que sa saison régulière laissait présager.
 
-![FC Cincinnati et Charlotte FC émergent comme les plus grands outsiders des séries éliminatoires de la Coupe MLS 2026](/images/mls-cup-2026-without-messi-crown/mls-crown-darkhorses-fr.jpg)
+![FC Cincinnati et Charlotte FC émergent comme les plus grands outsiders des séries éliminatoires de la Coupe MLS 2026](/images/mls-crown-darkhorses-fr.jpg)
 *Cincinnati a éliminé le vainqueur du Supporters' Shield ; Charlotte a atteint une demi-finale historique pour le club.*
 
 ## Trois matchs qui décideront du tableau des demi-finales
@@ -60,7 +60,7 @@ Au moment de la publication, trois séries du premier tour sont toujours à éga
 
 Nous ne désignerons pas de vainqueur avant le coup d'envoi : c'est au tableau d'affichage de trancher, pas à nous. Quel que soit le quintette qui complétera le tableau à huit équipes des demi-finales, chacune aura désormais une route crédible vers la Coupe MLS du 18 décembre.
 
-![Trois matchs décisifs du Match 3 du premier tour complèteront le tableau des séries éliminatoires de la Coupe MLS 2026](/images/mls-cup-2026-without-messi-crown/mls-crown-bracket-fr.jpg)
+![Trois matchs décisifs du Match 3 du premier tour complèteront le tableau des séries éliminatoires de la Coupe MLS 2026](/images/mls-crown-bracket-fr.jpg)
 *Les trois séries sont à égalité 1-1 avant leurs matchs décisifs.*
 
 ## Qui pourrait s'emparer de la couronne de Messi ?
@@ -69,7 +69,7 @@ Avec le tenant du titre hors course, cette édition ressemble à la course la pl
 
 Notre analyse : ne soyez pas surpris si le futur champion est une équipe qui a passé la saison régulière loin des grands projecteurs de la ligue. Cincinnati, Columbus et Charlotte ont toutes démontré les deux qualités que récompense le premier tour : la discipline défensive et le sang-froid dans des moments qui ont fait trébucher de plus grands noms cette saison.
 
-![Analyse de l'équipe qui pourrait soulever le trophée de la Coupe MLS à la place de l'Inter Miami de Lionel Messi](/images/mls-cup-2026-without-messi-crown/mls-crown-whonext-fr.jpg)
+![Analyse de l'équipe qui pourrait soulever le trophée de la Coupe MLS à la place de l'Inter Miami de Lionel Messi](/images/mls-crown-whonext-fr.jpg)
 *La route vers le 18 décembre passe par cinq immenses matchs de demi-finale.*
 
 Suivez chaque résultat en direct sur notre [page des scores en direct](https://kickpulse-football.vercel.app/), consultez le [centre des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/) pour les mises à jour du Match 3, lisez notre compte rendu complet du [Match 2 Inter Miami contre Columbus Crew](https://kickpulse-final.vercel.app/articles/inter-miami-vs-columbus-crew-game-2-messi-eliminated/) pour revivre l'élimination, et lisez plus d'analyses sur la [page d'accueil de KickPulse](https://kickpulse-final.vercel.app/).

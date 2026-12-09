@@ -8,11 +8,16 @@ seo_title: "Real Betis vs Como Preview: Champions League Top-Eight Clash 2026"
 meta_description: "Real Betis host Como at La Cartuja with both on 12 points. Form, Como's rise, key players, team news, predicted lineups and kickoff times incl. Pakistan."
 author: "KickPulse Final Editorial Team"
 category: "Champions League"
+competition: "Champions League"
+content_type: "preview"
+teams: "Real Betis, Como"
+managers: "Manuel Pellegrini"
+season: "2026-27"
 ---
 
 # Real Betis vs Como: Two Champions League Newcomers Fight for a Top-Eight Place
 
-![Hero banner reading THE UNEXPECTED CONTENDERS for Real Betis vs Como, Champions League Matchday 6, with kickoff times in CET, GMT, ET and PKT](/static/images/betis-como-hero-en.jpg "Real Betis vs Como, Estadio La Cartuja, Matchday 6")
+![Hero banner reading THE UNEXPECTED CONTENDERS for Real Betis vs Como, Champions League Matchday 6, with kickoff times in CET, GMT, ET and PKT](/images/betis-como-hero-en.jpg "Real Betis vs Como, Estadio La Cartuja, Matchday 6")
 
 Before the season started, few people would have picked Real Betis against Como as one of the most important fixtures of Matchday 6. Betis are back in the Champions League for the first time since 2005–06. Como had never played a single UEFA match until September. Yet both teams arrive in Seville on 12 points, inside the top eight, with a direct place in the Round of 16 within reach.
 
@@ -26,7 +31,7 @@ Neither club has secured anything mathematically. What makes this match so impor
 
 ## How Como Went From Serie D to Champions League Contenders
 
-![Timeline graphic showing Como's rise from Serie D in 2018-19 to Serie A promotion in 2024 and third place in the Champions League league phase](/static/images/betis-como-rise-en.jpg "Como's rise from Serie D to the Champions League")
+![Timeline graphic showing Como's rise from Serie D in 2018-19 to Serie A promotion in 2024 and third place in the Champions League league phase](/images/betis-como-rise-en.jpg "Como's rise from Serie D to the Champions League")
 
 Como's story is one of the most remarkable in recent European football. In 2018–19 the club were playing in Serie D, Italy's fourth tier. They were promoted to Serie A in 2024, and this season is their first in any UEFA competition. Their UEFA coefficient going into the league phase was 19.989, the second-lowest of all 36 teams.
 
@@ -38,7 +43,7 @@ The key player is Nico Paz. The 22-year-old came through Real Madrid's academy a
 
 ## Pellegrini's Betis: Experienced and Dangerous on the Counter
 
-![Results grid comparing Real Betis and Como's five Champions League league-phase results, highlighting Como's 9-1 win at Lens](/static/images/betis-como-results-en.jpg "Champions League results after five matchdays")
+![Results grid comparing Real Betis and Como's five Champions League league-phase results, highlighting Como's 9-1 win at Lens](/images/betis-como-results-en.jpg "Champions League results after five matchdays")
 
 Betis have taken a different route to the same 12 points. Manuel Pellegrini's team have scored 10 and conceded six, which shows careful control of games rather than big wins. They won 3-2 at Lille, where Marc Bartra scored twice, beat Porto 3-2 in Seville and edged Feyenoord 1-0. Their only defeat was 2-1 at Borussia Dortmund, and they responded with a 2-0 win at Slovan Bratislava, where Cucho Hernández scored both goals.
 
@@ -46,7 +51,7 @@ Cucho has three goals in his first two Champions League games. Antony has also b
 
 ## Como's Two Defeats: Bad Luck or a Real Warning?
 
-![Form comparison graphic contrasting Real Betis's 6-5 win at Atletico Madrid with Como's two consecutive 2-0 defeats to Cremonese and Monza](/static/images/betis-como-form-en.jpg "Recent domestic form: Betis rising, Como stalling")
+![Form comparison graphic contrasting Real Betis's 6-5 win at Atletico Madrid with Como's two consecutive 2-0 defeats to Cremonese and Monza](/images/betis-como-form-en.jpg "Recent domestic form: Betis rising, Como stalling")
 
 The two teams arrive in very different moods. On Sunday, Betis won 6-5 at Atlético Madrid. They went 2-0 down, led by two goals, then fell behind again before Troy Parrott equalised and Abde scored the winner in the 99th minute. Betis are fourth in LaLiga.
 
@@ -56,7 +61,7 @@ Our reading: these defeats point to a specific weakness rather than a collapse. 
 
 ## Key Battles: Nico Paz vs Betis's Midfield, Abde vs Como's Full-Backs
 
-![Key player graphic showing Nico Paz with eight goal involvements, Tasos Douvikas with six goals, Antony with 17 goal involvements in 24 European games and Cucho Hernandez with three goals in two games](/static/images/betis-como-players-en.jpg "The players most likely to decide the match")
+![Key player graphic showing Nico Paz with eight goal involvements, Tasos Douvikas with six goals, Antony with 17 goal involvements in 24 European games and Cucho Hernandez with three goals in two games](/images/betis-como-players-en.jpg "The players most likely to decide the match")
 
 The most important battle is in central midfield. Betis's likely pairing of Marc Roca with either Pablo Fornals or Nelson Deossa will need to stay close to Nico Paz. If he gets time to turn between the lines, Como's attack gets going.
 
@@ -85,7 +90,7 @@ This is the early Wednesday kickoff, so viewers in Pakistan can watch on Wednesd
 
 ## The Tough Final Fixtures That Make This a Pivotal Match
 
-![League table section showing the top-eight line with Como and Real Betis highlighted and their remaining fixtures against PSG, Barcelona, Arsenal and Bayern Munich](/static/images/betis-como-runin-en.jpg "The run-in: remaining fixtures for Real Betis and Como")
+![League table section showing the top-eight line with Como and Real Betis highlighted and their remaining fixtures against PSG, Barcelona, Arsenal and Bayern Munich](/images/betis-como-runin-en.jpg "The run-in: remaining fixtures for Real Betis and Como")
 
 A win would take either club to 15 points with two games left. That would put them in a strong position for a top-eight finish, though not a mathematically certain one. A draw would leave both on 13 points and depending on how they do against Europe's biggest clubs in the final two matchdays.
 

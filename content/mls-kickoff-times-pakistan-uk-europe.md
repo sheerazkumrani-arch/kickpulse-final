@@ -5,6 +5,9 @@ date: 2026-11-14
 category: Guides
 image: /images/mls-kickoff-times-pakistan-uk-europe.jpg
 imageAlt: MLS kickoff times for Pakistan, UK and Europe graphic with live score and blog links
+competition: "MLS"
+content_type: "guide"
+season: "2026"
 ---
 If you follow Major League Soccer from Pakistan, the UK or anywhere in Europe, you already know the problem. The match is advertised for 7:30 pm, you plan your evening around it, and then you realise that 7:30 pm means Eastern time in the United States. For you, it is the middle of the night.
 

@@ -1,6 +1,6 @@
 ---
 title: "Champions League Matchday 6: European Giants Collide as Surprise Contenders Rewrite the Script"
-seo_title: "Champions League Matchday 6 Preview 2026: Full Fixtures & Analysis"
+seo_title: "Champions League Matchday 6 Preview: Fixtures & Analysis"
 meta_description: "Champions League Matchday 6 preview: Arsenal-Real Madrid, Barcelona-Man City, Betis-Como, all 18 fixtures, kickoff times and qualification scenarios."
 slug: "/champions-league-matchday-6-preview-december-2026/"
 lang: "en"
@@ -8,11 +8,15 @@ date: "2026-12-07"
 time: "22:42"
 author: "KickPulse Final Editorial"
 category: "Champions League"
+competition: "Champions League"
+content_type: "preview"
+teams: "Arsenal, Real Madrid, Barcelona, Manchester City, Real Betis, Como"
+season: "2026-27"
 ---
 
 # Champions League Matchday 6: European Giants Collide as Surprise Contenders Rewrite the Script
 
-![Europe's giants collide — Champions League Matchday 6 hero banner](/static/images/hero-banner-cl-md6-en.jpg)
+![Europe's giants collide — Champions League Matchday 6 hero banner](/images/hero-banner-cl-md6-en.jpg)
 
 European football's biggest midweek stage returns on 8-9 December 2026, and the traditional giants are not the only ones with real stakes. Real Madrid arrive at Arsenal with a perfect five-match record, Manchester City travel to Barcelona under a new manager, and Serie B graduate Como sits above both in the table. Matchday 6 is a fork in the road: some royalty face a fight for a play-off place, while Como and Betis edge closer to a top-eight finish few predicted in August.
 
@@ -28,7 +32,7 @@ Real Madrid arrive at the Emirates as the league phase's only five-from-five sid
 
 Arsenal's control of tempo rather than possession has underpinned their European form, and containing Madrid's transition speed without conceding the moments Mbappé thrives on will decide this one.
 
-![Perfect vs Unbeaten — Arsenal vs Real Madrid Matchday 6 stats](/static/images/arsenal-real-madrid-md6-en.jpg)
+![Perfect vs Unbeaten — Arsenal vs Real Madrid Matchday 6 stats](/images/arsenal-real-madrid-md6-en.jpg)
 
 ## Barcelona vs Manchester City: A European Rivalry Returns
 
@@ -36,7 +40,7 @@ This is a different Manchester City to the one that last troubled Barcelona. Pep
 
 Maresca has reportedly pushed City's defensive line higher, facing a Barcelona attack adjusting to Lamine Yamal's long-term hamstring injury, with Pedri also a doubt. Whoever wins midfield should dictate transitions in a game that effectively decides this week's final automatic qualification place.
 
-![A rivalry renewed — Barcelona vs Manchester City Matchday 6 stats](/static/images/barcelona-man-city-md6-en.jpg)
+![A rivalry renewed — Barcelona vs Manchester City Matchday 6 stats](/images/barcelona-man-city-md6-en.jpg)
 
 ## Como and Real Betis: The Unexpected Battle for the Top Eight
 
@@ -44,7 +48,7 @@ No storyline captures Matchday 6 better than Real Betis hosting Como in Seville,
 
 Betis, back in the competition for only the second time in club history after a 21-year gap, have been just as consistent under Manuel Pellegrini, conceding six goals in five matches. Whoever wins this head-to-head gains a direct edge in a top-eight race decided by results between rivals.
 
-![The unexpected contenders — Real Betis and Como Matchday 6 stats](/static/images/betis-como-md6-en.jpg)
+![The unexpected contenders — Real Betis and Como Matchday 6 stats](/images/betis-como-md6-en.jpg)
 
 ## Aston Villa vs PSG: A Major Test of European Resilience
 
@@ -60,7 +64,7 @@ Manchester United sit 19th on seven points, in the unseeded play-off band after 
 
 Napoli's situation is starker. Sitting 28th on four points and in the provisional elimination zone, Massimiliano Allegri's side — Italian champions last season under Antonio Conte — face a reported injury crisis in defence, though the scale of absentees is disputed.
 
-![The pressure is building — giants under pressure in the Champions League qualification race](/static/images/giants-under-pressure-md6-en.jpg)
+![The pressure is building — giants under pressure in the Champions League qualification race](/images/giants-under-pressure-md6-en.jpg)
 
 ## The Champions League Surprise Teams Nobody Should Ignore
 
@@ -102,7 +106,7 @@ Real Betis vs Como is less an upset candidate than a coin-toss between two in-fo
 | Lens vs Bodø/Glimt | Stade Bollaert-Delelis, Lens (France) | 21:00 | ⚠️ 01:00, 10 Dec |
 | VfB Stuttgart vs Lille | MHPArena, Stuttgart (Germany) | 21:00 | ⚠️ 01:00, 10 Dec |
 
-![The race for the top eight — Champions League qualification standings after Matchday 5](/static/images/qualification-race-md6-en.jpg)
+![The race for the top eight — Champions League qualification standings after Matchday 5](/images/qualification-race-md6-en.jpg)
 
 ## What Matchday 6 Could Mean for Round of 16 Qualification
 

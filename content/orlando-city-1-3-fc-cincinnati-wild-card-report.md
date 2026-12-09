@@ -13,6 +13,11 @@ focus_keyword: Orlando City 1-3 FC Cincinnati
 featured_image: /images/orlando-city-1-3-fc-cincinnati-hero-banner.jpg
 og_image: /images/orlando-city-1-3-fc-cincinnati-hero-banner.jpg
 tags: [Orlando City, FC Cincinnati, Evander, MLS Cup Playoffs, Wild Card, Nashville SC]
+competition: "MLS"
+content_type: "report"
+teams: "Orlando City, FC Cincinnati, Nashville SC"
+players: "Evander"
+season: "2026"
 ---
 
 # Orlando City 1-3 FC Cincinnati: Evander Steals Wild Card

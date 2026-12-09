@@ -1,25 +1,31 @@
 ---
+seo_title: "MLS Playoffs 2026 Schedule: Format, Results & Conference Finals"
 title: "MLS Cup Playoffs 2026: Schedule, Format, Round One"
 slug: mls-cup-playoffs-2026-schedule-format-round-one
 date: 2026-11-21
 time: 18:00
-updated: 2026-11-21
+updated: "2026-12-09"
 author: Sheeraz Khan
 category: Guides
-description: "MLS Cup Playoffs 2026 schedule with dates and Pakistan times. Learn how the Round One best-of-three works, who plays Game 2 and Game 3, and when MLS Cup is."
+description: "MLS Cup Playoffs 2026 schedule and format: every round's dates, Pakistan times, Conference Semifinal results and the 12 December Conference Finals."
 meta_description: "MLS Cup Playoffs 2026 schedule with dates and Pakistan times. Learn how the Round One best-of-three works, who plays Game 2 and Game 3, and when MLS Cup is."
 og_title: "MLS Cup Playoffs 2026: Schedule, Format, Round One"
 featured_image: /images/playoffs26-hero-banner.jpg
 og_image: /images/playoffs26-hero-banner.jpg
 focus_keyword: MLS Cup Playoffs 2026 schedule
 tags: [MLS Cup Playoffs, MLS playoffs schedule, Round One, Wild Card, MLS Cup 2026, Apple TV]
+competition: "MLS"
+content_type: "guide"
+season: "2026"
 ---
 
 # MLS Cup Playoffs 2026: Schedule, Format, Round One
 
+> **Update, 9 December 2026 — where the playoffs stand:** Round One and the Conference Semifinals are complete. Semifinal results: [New England Revolution 2-1 Columbus Crew](/articles/columbus-crew-new-england-revolution-conference-semifinal/), [Charlotte FC 3-1 FC Cincinnati](/articles/charlotte-fc-fc-cincinnati-conference-semifinal/), [St. Louis CITY SC 2-0 FC Dallas](/articles/fc-dallas-red-card-collapse-st-louis-city/) and [Vancouver Whitecaps 4-2 San Jose Earthquakes](/articles/vancouver-whitecaps-san-jose-earthquakes-result/). **Conference Finals, Saturday 12 December:** New England vs Charlotte at Gillette Stadium, 6:30 PM ET (Sunday 4:30 AM PKT), and Vancouver vs St. Louis at BC Place, 9:00 PM ET (Sunday 7:00 AM PKT). **MLS Cup:** Friday 18 December. The original Round One guide follows below.
+
 ![MLS Cup Playoffs 2026 banner: 18 teams, Round One best-of-three, MLS Cup on 18 December, Pakistan time is ET plus 10 hours](/images/playoffs26-hero-banner.jpg)
 
-*Last updated: 21 November 2026. We update this guide after every game day.*
+*First published 21 November 2026. Updated 9 December 2026 with the Conference Semifinal results and Conference Final schedule.*
 
 The 2026 MLS Cup Playoffs started with the Wild Card matches on 19 November and end with MLS Cup on Friday 18 December 2026. Eighteen teams entered, and Round One, a best-of-three series, begins today, Saturday 21 November. Every kick-off time below is shown in US Eastern Time (ET) and in Pakistan time (PKT, which is ET plus 10 hours).
 

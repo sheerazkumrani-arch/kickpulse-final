@@ -10,16 +10,20 @@ lang: en
 category: MLS
 tags: ["MLS", "MLS Cup Playoffs", "FC Dallas", "Portland Timbers", "Penalty Shootout"]
 keywords: ["fc dallas vs portland timbers", "fc dallas penalty shootout", "portland timbers eliminated", "fc dallas western conference semifinal", "petar musa goal", "providence park shootout history"]
-featured_image: /images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-hero-en.jpg
-og_image: /images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-hero-en.jpg
+featured_image: /images/fc-dallas-portland-timbers-shootout-hero-en.jpg
+og_image: /images/fc-dallas-portland-timbers-shootout-hero-en.jpg
 imageAlt: "FC Dallas 2-2 Portland Timbers, Dallas win 5-3 on penalties and sweep the series 2-0"
+competition: "MLS"
+content_type: "report"
+teams: "FC Dallas, Portland Timbers"
+season: "2026"
 ---
 
 # FC Dallas Survive Portland in Shootout: 5-3 Recap
 
 **Quick answer:** FC Dallas beat Portland Timbers 5-3 on penalties at Providence Park on Saturday 28 November 2026, after the match finished 2-2. Dallas led 2-0 before Portland scored twice in six minutes. Dallas scored all five of their penalties to sweep the best-of-three series 2-0 and reach the Western Conference Semifinals for the first time since 2022.
 
-![FC Dallas 2-2 Portland Timbers, Dallas win 5-3 on penalties and sweep the series 2-0](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-hero-en.jpg)
+![FC Dallas 2-2 Portland Timbers, Dallas win 5-3 on penalties and sweep the series 2-0](/images/fc-dallas-portland-timbers-shootout-hero-en.jpg)
 *Game 2 at Providence Park: a two-goal lead, a Portland fightback, and a flawless shootout.*
 
 ## Key Facts
@@ -30,7 +34,7 @@ imageAlt: "FC Dallas 2-2 Portland Timbers, Dallas win 5-3 on penalties and sweep
 - **Game 2:** Portland 2-2 Dallas, Dallas won 5-3 on penalties (28 Nov, Providence Park)
 - **Next:** Western Conference Semifinal at home, 5 or 6 December, against the winner of LAFC vs St. Louis CITY SC (Apple TV)
 
-![Key facts from FC Dallas vs Portland Timbers in the 2026 MLS Cup playoffs](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-key-facts-en.jpg)
+![Key facts from FC Dallas vs Portland Timbers in the 2026 MLS Cup playoffs](/images/fc-dallas-portland-timbers-shootout-key-facts-en.jpg)
 *The series at a glance.*
 
 ## Who Scored, and How Did Game 1 Go?
@@ -39,21 +43,21 @@ Dallas's Game 1 win was built in a two-minute spell after half-time. Daniel Job 
 
 Game 2 was a different story. Petar Musa put Dallas 1-0 up in the 12th minute, and Ran Binyamin doubled the lead in the 76th with a shot that went in off the underside of the bar. From there, Portland responded fast: José Caicedo's header deflected in off a David Da Costa free kick in the 79th minute, and substitute Gage Guerra volleyed home an Alexander Aravena cross in the 85th to level it at 2-2. Portland goalkeeper James Pantemis then made a diving stoppage-time save from Santiago Moreno to force the shootout.
 
-![Minute-by-minute timeline of Portland Timbers 2-2 FC Dallas, Game 2 of the MLS playoffs](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-timeline-en.jpg)
+![Minute-by-minute timeline of Portland Timbers 2-2 FC Dallas, Game 2 of the MLS playoffs](/images/fc-dallas-portland-timbers-shootout-timeline-en.jpg)
 *The six minutes that turned a comfortable lead into a shootout.*
 
 ## How Did the Shootout Go?
 
 Dallas were flawless under pressure. They converted all five of their penalties, and the decisive fifth, from Ramiro Benetti, sealed the 5-3 win. Goalkeeper Daniel saved Alexander Aravena's attempt for Portland, who had pulled one back through Kamal Miller's fourth-round penalty to stay alive before Benetti's finish ended it.
 
-![FC Dallas penalty shootout board: 5-3 win over Portland Timbers](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-shootout-en.jpg)
+![FC Dallas penalty shootout board: 5-3 win over Portland Timbers](/images/fc-dallas-portland-timbers-shootout-shootout-en.jpg)
 *Dallas converted every spot kick when it mattered most.*
 
 ## A Familiar Story at Providence Park
 
 This isn't the first time Dallas have knocked Portland out of the playoffs at their own stadium. In the 2020 first round, the sides drew 1-1 after extra time, with a last-gasp equaliser from a teenage Ricardo Pepi forcing the shootout. Dallas then won 8-7, with goalkeeper Jimmy Maurer saving the decisive penalty from Jorge Villafaña after 15 straight successful kicks. Dallas also beat Portland 2-1 in the regular season in September 2026, making this their third straight win over the Timbers this year. Across those three meetings, Dallas has now outscored Portland 10-5, and Providence Park has become an uncomfortable venue for a Timbers side that reached the playoffs on the back of four straight wins heading into this series.
 
-![FC Dallas vs Portland Timbers: full Round One series scoreboard](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-series-en.jpg)
+![FC Dallas vs Portland Timbers: full Round One series scoreboard](/images/fc-dallas-portland-timbers-shootout-series-en.jpg)
 *The 2026 series result, alongside the 2020 shootout for context.*
 
 ## How Does the MLS Best-of-Three Format Work?
@@ -68,7 +72,7 @@ For Portland, the season ends with a gutsy second-half comeback as the only real
 
 Dallas will host the winner of LAFC vs St. Louis CITY SC in the Western Conference Semifinals on 5 or 6 December, broadcast on Apple TV. That series is still being decided, with a Game 3 scheduled for 2 December, so Dallas's opponent won't be confirmed until then.
 
-![FC Dallas next match: Western Conference semifinals on December 5 or 6, 2026](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-whats-next-en.jpg)
+![FC Dallas next match: Western Conference semifinals on December 5 or 6, 2026](/images/fc-dallas-portland-timbers-shootout-whats-next-en.jpg)
 *Dallas's road to the Western Conference Final continues.*
 
 Follow every playoff game on our [MLS live scores page](https://kickpulse-football.vercel.app/mls-live-scores/), and read more analysis on the [KickPulse homepage](https://kickpulse-final.vercel.app/).

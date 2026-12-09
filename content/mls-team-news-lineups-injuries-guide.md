@@ -5,6 +5,9 @@ date: 2026-11-15
 category: Guides
 image: /images/mls-team-news-lineups-injuries.jpg
 imageAlt: MLS team news, lineups and injuries graphic with live score and blog links
+competition: "MLS"
+content_type: "guide"
+season: "2026"
 ---
 Fans often ask us the same question: where does reliable MLS team news actually come from? It is a fair question. In the hours before a match, social media fills up with rumours, "leaked" lineups and screenshots with no source. Some of it is right, and a lot of it is not.
 

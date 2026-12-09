@@ -3,25 +3,28 @@ title: "Calendrier du Match 2 des playoffs MLS : horaires, scores des séries et
 description: "Calendrier du Match 2 des playoffs MLS des 27-28 nov. 2026 : les huit séries du premier tour, horaires ET, UK et Pakistan, scores et équipes menacées."
 date: 2026-11-27
 time: "15:00"
-updated: 2026-11-27
+updated: "2026-12-09"
 author: "Sheeraz Khan"
 slug: calendrier-match-2-playoffs-mls-horaires
 lang: fr
 translation: mls-playoffs-game-2-schedule-kickoff-times
 category: Guides
 tags: ["MLS", "MLS Cup Playoffs", "Inter Miami", "Nashville SC"]
-featured_image: /images/mls-playoffs-game-2/mls-playoffs-game-2-schedule-fr.jpg
-og_image: /images/mls-playoffs-game-2/mls-playoffs-game-2-schedule-fr.jpg
+featured_image: /images/mls-playoffs-game-2-schedule-fr.jpg
+og_image: /images/mls-playoffs-game-2-schedule-fr.jpg
 imageAlt: "Calendrier du Match 2 des playoffs MLS pour les huit séries du premier tour"
+seo_title: "Calendrier du Match 2 des playoffs MLS : horaires et résultats"
 ---
 
 # Calendrier du Match 2 des playoffs MLS : horaires, scores des séries et équipes menacées
+
+> **Mise à jour du 9 décembre 2026 :** le premier tour et les demi-finales de conférence sont terminés. Les deux **finales de conférence ont lieu le samedi 12 décembre** : New England Revolution – Charlotte FC à 18h30 ET (dimanche 4h30 PKT) et Vancouver Whitecaps – St. Louis CITY SC à 21h00 ET (dimanche 7h00 PKT). La finale de la Coupe MLS est prévue le vendredi 18 décembre. Comptes rendus du Match 2 : [Inter Miami – Columbus Crew](/articles/inter-miami-columbus-crew-match-2-messi-elimine/), [Charlotte FC – Chicago Fire](/articles/charlotte-fc-chicago-fire-toklomati-but-arrets-de-jeu/), [FC Dallas – Portland](/articles/fc-dallas-portland-timbers-tirs-au-but-demi-finale-ouest/), [Real Salt Lake – Vancouver](/articles/vancouver-whitecaps-real-salt-lake-match-2-analyse/).
 
 > **Réponse rapide :** Les huit Matchs 2 du premier tour des playoffs de la MLS se jouent le vendredi 27 et le samedi 28 novembre 2026 (heure des États-Unis). Le week-end commence avec Columbus Crew – Inter Miami à 20 h 00 ET vendredi, soit 1 h 00 au Royaume-Uni et 6 h 00 au Pakistan samedi. Les huit équipes qui mènent 1-0 peuvent conclure leur série ce week-end.
 
 *Dernière mise à jour : 27 novembre 2026, 14 h 00 PKT. Horaires vérifiés avec le flux KickPulse et les annonces officielles des clubs. Les horaires peuvent changer : vérifiez la page en direct le jour du match.*
 
-![Calendrier du Match 2 des playoffs MLS pour les huit séries](/images/mls-playoffs-game-2/mls-playoffs-game-2-schedule-fr.jpg)
+![Calendrier du Match 2 des playoffs MLS pour les huit séries](/images/mls-playoffs-game-2-schedule-fr.jpg)
 *Les huit Matchs 2, avec les horaires ET et Pakistan et le score de chaque série.*
 
 ## Pourquoi ce week-end est décisif
@@ -49,7 +52,7 @@ L'équipe citée en premier joue à domicile.
 
 Suivez tous ces matchs sur notre [page des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/), où les horaires s'affichent automatiquement dans votre fuseau horaire.
 
-![Chronologie des coups d'envoi du Match 2 des playoffs MLS](/images/mls-playoffs-game-2/mls-game-2-kickoff-timeline-fr.jpg)
+![Chronologie des coups d'envoi du Match 2 des playoffs MLS](/images/mls-game-2-kickoff-timeline-fr.jpg)
 *Chronologie des coups d'envoi, du vendredi soir au samedi soir (heure de l'Est des États-Unis).*
 
 ## Comment fonctionne une série du premier tour
@@ -58,7 +61,7 @@ Chaque série se joue au meilleur des trois matchs. Une victoire rapporte un poi
 
 Si l'équipe menée gagne samedi, la série va jusqu'au Match 3. Inter Miami – Columbus est déjà programmé le mercredi 2 décembre à 19 h 30 ET (jeudi 3 décembre, 5 h 30 au Pakistan). Selon le flux KickPulse, New England – Philadelphia se jouerait à 19 h 00 ET le même soir.
 
-![Format au meilleur des trois matchs du premier tour MLS](/images/mls-playoffs-game-2/mls-round-one-best-of-three-format-fr.jpg)
+![Format au meilleur des trois matchs du premier tour MLS](/images/mls-round-one-best-of-three-format-fr.jpg)
 *Une série du premier tour : trois matchs au maximum, et un nul mène directement aux tirs au but.*
 
 ## Conférence Est : Miami et Nashville peuvent-ils survivre ?
@@ -71,7 +74,7 @@ Si l'équipe menée gagne samedi, la série va jusqu'au Match 3. Inter Miami –
 
 **Philadelphia – New England** est différent : New England, mieux classé, a gagné 2-0 à domicile et peut conclure au Subaru Park.
 
-![Résultats du Match 1 à l'Est : Inter Miami et Nashville doivent gagner](/images/mls-playoffs-game-2/mls-eastern-conference-game-2-stakes-fr.jpg)
+![Résultats du Match 1 à l'Est : Inter Miami et Nashville doivent gagner](/images/mls-eastern-conference-game-2-stakes-fr.jpg)
 *Conférence Est : trois têtes de série ont perdu le Match 1. Points de la saison régulière.*
 
 ## Conférence Ouest : les favoris contrôlent
@@ -80,7 +83,7 @@ Si l'équipe menée gagne samedi, la série va jusqu'au Match 3. Inter Miami –
 
 Pour les spectateurs au Pakistan, LAFC – St. Louis et Portland – Dallas commencent à 6 h 30 et 8 h 30 PKT dimanche matin.
 
-![Vainqueurs du Match 1 à l'Ouest et points de saison régulière](/images/mls-playoffs-game-2/mls-western-conference-game-1-results-fr.jpg)
+![Vainqueurs du Match 1 à l'Ouest et points de saison régulière](/images/mls-western-conference-game-1-results-fr.jpg)
 *Vainqueurs du Match 1 à l'Ouest et leurs points de saison régulière.*
 
 ## Les points à surveiller
@@ -89,7 +92,7 @@ Pour les spectateurs au Pakistan, LAFC – St. Louis et Portland – Dallas comm
 - **Tirs au but :** un nul mène directement aux tirs au but.
 - **Fuseaux horaires :** les matchs du samedi aux États-Unis tombent dans la nuit de dimanche au Royaume-Uni et au Pakistan.
 
-![Horaires MLS en heure ET, Royaume-Uni et Pakistan](/images/mls-playoffs-game-2/mls-kickoff-times-et-uk-pakistan-fr.jpg)
+![Horaires MLS en heure ET, Royaume-Uni et Pakistan](/images/mls-kickoff-times-et-uk-pakistan-fr.jpg)
 *Le même coup d'envoi en heure de l'Est, au Royaume-Uni et au Pakistan (heure d'hiver).*
 
 ## Suivez chaque Match 2 en direct

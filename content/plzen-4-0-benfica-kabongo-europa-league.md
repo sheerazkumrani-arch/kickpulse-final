@@ -12,6 +12,10 @@ focus_keyword: "Plzen 4-0 Benfica"
 featured_image: /images/plzen-benfica-uel-md5-hero.jpg
 og_image: /images/plzen-benfica-uel-md5-hero.jpg
 imageAlt: "Plzen 4-0 Benfica: Europa League matchday 5 result graphic with the final score and key numbers"
+competition: "Europa League"
+content_type: "report"
+teams: "Viktoria Plzeň, Benfica"
+season: "2026-27"
 ---
 
 # Plzen 4-0 Benfica: Kabongo Double Ends the Leaders' Perfect Run
@@ -112,74 +116,3 @@ You can track every match on our [live football scores](https://kickpulse-footba
 - Sky Sports Europa League table (updated 26 Nov 2026, 7:22 PM UK): https://www.skysports.com/europa-league-table
 - UEFA, league phase format and fixtures (26 Nov 2026): https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "NewsArticle",
-      "headline": "Plzen 4-0 Benfica: Kabongo Double Stuns the Leaders",
-      "description": "Plzen 4-0 Benfica: Hrosovsky, Adu and a Kabongo double end Benfica's perfect Europa League run. Goals, key stats, table impact and what comes next.",
-      "datePublished": "2026-11-27T00:45:00+05:00",
-      "dateModified": "2026-11-27T00:45:00+05:00",
-      "author": {
-        "@type": "Person",
-        "name": "Sheeraz Khan"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "KickPulse",
-        "url": "https://kickpulse-football.vercel.app/"
-      },
-      "mainEntityOfPage": "https://kickpulse-football.vercel.app/articles/plzen-4-0-benfica-kabongo-europa-league/",
-      "image": [
-        "https://kickpulse-football.vercel.app/images/plzen-benfica-uel-md5-hero.jpg",
-        "https://kickpulse-football.vercel.app/images/plzen-benfica-uel-md5-section-1-timeline.jpg",
-        "https://kickpulse-football.vercel.app/images/plzen-benfica-uel-md5-section-2-score-card.jpg",
-        "https://kickpulse-football.vercel.app/images/plzen-benfica-uel-md5-section-3-first-half-stats.jpg",
-        "https://kickpulse-football.vercel.app/images/plzen-benfica-uel-md5-section-4-benfica-form.jpg",
-        "https://kickpulse-football.vercel.app/images/plzen-benfica-uel-md5-section-5-europa-league-table.jpg"
-      ],
-      "inLanguage": "en",
-      "keywords": "Plzen 4-0 Benfica, Plzen vs Benfica score, Kabongo goals vs Benfica, Europa League table"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What was the Plzen vs Benfica score?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Viktoria Plzeň beat Benfica 4-0 at the Doosan Arena on 26 November 2026, in Europa League matchday 5. Plzeň led 3-0 at half-time."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who scored in Plzen 4-0 Benfica?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patrik Hrošovský (30'), Prince Adu (43') and Christophe Kabongo (44' and 46')."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is this Benfica's first Europa League defeat this season?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Benfica had won all four of their previous league-phase matches."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where can I follow more results?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can track every match on our live football scores page."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>

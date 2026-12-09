@@ -6,6 +6,11 @@ category: Match previews
 image: /images/germany-vs-netherlands-nations-league-preview.jpg
 imageAlt: Germany vs Netherlands UEFA Nations League match preview banner
 author: Pitchside Notes
+competition: "Nations League"
+content_type: "preview"
+teams: "Germany, Netherlands"
+managers: "Jürgen Klopp, Xavi"
+season: "2026-27"
 ---
 
 Few international rivalries in European football carry the tactical edge and history of **Germany vs Netherlands**. When these two neighbours meet in the **UEFA Nations League**, the game rarely settles into a quiet midfield stalemate. This time it is even bigger: **Jürgen Klopp’s Germany** host **Xavi’s Netherlands** at the Olympiastadion in Berlin in the final group match, with a quarter-final place on the line.

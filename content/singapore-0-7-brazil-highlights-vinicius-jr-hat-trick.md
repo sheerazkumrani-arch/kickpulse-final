@@ -6,6 +6,13 @@ category: Match reports
 image: /images/singapore-0-7-brazil-highlights.jpg
 imageAlt: Singapore 0-7 Brazil highlights match report banner
 author: Pitchside Notes
+competition: "International friendlies"
+content_type: "report"
+teams: "Singapore, Brazil"
+players: "Vinícius Júnior"
+managers: "Carlo Ancelotti"
+season: "2026"
+seo_title: "Singapore 0-7 Brazil: Vinicius Jr Hat-Trick Report"
 ---
 
 Brazil needed a reaction, and **Singapore** supplied the perfect opponent. In the **Singapore 0-7 Brazil highlights**, the headline is simple: **Vinicius Jr scored a hat-trick** inside the opening 20 minutes as Carlo Ancelotti enjoyed a stress-free evening at the National Stadium in Singapore. Follow every international result on [KickPulse live scores](https://kickpulse-football.vercel.app/).

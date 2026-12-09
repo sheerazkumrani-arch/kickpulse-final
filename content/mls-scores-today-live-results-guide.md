@@ -5,6 +5,9 @@ date: 2026-11-17
 category: Guides
 image: /images/mls-scores-today.jpg
 imageAlt: MLS scores today graphic with live score and blog links
+competition: "MLS"
+content_type: "guide"
+season: "2026"
 ---
 If you want to know the MLS scores today, the quickest answer is a live scores page that updates on its own. But there is a bit more to it than refreshing a page. Knowing how to read the score, the match status and the time makes following Major League Soccer much easier, especially when you live far from North America.
 

@@ -11,6 +11,11 @@ tags: [Inter Miami, Lionel Messi, MLS Playoffs, Columbus Crew]
 featured_image: /images/inter-miami-elimination-messi-columbus-crew-2026-hero.jpg
 og_image: /images/inter-miami-elimination-messi-columbus-crew-2026-hero.jpg
 imageAlt: "Inter Miami on the brink of elimination against Columbus Crew"
+competition: "MLS"
+content_type: "analysis"
+teams: "Inter Miami, Columbus Crew"
+players: "Lionel Messi"
+season: "2026"
 ---
 
 Football has a remarkable way of bringing even its greatest players back down to earth. Just when Inter Miami appeared ready to defend their MLS Cup crown, Columbus Crew delivered a painful reality check. A 3–0 home defeat has left Lionel Messi and his teammates fighting for playoff survival.

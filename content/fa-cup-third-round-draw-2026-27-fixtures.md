@@ -8,9 +8,13 @@ seo_title: "FA Cup Third Round Draw 2026-27: Full Fixtures & Dates"
 meta_description: "The Emirates FA Cup third round draw is complete - see all 32 ties including Chelsea v Man Utd, Arsenal at Bradford City, and the January 2027 dates."
 author: "KickPulse Final Editorial Team"
 category: "FA Cup"
+competition: "FA Cup"
+content_type: "guide"
+teams: "Chelsea, Manchester United, Arsenal"
+season: "2026-27"
 ---
 
-![Hero banner reading THE DRAW IS MADE for the Emirates FA Cup 2026-27 third round, showing the draw date, 32 ties, round window and headline tie](/static/images/fa-cup-third-round-hero-en.jpg "Emirates FA Cup 2026-27 third round draw overview")
+![Hero banner reading THE DRAW IS MADE for the Emirates FA Cup 2026-27 third round, showing the draw date, 32 ties, round window and headline tie](/images/fa-cup-third-round-hero-en.jpg "Emirates FA Cup 2026-27 third round draw overview")
 
 Few sentences in English football carry more weight than "the draw has been made" — and this year's Emirates FA Cup third round has delivered exactly the kind of jeopardy the competition is famous for. Chelsea against Manchester United. Arsenal away at a club two divisions below them. Manchester City travelling to Devon. The oldest cup competition in the world has, once again, produced a round nobody could have scripted.
 
@@ -22,13 +26,13 @@ This season's draw, made on Monday 7 December 2026, contains 32 ties. Full kick-
 
 ## The Headline Ties: Giants Drawn Against Giants and Danger Clubs
 
-![Split-panel graphic showing Chelsea versus Manchester United, tie number 30 of the FA Cup third round, with venue and round window information](/static/images/fa-cup-chelsea-man-utd-en.jpg "Chelsea v Manchester United, FA Cup third round tie 30")
+![Split-panel graphic showing Chelsea versus Manchester United, tie number 30 of the FA Cup third round, with venue and round window information](/images/fa-cup-chelsea-man-utd-en.jpg "Chelsea v Manchester United, FA Cup third round tie 30")
 
 Six all-Premier-League ties headline this draw, guaranteeing that at least six top-flight clubs will be eliminated in round three alone. The pick of them is Chelsea against Manchester United, a fixture that needs no introduction regardless of where either club sits in the Premier League table this season. Elsewhere, Leeds United host Crystal Palace, Wolverhampton Wanderers face Everton, Fulham entertain Brighton & Hove Albion, Southampton face Millwall, and Blackburn Rovers host Newcastle United — though Southampton, Blackburn and Leeds currently sit in the Championship, meaning several of these are Premier League-versus-Championship encounters rather than purely top-flight collisions.
 
 The bigger jeopardy, as always, lies in the ties that pair a top-flight club with unfamiliar opposition. Arsenal must travel to Bradford City, who play two divisions below them in League One — a trip that will inevitably draw comparisons with the famous cup upsets lower-league Yorkshire clubs have inflicted on elite opposition in the past. Manchester City face a long trip south-west to Exeter City, another League One side, while Tottenham Hotspur travel to National League club Mansfield Town. Liverpool's tie at Nottingham Forest is the most difficult on paper of the "big six" draws, sending a club with recent European pedigree into a hostile away atmosphere against Championship opposition with nothing to lose.
 
-![Three-panel graphic highlighting Arsenal away at Bradford City, Manchester City away at Exeter City, and Tottenham away at Mansfield Town as the third round's biggest giant-killing opportunities](/static/images/fa-cup-giant-killing-watch-en.jpg "Giant-killing watch: the third round's biggest away-day jeopardy")
+![Three-panel graphic highlighting Arsenal away at Bradford City, Manchester City away at Exeter City, and Tottenham away at Mansfield Town as the third round's biggest giant-killing opportunities](/images/fa-cup-giant-killing-watch-en.jpg "Giant-killing watch: the third round's biggest away-day jeopardy")
 
 ## Full Third Round Draw
 
@@ -71,17 +75,17 @@ All 32 ties were confirmed by The FA following the draw at Guiseley FC on 7 Dece
 
 *Tie 29 remained undecided at the time of the draw, with Guiseley and Notts County due to contest their second-round replay separately.*
 
-![Grid graphic displaying all 32 confirmed FA Cup third round ties with four highlighted headline fixtures](/static/images/fa-cup-full-third-round-draw-en.jpg "The full Emirates FA Cup third round draw, 32 ties")
+![Grid graphic displaying all 32 confirmed FA Cup third round ties with four highlighted headline fixtures](/images/fa-cup-full-third-round-draw-en.jpg "The full Emirates FA Cup third round draw, 32 ties")
 
 ## When Will the Third Round Be Played?
 
-![Four-day calendar graphic showing the FA Cup third round window from Friday 8 January to Monday 11 January 2027](/static/images/fa-cup-third-round-calendar-en.jpg "FA Cup third round weekend: 8-11 January 2027")
+![Four-day calendar graphic showing the FA Cup third round window from Friday 8 January to Monday 11 January 2027](/images/fa-cup-third-round-calendar-en.jpg "FA Cup third round weekend: 8-11 January 2027")
 
 The FA has confirmed the third round will be played across the weekend of Friday 8 January to Monday 11 January 2027. Individual match dates, kick-off times and the clubs selected for live television coverage have not yet been announced; The FA has stated this detail will follow discussions with broadcast partners, clubs and local authorities. Historically, selected ties are moved to Friday night or Sunday or Monday evening slots for live broadcast, with the majority of ties played on the Saturday.
 
 ## Why This Round Matters
 
-![Editorial statement graphic reading A HOME DRAW IS NEVER A GUARANTEE OF SAFE PASSAGE with statistics on the third round draw](/static/images/fa-cup-why-it-matters-en.jpg "Why the FA Cup third round matters: six all-Premier League ties, 64 clubs, 32 fixtures")
+![Editorial statement graphic reading A HOME DRAW IS NEVER A GUARANTEE OF SAFE PASSAGE with statistics on the third round draw](/images/fa-cup-why-it-matters-en.jpg "Why the FA Cup third round matters: six all-Premier League ties, 64 clubs, 32 fixtures")
 
 For the Premier League's elite, the third round is as much a risk as an opportunity. A home draw against lower-league opposition is no guarantee of safe passage — the FA Cup has a long history of giant-killing exactly at this stage, when top-flight sides first meet opponents several divisions below them, often on tighter, more combative pitches and in front of crowds desperate for an upset. Arsenal at Bradford City and Tottenham at Mansfield Town are the two ties with the clearest upset potential on paper, pairing a Premier League side with lower-league opposition playing at home in front of a sold-out crowd.
 

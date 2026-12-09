@@ -1,6 +1,6 @@
 ---
 title: "Tirage des Seiziemes de Finale de la Coupe du Roi 2026-27 : Tous les Matchs"
-description: "Le tirage des seiziemes de finale de la Coupe du Roi 2026-27 est connu : le Real Madrid affronte le Real Avila, le Barca joue a Saragosse. Tous les matchs et chapeaux expliques."
+description: "Tirage des seizièmes de la Coupe du Roi 2026-27 : le Real Madrid affronte le Real Ávila, le Barça joue à Saragosse. Tous les matchs et les chapeaux."
 date: "2026-12-05"
 time: "00:01"
 lang: "fr"
@@ -9,6 +9,7 @@ category: "Copa del Rey"
 competition: "Copa del Rey"
 image: "/images/copa-del-rey-round-of-32-draw-2026-27-hero-fr.jpg"
 imageAlt: "Tirage des seiziemes de finale de la Coupe du Roi 2026-27 avec le Real Madrid, le Barca, l'Atletico Madrid et la Real Sociedad"
+seo_title: "Tirage des seizièmes de la Coupe du Roi 2026-27"
 ---
 
 # Tirage des Seizièmes de Finale de la Coupe du Roi 2026-27 : Tous les Matchs

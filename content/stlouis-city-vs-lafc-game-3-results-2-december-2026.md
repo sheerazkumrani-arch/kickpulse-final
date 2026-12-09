@@ -1,6 +1,6 @@
 ---
 title: "St. Louis CITY SC 1-0 LAFC: Măţan's Header Ends LAFC's Season in Game 3"
-description: "Alexandru Măţan's 57th-minute header gave St. Louis CITY SC a 1-0 win over LAFC in the decisive Game 3 of their MLS Cup Playoffs Round One series, sending LAFC out in its earliest playoff exit since 2021."
+description: "Alexandru Măţan's 57th-minute header gave St. Louis CITY SC a 1-0 Game 3 win over LAFC, ending LAFC's season in Round One of the MLS Cup Playoffs."
 slug: stlouis-city-vs-lafc-game-3-results-2-december-2026
 date: "2026-12-03"
 time: "10:59"
@@ -10,6 +10,12 @@ tags: [MLS, MLS Cup Playoffs, St. Louis CITY SC, LAFC, Alexandru Matan, Son Heun
 image: /images/stlouis-city-vs-lafc-game-3-results-2-december-2026-hero-en.jpg
 imageAlt: "St. Louis CITY SC celebrates Alexandru Matan's decisive header against LAFC in Game 3 of the MLS Cup Playoffs Round One"
 canonical: https://kickpulse-final.vercel.app/articles/stlouis-city-vs-lafc-game-3-results-2-december-2026/
+competition: "MLS"
+content_type: "report"
+teams: "St. Louis CITY SC, LAFC"
+players: "Son Heung-min"
+season: "2026"
+seo_title: "St. Louis CITY SC 1-0 LAFC: Măţan Header Wins Game 3"
 ---
 
 > **Quick answer:** St. Louis CITY SC beat LAFC 1-0 in Wednesday's winner-take-all Game 3, with a 57th-minute header from Alexandru Măţan — at 5'6" one of the shortest players in MLS — sending St. Louis into the Western Conference semifinals and ending LAFC's season at its earliest point since 2021.

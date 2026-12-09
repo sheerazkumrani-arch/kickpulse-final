@@ -12,6 +12,7 @@ tags: [Inter Miami, Lionel Messi, Playoffs MLS, Columbus Crew]
 featured_image: /images/inter-miami-elimination-messi-columbus-crew-2026-fr-hero.jpg
 og_image: /images/inter-miami-elimination-messi-columbus-crew-2026-fr-hero.jpg
 imageAlt: "Inter Miami au bord de l'élimination face au Columbus Crew"
+seo_title: "Inter Miami proche de l'élimination : Messi peut-il le sauver ?"
 ---
 
 Le football sait ramener sur terre même ses plus grands joueurs. Alors qu'Inter Miami semblait prêt à défendre son titre en MLS Cup, le Columbus Crew lui a infligé une douloureuse leçon. Battus 3-0 à domicile, Lionel Messi et ses coéquipiers luttent désormais pour leur survie en playoffs.

@@ -11,16 +11,17 @@ lang: "es"
 category: "La Liga"
 tags: ["Lamine Yamal", "Barcelona", "Lesión", "La Liga"]
 keywords: ["lesión Lamine Yamal", "cuánto tiempo estará fuera Yamal", "fecha regreso Yamal", "partidos que se pierde Yamal", "estadísticas Yamal 2026-27", "Barcelona sin Yamal"]
-featured_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-es.jpg"
-og_image: "/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-es.jpg"
+featured_image: "/images/yamal-injury-hero-es.jpg"
+og_image: "/images/yamal-injury-hero-es.jpg"
 imageAlt: "Infografía de la lesión de Lamine Yamal con los próximos partidos y horarios"
+seo_title: "Lesión de Lamine Yamal: ¿cuánto tiempo estará de baja?"
 ---
 
 > **Respuesta rápida:** Lamine Yamal se perderá todos los partidos que le quedan al Barça en 2026 por una lesión leve en el bíceps femoral derecho, confirmada por el club el 3 de diciembre. Se espera que vuelva a entrenar con el equipo solo después del parón de Navidad. Los próximos partidos que se pierde son el Celta de Vigo (5 dic., 1:00 AM PKT) y el Manchester City en Champions (8 dic., 1:00 AM PKT).
 
 **Última actualización: 4 de diciembre de 2026, 11:54 PM PKT**
 
-![Infografía de la lesión de Lamine Yamal con los próximos partidos y horarios](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-hero-es.jpg)
+![Infografía de la lesión de Lamine Yamal con los próximos partidos y horarios](/images/yamal-injury-hero-es.jpg)
 
 ## Qué pasó, y qué dijo el Barça
 
@@ -32,7 +33,7 @@ Precisión importante: en abril de 2026, Yamal se rompió el bíceps femoral de 
 
 ## Los partidos que se perderá
 
-![Partidos que se perderá Lamine Yamal, con fechas y horarios en PKT](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-fixtures-es.jpg)
+![Partidos que se perderá Lamine Yamal, con fechas y horarios en PKT](/images/yamal-injury-fixtures-es.jpg)
 
 | Competición | Partido | Fecha | Horario (PKT) |
 |---|---|---|---|
@@ -46,7 +47,7 @@ El regreso realista más temprano sería el partido liguero en Espanyol, anuncia
 
 ## ¿Qué tan buena ha sido su temporada 2026-27?
 
-![Tarjeta de estadísticas de la temporada 2026-27 de Lamine Yamal: goles y asistencias hasta ahora](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-stats-es.jpg)
+![Tarjeta de estadísticas de la temporada 2026-27 de Lamine Yamal: goles y asistencias hasta ahora](/images/yamal-injury-stats-es.jpg)
 
 Es su mejor temporada estadística hasta la fecha. Según ESPN (actualizada el 4 dic.): en **Liga**, ha sido titular en los 15 partidos, con **12 goles y 11 asistencias**. En **Champions**, **3 goles y 4 asistencias en 4 partidos**.
 
@@ -56,7 +57,7 @@ La temporada pasada terminó con 16 goles y 11-12 asistencias en Liga, camino a 
 
 ## Qué pierde el Barça sin él
 
-![Barcelona sin Yamal: hechos confirmados frente a nuestro propio análisis](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-impact-es.jpg)
+![Barcelona sin Yamal: hechos confirmados frente a nuestro propio análisis](/images/yamal-injury-impact-es.jpg)
 
 **Hechos confirmados:** el Barça lidera la Liga con 42 puntos en 15 partidos (14 victorias, 1 derrota) — seis puntos por delante del Real Madrid, ocho del Atlético, tercero. Consulta la [clasificación actual de Liga](https://kickpulse-final.vercel.app/live-scores) para ver las últimas posiciones. Karim Adeyemi, quien lo sustituyó ante el Atlético, es la opción más mencionada para el costado derecho, con Anthony Gordon también en la conversación.
 
@@ -64,7 +65,7 @@ La temporada pasada terminó con 16 goles y 11-12 asistencias en Liga, camino a 
 
 ## Su palmarés hasta ahora
 
-![Cronología del palmarés de Lamine Yamal: palmarés de club en colores del Barça, España en colores nacionales](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-honours-es.jpg)
+![Cronología del palmarés de Lamine Yamal: palmarés de club en colores del Barça, España en colores nacionales](/images/yamal-injury-honours-es.jpg)
 
 - **Campeón del Mundo 2026**: España venció a Argentina 1-0 en la prórroga el 19 de julio, con el gol decisivo de Ferran Torres en el minuto 106 tras una asistencia de cabeza de Nico Williams.
 - **Campeón de la Eurocopa 2024** con España.
@@ -77,7 +78,7 @@ La temporada pasada terminó con 16 goles y 11-12 asistencias en Liga, camino a 
 
 Así se compara su rendimiento esta temporada con el del año pasado, en una base justa por partido:
 
-![Comparación de temporada de Lamine Yamal 2026-27 vs. 2025-26, ritmo por partido](/images/lamine-yamal-hamstring-injury-barcelona-2026/yamal-injury-comparison-es.jpg)
+![Comparación de temporada de Lamine Yamal 2026-27 vs. 2025-26, ritmo por partido](/images/yamal-injury-comparison-es.jpg)
 
 Para seguir el resto de la temporada, consulta nuestra [cobertura completa](https://kickpulse-final.vercel.app/) en Pitchside Notes.
 

@@ -1,6 +1,6 @@
 ---
 title: "FC Dallas survit à Portland aux tirs au but : 5-3"
-description: "FC Dallas a battu Portland 5-3 aux tirs au but après avoir gaspillé une avance de 2-0, remportant la série 2-0. Résumé complet, tirs au but et prochain adversaire de Dallas."
+description: "FC Dallas bat Portland 5-3 aux tirs au but après avoir gaspillé une avance de 2-0 et remporte la série 2-0. Résumé, tirs au but et prochain adversaire."
 date: 2026-11-29
 time: "12:15"
 updated: 2026-11-29
@@ -11,8 +11,8 @@ translation: fc-dallas-portland-timbers-shootout-western-semifinal-preview
 category: MLS
 tags: ["MLS", "Séries éliminatoires MLS", "FC Dallas", "Portland Timbers", "Tirs au but"]
 keywords: ["fc dallas contre portland timbers", "tirs au but fc dallas", "portland timbers éliminé", "fc dallas demi-finale de l'ouest", "but petar musa", "historique tirs au but providence park"]
-featured_image: /images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-hero-fr.jpg
-og_image: /images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-hero-fr.jpg
+featured_image: /images/fc-dallas-portland-timbers-shootout-hero-fr.jpg
+og_image: /images/fc-dallas-portland-timbers-shootout-hero-fr.jpg
 imageAlt: "FC Dallas 2-2 Portland Timbers, Dallas gagne 5-3 aux tirs au but et remporte la série 2-0"
 ---
 
@@ -20,7 +20,7 @@ imageAlt: "FC Dallas 2-2 Portland Timbers, Dallas gagne 5-3 aux tirs au but et r
 
 **Réponse rapide :** FC Dallas a battu les Portland Timbers 5-3 aux tirs au but à Providence Park le samedi 28 novembre 2026, après un match nul 2-2. Dallas menait 2-0 avant que Portland n'inscrive deux buts en six minutes. Dallas a réussi ses cinq tirs au but pour remporter la série au meilleur des trois matchs 2-0 et atteindre la demi-finale de la Conférence Ouest pour la première fois depuis 2022.
 
-![FC Dallas 2-2 Portland Timbers, Dallas gagne 5-3 aux tirs au but et remporte la série 2-0](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-hero-fr.jpg)
+![FC Dallas 2-2 Portland Timbers, Dallas gagne 5-3 aux tirs au but et remporte la série 2-0](/images/fc-dallas-portland-timbers-shootout-hero-fr.jpg)
 *Match 2 à Providence Park : une avance de deux buts, une réaction de Portland, et une séance de tirs au but parfaite.*
 
 ## Les faits clés
@@ -31,7 +31,7 @@ imageAlt: "FC Dallas 2-2 Portland Timbers, Dallas gagne 5-3 aux tirs au but et r
 - **Match 2 :** Portland 2-2 Dallas, Dallas gagne 5-3 aux tirs au but (28 nov., Providence Park)
 - **La suite :** demi-finale de la Conférence Ouest à domicile, le 5 ou le 6 décembre, contre le vainqueur de LAFC – St. Louis CITY SC (Apple TV)
 
-![Faits clés de FC Dallas – Portland Timbers dans les playoffs MLS 2026](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-key-facts-fr.jpg)
+![Faits clés de FC Dallas – Portland Timbers dans les playoffs MLS 2026](/images/fc-dallas-portland-timbers-shootout-key-facts-fr.jpg)
 *La série en un coup d'œil.*
 
 ## Qui a marqué, et comment s'est joué le Match 1 ?
@@ -40,21 +40,21 @@ La victoire de Dallas au Match 1 s'est construite en deux minutes après la paus
 
 Le Match 2 a été une autre histoire. Petar Musa a donné l'avantage à Dallas à la 12e minute, et Ran Binyamin a doublé la mise à la 76e d'une frappe qui a touché la barre avant d'entrer. Portland a ensuite réagi vite : la tête de José Caicedo a été déviée au fond des filets sur un coup franc de David Da Costa à la 79e minute, et le remplaçant Gage Guerra a repris de volée un centre d'Alexander Aravena à la 85e pour égaliser à 2-2. Le gardien de Portland, James Pantemis, a ensuite réalisé un arrêt plongeant dans le temps additionnel face à Santiago Moreno pour forcer les tirs au but.
 
-![Chronologie minute par minute de Portland Timbers 2-2 FC Dallas, Match 2 des playoffs MLS](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-timeline-fr.jpg)
+![Chronologie minute par minute de Portland Timbers 2-2 FC Dallas, Match 2 des playoffs MLS](/images/fc-dallas-portland-timbers-shootout-timeline-fr.jpg)
 *Les six minutes qui ont transformé une avance confortable en séance de tirs au but.*
 
 ## Comment s'est déroulée la séance de tirs au but ?
 
 Dallas a été parfait sous la pression. L'équipe a transformé ses cinq tirs au but, et le cinquième, décisif, signé Ramiro Benetti, a scellé la victoire 5-3. Le gardien Daniel a repoussé la tentative d'Alexander Aravena pour Portland, qui avait réduit l'écart sur le quatrième tir de Kamal Miller pour rester en vie avant la conclusion de Benetti.
 
-![Tableau des tirs au but FC Dallas – Portland Timbers : victoire 5-3 de Dallas](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-shootout-fr.jpg)
+![Tableau des tirs au but FC Dallas – Portland Timbers : victoire 5-3 de Dallas](/images/fc-dallas-portland-timbers-shootout-shootout-fr.jpg)
 *Dallas a transformé chaque tir au moment décisif.*
 
 ## Une histoire familière à Providence Park
 
 Ce n'est pas la première fois que Dallas élimine Portland en playoffs sur son propre terrain. Au premier tour de 2020, les deux équipes avaient fait match nul 1-1 après prolongation, un but égalisateur arraché en toute fin de match par un jeune Ricardo Pepi forçant la séance de tirs au but. Dallas avait alors gagné 8-7, le gardien Jimmy Maurer repoussant le tir décisif de Jorge Villafaña après 15 tirs réussis d'affilée. Dallas a aussi battu Portland 2-1 en saison régulière en septembre 2026, ce qui porte à trois sa série de victoires consécutives face aux Timbers cette année. Sur ces trois confrontations, Dallas a désormais inscrit 10 buts contre 5 pour Portland, et Providence Park devient un terrain inconfortable pour une équipe des Timbers arrivée en playoffs sur quatre victoires de suite.
 
-![Tableau complet de la série du premier tour FC Dallas – Portland Timbers](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-series-fr.jpg)
+![Tableau complet de la série du premier tour FC Dallas – Portland Timbers](/images/fc-dallas-portland-timbers-shootout-series-fr.jpg)
 *Le résultat de la série 2026, avec en contexte la séance de tirs au but de 2020.*
 
 ## Comment fonctionne le format au meilleur des trois matchs ?
@@ -69,7 +69,7 @@ Pour Portland, la saison se termine, avec pour seul vrai motif de satisfaction u
 
 Dallas recevra le vainqueur de LAFC – St. Louis CITY SC en demi-finale de la Conférence Ouest le 5 ou le 6 décembre, diffusée sur Apple TV. Cette série n'est pas encore terminée : un Match 3 décisif est prévu le 2 décembre, donc l'adversaire de Dallas ne sera connu qu'à ce moment-là.
 
-![Prochain match de FC Dallas : demi-finale de la Conférence Ouest le 5 ou 6 décembre 2026](/images/fc-dallas-portland-timbers-shootout/fc-dallas-portland-timbers-shootout-whats-next-fr.jpg)
+![Prochain match de FC Dallas : demi-finale de la Conférence Ouest le 5 ou 6 décembre 2026](/images/fc-dallas-portland-timbers-shootout-whats-next-fr.jpg)
 *La route de Dallas vers la finale de la Conférence Ouest continue.*
 
 Suivez chaque match des playoffs sur notre [page des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/) et retrouvez nos analyses sur la [page d'accueil de KickPulse](https://kickpulse-final.vercel.app/).

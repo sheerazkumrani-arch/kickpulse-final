@@ -8,11 +8,19 @@ seo_title: "Barcelona vs Man City Preview: Champions League Matchday 6 2026"
 meta_description: "Barcelona host Manchester City at Camp Nou on Matchday 6. Form, head-to-head, team news, projected lineups and kickoff times including Pakistan time."
 author: "KickPulse Final Editorial Team"
 category: "Champions League"
+competition: "Champions League"
+content_type: "preview"
+teams: "Barcelona, Manchester City"
+managers: "Hansi Flick, Enzo Maresca"
+season: "2026-27"
+players: "Lamine Yamal"
+updated: "2026-12-09"
+correction: "the team news said Lamine Yamal's availability was uncertain. Barcelona had already confirmed on 3 December that he is injured until after the Christmas break, so the sentence now says he is out."
 ---
 
 # Barcelona vs Manchester City: Flick's Goal Machine Meets Maresca's Unsettled City at Camp Nou
 
-![Hero banner reading A RIVALRY RENEWED for Barcelona vs Manchester City, Champions League Matchday 6, with kickoff times in CET, GMT, ET and PKT](/static/images/barcelona-man-city-hero-en.jpg "Barcelona vs Manchester City, Spotify Camp Nou, Matchday 6")
+![Hero banner reading A RIVALRY RENEWED for Barcelona vs Manchester City, Champions League Matchday 6, with kickoff times in CET, GMT, ET and PKT](/images/barcelona-man-city-hero-en.jpg "Barcelona vs Manchester City, Spotify Camp Nou, Matchday 6")
 
 Ten years have passed since Barcelona and Manchester City last met in Europe. The two clubs that come together at Spotify Camp Nou on Tuesday night look very different now. Hansi Flick's Barcelona have won five in a row in all competitions and score in almost every attack. Enzo Maresca's City have drawn four of their last five games and are clinging to the last automatic qualification place in the Champions League table.
 
@@ -28,7 +36,7 @@ Neither club has secured anything yet. Real Madrid are the only team so far to g
 
 ## Two Campaigns, Two Directions
 
-![Champions League form comparison showing Barcelona and Manchester City's five league-phase results with goals scored and conceded](/static/images/barcelona-man-city-form-en.jpg "Champions League form after five matchdays")
+![Champions League form comparison showing Barcelona and Manchester City's five league-phase results with goals scored and conceded](/images/barcelona-man-city-form-en.jpg "Champions League form after five matchdays")
 
 Barcelona's European campaign has been built on goals. They beat Feyenoord 5-1, won 4-1 in Istanbul against Galatasaray, beat Aston Villa 3-0 and won 4-1 away to Sabah. Their only defeat was a 4-2 loss at Paris Saint-Germain, the holders. They have scored at least twice in all five league-phase games.
 
@@ -38,7 +46,7 @@ City's European record is mixed. They won 2-0 in Porto, beat AEK Athens 5-1 and 
 
 ## Camp Nou's Record Against English Visitors
 
-![Head-to-head graphic showing Barcelona five wins and Manchester City one win from six European meetings, with City losing all three visits to Camp Nou](/static/images/barcelona-man-city-h2h-en.jpg "Barcelona vs Manchester City European head-to-head record")
+![Head-to-head graphic showing Barcelona five wins and Manchester City one win from six European meetings, with City losing all three visits to Camp Nou](/images/barcelona-man-city-h2h-en.jpg "Barcelona vs Manchester City European head-to-head record")
 
 History is heavily on Barcelona's side. The clubs have met six times in European competition. Barcelona have won five of those games, and City's only win was 3-1 at the Etihad in November 2016. City have lost all three of their visits to Barcelona.
 
@@ -48,7 +56,7 @@ City have also had trouble against elite opponents. They have won five of their 
 
 ## The Midfield Battle Without Pedri
 
-![Tactical midfield graphic comparing Barcelona's Rodri and Gavi with Manchester City's Ayyoub Bouaddi and Elliot Anderson](/static/images/barcelona-man-city-midfield-en.jpg "The central midfield battle at Camp Nou")
+![Tactical midfield graphic comparing Barcelona's Rodri and Gavi with Manchester City's Ayyoub Bouaddi and Elliot Anderson](/images/barcelona-man-city-midfield-en.jpg "The central midfield battle at Camp Nou")
 
 Midfield control will probably decide this match. Pedri is expected to miss the game with a mild groin injury, according to Barcelona's medical update. Gavi is therefore expected to take on more of the playmaking alongside Rodri.
 
@@ -58,7 +66,7 @@ City are expected to pair Ayyoub Bouaddi with Elliot Anderson in central midfiel
 
 ## Haaland vs Barcelona's Leaky Back Line
 
-![Statistical graphic comparing Hansi Flick's Barcelona average of three Champions League goals per game and 16 per cent clean-sheet rate with Erling Haaland's record against Spanish clubs](/static/images/barcelona-man-city-goals-en.jpg "Barcelona's attack and defence under Flick")
+![Statistical graphic comparing Hansi Flick's Barcelona average of three Champions League goals per game and 16 per cent clean-sheet rate with Erling Haaland's record against Spanish clubs](/images/barcelona-man-city-goals-en.jpg "Barcelona's attack and defence under Flick")
 
 Barcelona's main weakness is clear from the numbers. Under Flick they have scored 93 goals in 31 Champions League games, exactly three per game, the best average of any Barcelona coach. But they have kept just five clean sheets in those games, a 16 per cent rate and the worst of any Barcelona coach with at least five matches in charge.
 
@@ -66,7 +74,7 @@ That is the opening City will target. Erling Haaland has never played against Ba
 
 ## Team News and Projected Lineups
 
-Barcelona are reported to be without Pedri, Frenkie de Jong and Xavi Espart. Some outlets also report Lamine Yamal as absent, but other previews list him as available, so his status should be treated as uncertain until the official team sheet. City are expected to travel with a full squad.
+Barcelona are reported to be without Pedri, Frenkie de Jong and Xavi Espart. Lamine Yamal is also out: on 3 December Barcelona confirmed a mild right hamstring injury, and he is not expected back until after the Christmas break (see our [Lamine Yamal injury report](/articles/lamine-yamal-hamstring-injury-barcelona-2026/)). City are expected to travel with a full squad.
 
 The lineups below are predictions from The Analyst, not confirmed team sheets.
 
@@ -87,7 +95,7 @@ Viewers in Pakistan should note that the match starts after midnight, early on W
 
 ## What a Win, Draw or Defeat Means
 
-![League-phase table snapshot showing positions one to ten after Matchday 5 with the top-eight automatic qualification line](/static/images/barcelona-man-city-table-en.jpg "The race for the top eight after Matchday 5")
+![League-phase table snapshot showing positions one to ten after Matchday 5 with the top-eight automatic qualification line](/images/barcelona-man-city-table-en.jpg "The race for the top eight after Matchday 5")
 
 A Barcelona win would take them to 15 points with two games left: Sporting CP away on 20 January and Como at home on 27 January. That would leave them well placed for a top-eight finish, although nothing would be confirmed mathematically.
 

@@ -5,6 +5,9 @@ date: 2026-11-16
 category: Guides
 image: /images/mls-match-preview-checklist.jpg
 imageAlt: MLS match preview checklist graphic with links to kickpulse-football.vercel.app and kickpulse-final.vercel.app
+competition: "MLS"
+content_type: "guide"
+season: "2026"
 ---
 Not every match preview is worth your time. Some are three paragraphs of filler wrapped around a score prediction. A good MLS preview does something different: it gets you ready for the game in two or three minutes, so you know what to look for when the whistle blows.
 

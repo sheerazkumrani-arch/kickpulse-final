@@ -1,6 +1,6 @@
 ---
 title: "Sorteo de Dieciseisavos de Final de la Copa del Rey 2026-27: Todos los Partidos"
-description: "El sorteo de dieciseisavos de final de la Copa del Rey 2026-27 ya esta hecho: el Real Madrid visita al Real Avila, el Barca juega en Zaragoza. Todos los partidos y bombos explicados."
+description: "Sorteo de dieciseisavos de la Copa del Rey 2026-27: el Real Madrid visita al Real Ávila y el Barça juega en Zaragoza. Todos los cruces y los bombos."
 date: "2026-12-05"
 time: "00:02"
 lang: "es"
@@ -9,6 +9,7 @@ category: "Copa del Rey"
 competition: "Copa del Rey"
 image: "/images/copa-del-rey-round-of-32-draw-2026-27-hero-es.jpg"
 imageAlt: "Sorteo de dieciseisavos de final de la Copa del Rey 2026-27 con Real Madrid, Barcelona, Atletico de Madrid y Real Sociedad"
+seo_title: "Sorteo de dieciseisavos de la Copa del Rey 2026-27"
 ---
 
 # Sorteo de Dieciseisavos de Final de la Copa del Rey 2026-27: Todos los Partidos

@@ -1,15 +1,20 @@
 ---
 title: "Copa del Rey Results: Comebacks, Shocks and Five Matches That Delivered"
-description: "Full results and match reports from the Copa del Rey second round on 1 December 2026, including Cartagena's 4-3 comeback win over Elche and Europa's penalty shootout win over Rayo Vallecano."
+description: "Copa del Rey second round results, 1 December 2026: Cartagena's 4-3 comeback against Elche, Europa's shootout win over Rayo and every score."
 slug: copa-del-rey-second-round-results-1-december-2026
-date: "2 December 2026"
-time: "19:10 PKT"
+date: "2026-12-02"
+time: "19:10"
 author: Sheeraz Khan
 category: Copa del Rey
 tags: [Copa del Rey, Cartagena, Elche, CE Europa, Rayo Vallecano, Real Betis, Girona, Athletic Club]
 image: /images/copa-del-rey-second-round-results-1-december-2026-hero-en.jpg
 imageAlt: "Copa del Rey Day 1 results hero banner showing Cartagena's comeback win over Elche and Europa's penalty shootout win over Rayo Vallecano"
 canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round-results-1-december-2026/
+competition: "Copa del Rey"
+content_type: "report"
+teams: "Cartagena, Elche, Rayo Vallecano, Real Betis, Girona, Athletic Club"
+season: "2026-27"
+seo_title: "Copa del Rey Second Round Results: 1 December 2026"
 ---
 
 > **Quick answer:** Tuesday's Copa del Rey second round delivered two genuine shocks — Cartagena came back from 3-0 down to beat Elche 4-3 after extra time, and third-tier CE Europa knocked out Rayo Vallecano on penalties — while Real Betis, Girona, Athletic Club and six others progressed as expected.

@@ -1,13 +1,20 @@
 ---
+seo_title: "Netherlands vs Portugal: Dates, Kick-Off and Life After Ronaldo"
 title: "Can Portugal Win Without Ronaldo? Netherlands vs Portugal, the Nations League Tie With Everything on It"
 category: Match previews
-description: "Can Portugal win without Ronaldo? Netherlands vs Portugal Nations League quarter-final: dates, kick-off times, form, the 2019 final and key stats."
+description: "Netherlands vs Portugal, Nations League quarter-final: 27 and 30 March 2027, 20:45 CET. Ronaldo has retired, so can Jorge Jesus's holders cope?"
 date: 2026-11-21T21:00:00+05:00
 slug: portugal-vs-netherlands-nations-league-quarter-final-2027
 author: "KickPulse Editorial"
 tags: ["Nations League", "Portugal", "Netherlands", "Cristiano Ronaldo", "Quarter-final"]
 featured_image: /images/por-ned-nations-league-qf-2027-hero-banner.jpg
 og_image: /images/por-ned-nations-league-qf-2027-hero-banner.jpg
+competition: "Nations League"
+content_type: "preview"
+teams: "Portugal, Netherlands"
+players: "Cristiano Ronaldo"
+managers: "Jorge Jesus, Xavi"
+season: "2026-27"
 ---
 
 # Can Portugal Win Without Ronaldo? Netherlands vs Portugal, the Nations League Tie With Everything on It

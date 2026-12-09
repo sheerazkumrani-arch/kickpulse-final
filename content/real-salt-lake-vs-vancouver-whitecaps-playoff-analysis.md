@@ -1,6 +1,6 @@
 ---
 title: "Real Salt Lake vs Vancouver Whitecaps: Sabbi Sends 'Caps Through"
-description: "Real Salt Lake vs Vancouver Whitecaps analysis: Emmanuel Sabbi's 58th-minute goal wins Game 2 1-0, sweeps the series and sends Vancouver to the West semi-finals."
+description: "Real Salt Lake vs Vancouver Whitecaps: Emmanuel Sabbi's 58th-minute goal wins Game 2 1-0, sweeps the series and sends Vancouver to the West semifinals."
 date: 2026-11-28
 time: "10:45"
 updated: 2026-11-28
@@ -10,16 +10,21 @@ lang: en
 category: MLS
 tags: ["MLS", "MLS Cup Playoffs", "Vancouver Whitecaps", "Real Salt Lake", "Emmanuel Sabbi"]
 keywords: ["real salt lake vs vancouver whitecaps", "vancouver whitecaps playoffs 2026", "emmanuel sabbi goal", "real salt lake eliminated", "vancouver whitecaps western conference semifinal", "why real salt lake lost"]
-featured_image: /images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-en.jpg
-og_image: /images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-en.jpg
+featured_image: /images/real-salt-lake-vs-vancouver-whitecaps-hero-en.jpg
+og_image: /images/real-salt-lake-vs-vancouver-whitecaps-hero-en.jpg
 imageAlt: "Real Salt Lake 0-1 Vancouver Whitecaps: Game 2 result graphic, Vancouver win the series 2-0"
+competition: "MLS"
+content_type: "report"
+teams: "Real Salt Lake, Vancouver Whitecaps"
+players: "Emmanuel Sabbi"
+season: "2026"
 ---
 
 # Real Salt Lake vs Vancouver Whitecaps: Sabbi's Goal Sends the 'Caps Through
 
 Vancouver Whitecaps are into the Western Conference Semifinals. Emmanuel Sabbi scored in the 58th minute at America First Field, and the top seeds won Game 2 1-0 to sweep Real Salt Lake 2-0. It was a patient, controlled away win. Real Salt Lake, needing to win, did not put a single shot on target.
 
-![Real Salt Lake 0-1 Vancouver Whitecaps, Game 2: Vancouver sweep the series 2-0](/images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-en.jpg)
+![Real Salt Lake 0-1 Vancouver Whitecaps, Game 2: Vancouver sweep the series 2-0](/images/real-salt-lake-vs-vancouver-whitecaps-hero-en.jpg)
 *Game 2 in Sandy, Utah: one goal, five shots on target to none.*
 
 ## Real Salt Lake vs Vancouver Whitecaps: A Must-Win Night in Sandy
@@ -40,7 +45,7 @@ After that, RSL had to come forward, but they found no way through. Vancouver's 
 
 Jesper Sørensen's side then managed the game. They made late changes and defended deep in stoppage time, and Yadaly Diaby was booked in the sixth added minute. The final whistle confirmed the sweep.
 
-![Real Salt Lake vs Vancouver match timeline from Quinton's booking to the final whistle](/images/real-salt-lake-vancouver-game-2/rsl-vancouver-match-timeline-en.jpg)
+![Real Salt Lake vs Vancouver match timeline from Quinton's booking to the final whistle](/images/rsl-vancouver-match-timeline-en.jpg)
 *The key moments of Game 2, minute by minute.*
 
 ## Emmanuel Sabbi and Vancouver's Key Performers
@@ -55,7 +60,7 @@ On Thomas Müller, the reports differ. One match feed lists him being substitute
 
 For RSL, goalkeeper Rafael Cabral kept the score at 1-0 against five shots on target.
 
-![Emmanuel Sabbi's goal against Real Salt Lake: assist, minute and impact](/images/real-salt-lake-vancouver-game-2/emmanuel-sabbi-goal-vs-real-salt-lake-en.jpg)
+![Emmanuel Sabbi's goal against Real Salt Lake: assist, minute and impact](/images/emmanuel-sabbi-goal-vs-real-salt-lake-en.jpg)
 *Sabbi's winner and Caicedo's assist, with the series context.*
 
 ## Tactical Analysis: Why Real Salt Lake Struggled to Break Vancouver
@@ -68,7 +73,7 @@ Our view is that RSL's problem was where their shots came from. Nine attempts wi
 
 Vancouver also committed 16 fouls to RSL's 12. Some of that looks like deliberate game management: break up the play, slow the tempo, and protect the lead.
 
-![Vancouver vs Real Salt Lake tactical stats: possession, shots, passing](/images/real-salt-lake-vancouver-game-2/vancouver-real-salt-lake-tactical-stats-en.jpg)
+![Vancouver vs Real Salt Lake tactical stats: possession, shots, passing](/images/vancouver-real-salt-lake-tactical-stats-en.jpg)
 *Team stats from Game 2, with formations.*
 
 ## Vancouver's Playoff Journey and Real Salt Lake's Fight for Survival
@@ -81,7 +86,7 @@ For Vancouver, this was a different kind of win from Game 1. That match was desc
 
 We could not find verified post-match quotes from either coach at the time of writing, so none are included here.
 
-![Real Salt Lake vs Vancouver Whitecaps 2026: four meetings, four Vancouver wins](/images/real-salt-lake-vancouver-game-2/real-salt-lake-vancouver-2026-head-to-head-en.jpg)
+![Real Salt Lake vs Vancouver Whitecaps 2026: four meetings, four Vancouver wins](/images/real-salt-lake-vancouver-2026-head-to-head-en.jpg)
 *Every 2026 meeting between the sides: Vancouver 7-0 on aggregate.*
 
 ## What Next for Vancouver Whitecaps and Real Salt Lake?
@@ -96,7 +101,7 @@ For Vancouver, the challenge is keeping this balance of control and clinical fin
 
 Follow the rest of the playoffs on our [MLS live scores page](https://kickpulse-football.vercel.app/mls-live-scores/), and read more match analysis on the [KickPulse homepage](https://kickpulse-final.vercel.app/).
 
-![Vancouver Whitecaps Western Conference Semifinal: next opponent and dates](/images/real-salt-lake-vancouver-game-2/vancouver-whitecaps-western-conference-semifinal-en.jpg)
+![Vancouver Whitecaps Western Conference Semifinal: next opponent and dates](/images/vancouver-whitecaps-western-conference-semifinal-en.jpg)
 *Vancouver's road ahead in the MLS Cup Playoffs.*
 
 ### Frequently asked questions

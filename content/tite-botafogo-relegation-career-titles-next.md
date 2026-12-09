@@ -1,14 +1,24 @@
 ---
 title: "Tite After Botafogo Relegation: Career, Titles and What's Next"
-description: "Tite won titles with Corinthians and Brazil. Then Botafogo fell to Série B in his first season. His career, the collapse, and what happens next."
+description: "Tite won titles with Corinthians and Brazil, then left Botafogo after their relegation to Série B. His career record, the collapse and what comes next."
 slug: "tite-botafogo-relegation-career-titles-next"
 date: "2026-12-03"
 time: "17:56"
 image: "images/tite-botafogo-relegation-career-titles-next-hero-en.jpg"
 imageAlt: "Timeline graphic of Tite's coaching career from Grêmio to Botafogo, in Corinthians and Botafogo kit colours"
+category: "Analysis"
+competition: "Brasileirão"
+managers: ["Tite"]
+content_type: "analysis"
+teams: "Botafogo, Corinthians, Brazil"
+season: "2026"
+updated: "2026-12-09"
+seo_title: "Tite Leaves Botafogo After Relegation: Career, Titles, What Next"
 ---
 
 # Tite's Hardest Night: From World Champion at Corinthians to Relegation With Botafogo
+
+> **Update, 9 December 2026:** Tite is leaving Botafogo. After the relegation to Série B, the club and the coach agreed his departure, so he will not lead the team in 2027 although his contract ran to December 2028 (reported by CNN Brasil and UOL on 4 December; the club later confirmed it). The analysis below was written on 3 December, before that decision.
 
 > **Key facts (updated 3 December 2026):** Botafogo lost 4–0 away at Santos on 2 December, the final round of the 2026 Brasileirão, and finished 17th on 43 points — one point short of safety. It is the club's fourth relegation, two years after winning the Brasileirão and Copa Libertadores. Coach Tite, appointed in September and under contract to December 2028, says it is the club's decision whether he stays.
 
@@ -72,7 +82,7 @@ The better question is what he does next. His contract runs to 2028, and the boa
 They finished 17th, one point short of safety, after a 4–0 loss at Santos in the final round, having collapsed from 26 points in the first half of the season to just 17 in the second.
 
 **Will Tite stay at Botafogo?**
-Not confirmed. His contract runs to December 2028, and he has said the decision belongs to the club.
+No. After the relegation, Botafogo and Tite agreed that he would leave the club, as reported on 4 December 2026, even though his contract ran to December 2028.
 
 **What has Tite won in his career?**
 The Brazilian league (2011 and 2015) and the 2012 Libertadores and Club World Cup with Corinthians, plus the 2019 Copa América with Brazil.

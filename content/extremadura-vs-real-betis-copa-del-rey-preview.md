@@ -10,16 +10,21 @@ lang: en
 category: Copa del Rey
 tags: [Copa del Rey, Real Betis, Extremadura, Pellegrini, Preview]
 keywords: [Extremadura vs Betis preview, Extremadura vs Betis lineups, Betis Copa del Rey rotation, Francisco de la Hera Almendralejo, Pellegrini Copa del Rey, how to watch Extremadura vs Betis]
-featured_image: /images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-hero-en.jpg
-og_image: /images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-hero-en.jpg
+featured_image: /images/extremadura-betis-hero-en.jpg
+og_image: /images/extremadura-betis-hero-en.jpg
 imageAlt: "Extremadura vs Real Betis Copa del Rey preview graphic with kick-off details"
+competition: "Copa del Rey"
+content_type: "preview"
+teams: "Extremadura, Real Betis"
+managers: "Manuel Pellegrini"
+season: "2026-27"
 ---
 
 # Extremadura vs Betis Preview: Can Almendralejo Pull Off a Shock?
 
 **Extremadura vs Real Betis** kicks off the Copa del Rey round of 128 on Tuesday 1 December 2026 at the Francisco de la Hera. Kick-off is 21:00 in Spain, 01:00 on 2 December in Pakistan. Betis are favourites, but a tired squad and heavy rotation make this far from routine.
 
-![Extremadura vs Real Betis hero graphic with score card and venue details](/images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-hero-en.jpg)
+![Extremadura vs Real Betis hero graphic with score card and venue details](/images/extremadura-betis-hero-en.jpg)
 *Extremadura host Real Betis in the Copa del Rey round of 128 at the Francisco de la Hera.*
 
 ## The match story so far: how Betis arrived here
@@ -40,7 +45,7 @@ Two confirmed absences shape this squad: **Aitor Ruibal**, suspended after his r
 
 Spanish reporting suggests Pellegrini could change up to ten or eleven places in his starting eleven, given Betis are juggling three competitions at once. Isco and Antony have been floated as possible starters, but nothing is official until team sheets land about an hour before kick-off.
 
-![Key player graphic showing confirmed Betis absences and squad changes](/images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-players-en.jpg)
+![Key player graphic showing confirmed Betis absences and squad changes](/images/extremadura-betis-players-en.jpg)
 *Ruibal is suspended and Lo Celso is injured; Ceballos returns to the squad list.*
 
 ## Tactical picture: why this is trickier than it looks
@@ -51,7 +56,7 @@ Betis know how dangerous this kind of trip can be — this club beat Valencia 5-
 
 **Fact vs opinion:** It's verified Betis sit fourth in La Liga with 27 points from 14 games. It's our analysis, not fact, that their recent dip in form — which Pellegrini has acknowledged — makes a settled performance tonight less certain than the division gap suggests.
 
-![Tactical stats graphic comparing expected approaches for both sides](/images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-tactics-en.jpg)
+![Tactical stats graphic comparing expected approaches for both sides](/images/extremadura-betis-tactics-en.jpg)
 *Extremadura are expected to sit compact; Betis arrive with a heavily changed XI.*
 
 ## Season context: where both sides stand
@@ -60,7 +65,7 @@ Real Betis are fourth in La Liga with 27 points from 14 matches (8W-3D-3L), thou
 
 Form and fatigue matter more than history here — a lower-division side at home against a club that won this competition three seasons ago is the classic cup-upset setup.
 
-![Season context graphic showing La Liga standing and cup history](/images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-context-en.jpg)
+![Season context graphic showing La Liga standing and cup history](/images/extremadura-betis-context-en.jpg)
 *Betis sit fourth in La Liga on 27 points; Extremadura play their third straight year hosting a top-flight club in the Copa.*
 
 ## What next: fixtures to watch
@@ -69,7 +74,7 @@ If Betis progress, they move into the round of 32, running 15-17 December. The r
 
 For Betis, La Liga resumes shortly after, with Pellegrini needing his rotated squad fit and injury-free given he is already missing Ruibal and Lo Celso.
 
-![What next graphic showing upcoming Copa del Rey round of 32 dates](/images/extremadura-vs-real-betis-copa-del-rey-preview/extremadura-betis-whatnext-en.jpg)
+![What next graphic showing upcoming Copa del Rey round of 32 dates](/images/extremadura-betis-whatnext-en.jpg)
 *The Copa del Rey round of 32 is scheduled for 15-17 December.*
 
 For more Copa del Rey coverage and live scores tonight, visit our [live scores site](https://kickpulse-football.vercel.app/) or catch more previews on the [Pitchside Notes blog](https://kickpulse-final.vercel.app/).

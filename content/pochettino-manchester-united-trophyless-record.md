@@ -9,6 +9,11 @@ og_description: "Pochettino is Man United's new manager. 18th in the table, 1 wi
 featured_image: images/pochettino-man-united-hero.jpg
 og_image: images/pochettino-man-united-hero.jpg
 date: 2026-11-18T23:30:00+05:00
+competition: "Premier League"
+content_type: "analysis"
+teams: "Manchester United"
+managers: "Mauricio Pochettino"
+season: "2026-27"
 ---
 
 # Can Mauricio Pochettino Save Manchester United Despite His Trophyless Record?

@@ -8,6 +8,10 @@ category: "MLS"
 tags: ["MLS score", "MLS scores today", "Real Salt Lake", "Seattle Sounders", "MLS Cup Playoffs", "match report"]
 featured_image: "/images/rsl-sounders-penalties-hero-banner.jpg"
 og_image: "/images/rsl-sounders-penalties-hero-banner.jpg"
+competition: "MLS"
+content_type: "report"
+teams: "Real Salt Lake, Seattle Sounders"
+season: "2026"
 ---
 
 # Real Salt Lake Beat Seattle Sounders 4–2 on Penalties After 1–1 Thriller: MLS Playoff Match Report

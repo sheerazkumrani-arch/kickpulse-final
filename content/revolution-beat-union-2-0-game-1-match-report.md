@@ -8,6 +8,10 @@ category: "MLS"
 tags: ["MLS score today", "MLS scores today", "MLS results", "New England Revolution", "Philadelphia Union", "MLS Cup Playoffs", "match report"]
 featured_image: "/images/revs-beat-union-2-0-hero-banner.jpg"
 og_image: "/images/revs-beat-union-2-0-hero-banner.jpg"
+competition: "MLS"
+content_type: "report"
+teams: "New England Revolution, Philadelphia Union"
+season: "2026"
 ---
 
 # Revolution Beat Union 2–0 in Game 1: MLS Score, Own Goal Drama and Peyton Miller's Big Night
