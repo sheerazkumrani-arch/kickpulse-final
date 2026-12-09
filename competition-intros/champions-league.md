@@ -1,0 +1,3 @@
+The UEFA Champions League is Europe's top club competition. Since 2024-25 it starts with a single 36-team league phase: each club plays eight matches against different opponents, the top eight go straight to the round of 16, and the clubs placed 9th to 24th meet in a knockout play-off round.
+
+This hub collects our Champions League match previews and analysis, including Matchday 6 of the 2026-27 league phase: Arsenal vs Real Madrid, Barcelona vs Manchester City and Real Betis vs Como. Each preview covers form, head-to-head records, team news, predicted lineups and kick-off times, including Pakistan time. For live scores, fixtures and the league-phase table, use the KickPulse links below.
