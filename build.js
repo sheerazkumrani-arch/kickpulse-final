@@ -10,10 +10,32 @@ const NAME = "Pitchside Notes";
 const AUTHOR = "Sheeraz Khan"; // shown on every article as the author (the page shows it in capitals). Empty "" = use each article's own author line.
 const KP = "https://kickpulse-football.vercel.app";          // your KickPulse scores site
 const KPL = [["/mls-live-scores/", "MLS live scores today"], ["/mls-schedule/", "MLS schedule"], ["/mls-on-tv/", "MLS on TV"], ["/mls-playoffs/", "MLS playoffs matches today"], ["/inter-miami-live-score/", "Inter Miami live score"]];
+// KickPulse Live pages that were OPENED AND CHECKED on 9 December 2026 (they exist and show the right competition or club).
+// Only addresses in these two lists are ever linked. Before you add one, open it in a browser and make sure it works.
+// Competitions without a KickPulse page (for example Copa del Rey, Brasileirao) get the general "football matches today" page.
+const KP_COMP = {
+  "mls": { name: "MLS", live: "/mls-live-scores/", schedule: "/mls-schedule/", table: "/mls-standings/", more: [["/mls-playoffs/", "MLS playoffs"], ["/mls-results/", "MLS results"]] },
+  "champions-league": { name: "Champions League", live: "/champions-league-live-scores/", schedule: "/champions-league-schedule/", table: "/champions-league-standings/" },
+  "europa-league": { name: "Europa League", live: "/europa-league-live-scores/", schedule: "/europa-league-schedule/", table: "/europa-league-standings/" },
+  "conference-league": { name: "Conference League", live: "/conference-league-live-scores/", schedule: "/conference-league-schedule/", table: "/conference-league-standings/" },
+  "nations-league": { name: "Nations League", live: "/nations-league-live-scores/", schedule: "/nations-league-schedule/", table: "/nations-league-standings/" },
+  "premier-league": { name: "Premier League", live: "/premier-league-live-scores/", schedule: "/premier-league-schedule/", table: "/premier-league-standings/" },
+  "la-liga": { name: "La Liga", live: "/la-liga-live-scores/", schedule: "/la-liga-schedule/", table: "/la-liga-standings/" },
+  "serie-a": { name: "Serie A", live: "/serie-a-live-scores/", schedule: "/serie-a-schedule/", table: "/serie-a-standings/" },
+  "bundesliga": { name: "Bundesliga", live: "/bundesliga-live-scores/", schedule: "/bundesliga-schedule/", table: "/bundesliga-standings/" },
+  "ligue-1": { name: "Ligue 1", live: "/ligue-1-live-scores/", schedule: "/ligue-1-schedule/", table: "/ligue-1-standings/" },
+  "saudi-pro-league": { name: "Saudi Pro League", live: "/saudi-pro-league-live-scores/", schedule: "/saudi-pro-league-schedule/", table: "/saudi-pro-league-standings/" },
+  "fa-cup": { name: "FA Cup", live: "/fa-cup-live-scores/", schedule: "/fa-cup-schedule/" },
+  "international-friendlies": { name: "International football", live: "/football-matches-today/" },
+};
+const KP_CLUB = { "Real Madrid": "/real-madrid-live-score/", "Barcelona": "/barcelona-live-score/", "Arsenal": "/arsenal-live-score/", "Manchester City": "/manchester-city-live-score/", "Manchester United": "/manchester-united-live-score/", "Liverpool": "/liverpool-live-score/", "Chelsea": "/chelsea-live-score/", "Atlético Madrid": "/atletico-madrid-live-score/", "AC Milan": "/ac-milan-live-score/", "Inter Miami": "/inter-miami-live-score/", "Columbus Crew": "/columbus-crew-live-score/", "LAFC": "/lafc-live-score/", "Seattle Sounders": "/seattle-sounders-live-score/" };
+const KP_GENERAL = "/football-matches-today/";
+// Other KickPulse pages that were checked and may be linked from inside an article's own text.
+const KP_OTHER = ["/", "/soccer-live-scores/", "/mls-on-tv/", "/mls-playoffs/", "/mls-results/", "/world-cup-2026-live-scores/", "/mls-matches-today/"];
 // Home page: moving green strip and the numbers row. Edit the words freely.
-const TICKER = ["MLS previews", "Team news", "Predicted lineups", "Match analysis", "Live scores"];
-const STATS = () => [[String(arts.length), "Match articles"], [String(cats.length), "Topics covered"], ["100%", "Free to read"]]; // 3rd one is plain text: change it if you like
-const kpLinks = () => KPL.map((l) => `<a href="${KP}${l[0]}" rel="noopener">${l[1]}</a>`).join("");
+const TICKER = ["Match previews", "Match reports", "MLS Cup Playoffs", "Champions League", "Copa del Rey", "Nations League", "Player analysis", "Manager analysis"];
+const STATS = () => [[String(arts.length), "English articles"], [String(comps.length), "Competitions covered"], ["4", "Languages"]];
+const kpLinks = () => [[KP_GENERAL, "Football matches today"], ["/champions-league-live-scores/", "Champions League live scores"], ["/premier-league-live-scores/", "Premier League live scores"], ["/la-liga-live-scores/", "La Liga live scores"], ["/mls-live-scores/", "MLS live scores"], ["/mls-standings/", "MLS standings"]].map((l) => `<a href="${KP}${l[0]}" rel="noopener">${l[1]}</a>`).join("");
 // Search Console "HTML tag" code: put ONLY the content value in the file verify.txt (see README). Nothing to edit here.
 const readTxt = (f) => { try { return fs.readFileSync(path.join(ROOT, f), "utf8").trim(); } catch (e) { return ""; } };
 const VERIFY = readTxt("verify.txt");
@@ -197,24 +219,63 @@ function normCat(c, title, s, lang, f) {
   warn.push(`${f}: no "category:" line, so "${g}" was used. Add  category: ${g}  to the top block to choose it yourself.`);
   return g;
 }
-// Competition pages (/competition/premier-league/ etc.). Found from the title, file name, tags and description.
-// Write  competition: La Liga  in the top block to choose it yourself. Add new competitions to this list.
-const COMPS = [
-  ["Premier League", /premier league|liverpool|man(chester)? united|man utd|pochettino|arsenal|chelsea|tottenham|manchester city|anfield/i],
-  ["MLS", /\bmls\b|major league soccer|inter miami|orlando city|cincinnati|sounders|real salt lake|revolution|philadelphia union|nashville/i],
-  ["Nations League", /nations league/i],
-  ["Copa del Rey", /copa del rey/i],
-  ["La Liga", /la liga|laliga/i],
-  ["Champions League", /champions league/i],
-  ["International friendlies", /friendly|friendlies|amical/i],
+// ---------- COMPETITION + ENTITY METADATA (December 2026 audit) ----------
+// Order of trust, strongest first:
+//   1. "competition:" in the top block (you can list two: competition: "Premier League, La Liga" - the first is the main one)
+//   2. a competition NAME written in the category, title, file name, tags, keywords or description
+//   3. a competition NAME in the first part of the article text
+//   4. LAST resort only: the league of a club named in the title (from entities.json). A warning asks you to add "competition:".
+// A club's league is never used when any competition name is found, so "Arsenal vs Real Madrid ... Champions League" stays Champions League.
+const COMP_NAMES = [
+  ["Champions League", /champions league|ligue des champions|liga de campeones|چیمپئنز لیگ/i],
+  ["Europa League", /europa league|ligue europa|liga europa/i],
+  ["Conference League", /conference league/i],
+  ["Nations League", /nations league|ligue des nations|liga de naciones|نیشنز لیگ/i],
+  ["Copa del Rey", /copa del rey|coupe du roi|کوپا ڈیل ری/i],
+  ["FA Cup", /\bfa cup\b/i],
+  ["MLS", /\bmls\b|major league soccer|ایم ایل ایس/i],
+  ["La Liga", /\bla ?liga\b/i],
+  ["Premier League", /premier league|پریمیئر لیگ/i],
+  ["Serie A", /\bserie a\b/i],
+  ["Bundesliga", /bundesliga/i],
+  ["Ligue 1", /\bligue 1\b/i],
+  ["Saudi Pro League", /saudi pro league/i],
+  ["Brasileirão", /brasileir[aã]o|s[ée]rie b\b/i],
+  ["International friendlies", /international friendly|friendlies|\bfriendly\b|match amical|amistoso/i],
 ];
-function findComp(meta, s, body) {
-  if (meta.competition) return String(meta.competition).trim();
-  const a = [meta.title, s.replace(/-/g, " "), meta.tags, meta.description].join(" "), b = String(body || "").slice(0, 1500);
-  const hit = COMPS.find((c) => c[1].test(a)) || COMPS.find((c) => c[1].test(b));
-  return hit ? hit[0] : "";
+const ENT = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "entities.json"), "utf8")); } catch (e) { warn.push("entities.json is missing or not valid JSON, so players, managers and clubs are only taken from each article's own top block."); return { teams: {}, players: {}, managers: {} }; } })();
+const esc_re = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const ENT_RE = {}; for (const k of ["teams", "players", "managers"]) ENT_RE[k] = Object.entries(ENT[k] || {}).map(([n, v]) => [n, new RegExp("(^|[^\\p{L}\\p{N}])(" + [n, ...(v.aliases || [])].map((x) => esc_re(x.toLowerCase())).join("|") + ")(?=$|[^\\p{L}\\p{N}])", "iu")]);
+const listField = (v) => { v = String(v || "").trim(); if (!v) return []; let l; try { l = JSON.parse(v); } catch (e) { l = v.replace(/^\[|\]$/g, "").split(","); } if (!Array.isArray(l)) l = [l]; return l.map((x) => String(x).trim().replace(/^["']|["']$/g, "")).filter(Boolean); };
+const canonName = (k, n) => { const hit = ENT_RE[k].find((e) => e[1].test(" " + n + " ")); return hit ? hit[0] : n; };
+function findComp(meta, s, body, f, lang, ents) {
+  if (meta.competition) { const l = listField(meta.competition).map((x) => (COMP_NAMES.find((c) => c[0].toLowerCase() === x.toLowerCase()) || [x])[0]); return { comp: l[0], comps: l, src: "explicit" }; }
+  const strong = [meta.category, meta.title, s.replace(/-/g, " "), meta.tags, meta.keywords, meta.description].join(" ");
+  let hits = COMP_NAMES.filter((c) => c[1].test(strong)); if (hits.length) return { comp: hits[0][0], comps: hits.map((h) => h[0]), src: "name" };
+  hits = COMP_NAMES.filter((c) => c[1].test(String(body || "").slice(0, 1500))); if (hits.length) return { comp: hits[0][0], comps: [hits[0][0]], src: "body" };
+  const lg = ents.teams.map((t) => (ENT.teams[t] || {}).league).filter(Boolean);
+  if (lg.length && lg.every((x) => x === lg[0])) { if (lang === "en") warn.push(`${f}: no competition is named, so "${lg[0]}" was guessed from the club. Add  competition: ${lg[0]}  to the top block to be sure.`); return { comp: lg[0], comps: [lg[0]], src: "club" }; }
+  return { comp: "", comps: [], src: "none" };
 }
-
+// Players, managers and teams: the article's own lines first (teams: / players: / managers:), then names from entities.json
+// found in the title, file name, tags, keywords and description (NOT the whole text, so a passing mention does not count).
+function entityList(meta, s, lang) {
+  const out = {}; const hay = " " + [meta.title, s.replace(/-/g, " "), meta.tags, meta.keywords, meta.description].join(" ") + " ";
+  for (const k of ["teams", "players", "managers"]) {
+    const own = listField(meta[k]).map((n) => canonName(k, n)), auto = lang === "en" ? ENT_RE[k].filter((e) => e[1].test(hay)).map((e) => e[0]) : [];
+    out[k] = [...new Set([...own, ...(meta[k] ? [] : auto)])];
+  }
+  return out;
+}
+// Content type: preview | report | analysis | guide | news. Write  content_type: report  to choose it. Otherwise it follows the category, then the title.
+const TYPE_OF_CAT = { "match previews": "preview", "match preview": "preview", "match reports": "report", "match report": "report", "analysis": "analysis", "guides": "guide", "guide": "guide", "avant-match": "preview", "avant-matchs": "preview", "compte rendu": "report", "previas de partidos": "preview", "میچ پریویو": "preview" };
+const TYPES = ["preview", "report", "analysis", "guide", "news"];
+function contentType(meta, title) {
+  const t = String(meta.content_type || "").trim().toLowerCase(); if (TYPES.includes(t)) return t;
+  const c = TYPE_OF_CAT[String(meta.category || "").trim().toLowerCase()]; if (c) return c;
+  const x = String(title || "").toLowerCase();
+  return /\b\d{1,2}\s?[-–]\s?\d{1,2}\b|\bbeat\b|report|highlights|result|eliminated|recap/.test(x) ? "report" : /schedule|format|draw|fixtures|guide|how to|calendar|kickoff times/.test(x) ? "guide" : /\bvs?\b|preview|prediction/.test(x) ? "preview" : "analysis";
+}
 // ---------- read articles ----------
 const dir = path.join(ROOT, "content");
 const allArts = fs.readdirSync(dir).filter((f) => f.endsWith(".md") && !f.startsWith("_")).map((f) => {
@@ -264,7 +325,7 @@ const allArts = fs.readdirSync(dir).filter((f) => f.endsWith(".md") && !f.starts
   const words = body.html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   if (words < 300) warn.push(`${f}: only about ${words} words. Match previews usually need 500 or more to be useful.`);
   const fq = takeFaq(placeImgs(body.html, extraImgs, meta));
-  return { slug: s, title: meta.title || s, desc: meta.description || "", when, upd: upd && when && upd.ts > when.ts ? upd : null, date: when ? when.day : "", dt: when ? when.out : "", ts: when ? when.ts : 0, lang, tr: String(meta.translation || "").trim(), cat: normCat(meta.category, meta.title || s, s, lang, f), comp: findComp(meta, s, src), seoTitle: meta.seo_title || "", time: !!(when && when.hasTime), image, imageAlt: imageAlt || meta.title || "", author: AUTHOR || meta.author || NAME, html: fq.html, faq: fq.faq, ev: { home: String(meta.home_team || "").trim(), away: String(meta.away_team || "").trim(), venue: String(meta.venue || "").trim(), start: String(meta.kickoff || "").trim() }, toc: body.toc, words, min: Math.max(1, Math.round(words / (lang === "ur" ? 150 : 200))) };
+  return { slug: s, title: meta.title || s, desc: meta.description || "", when, upd: upd && when && upd.ts > when.ts ? upd : null, date: when ? when.day : "", dt: when ? when.out : "", ts: when ? when.ts : 0, lang, tr: String(meta.translation || "").trim(), cat: normCat(meta.category, meta.title || s, s, lang, f), ...(() => { const ents = entityList(meta, s, lang), fc = findComp(meta, s, src, f, lang, ents); return { entities: ents, comp: fc.comp, comps: fc.comps, compSrc: fc.src }; })(), type: contentType(meta, meta.title || s), season: String(meta.season || "").trim(), seoTitle: meta.seo_title || "", time: !!(when && when.hasTime), image, imageAlt: imageAlt || meta.title || "", author: AUTHOR || meta.author || NAME, html: fq.html, faq: fq.faq, ev: { home: String(meta.home_team || "").trim(), away: String(meta.away_team || "").trim(), venue: String(meta.venue || "").trim(), start: String(meta.kickoff || "").trim() }, toc: body.toc, words, min: Math.max(1, Math.round(words / (lang === "ur" ? 150 : 200))) };
 }).filter(Boolean).sort((a, b) => b.ts - a.ts || a.slug.localeCompare(b.slug)); // newest first by date AND time, everywhere
 // English articles drive the home page, topics, slider and search. Articles with "lang: fr" live on their own French page (/fr/), reached by the "Français" button in the menu.
 const arts = allArts.filter((a) => a.lang === "en"), frArts = allArts.filter((a) => a.lang === "fr"), esArts = allArts.filter((a) => a.lang === "es"), urArts = allArts.filter((a) => a.lang === "ur");
@@ -276,11 +337,27 @@ const link2 = (a, b) => { if (!a.alts.includes(b)) a.alts.push(b); if (!b.alts.i
 allArts.forEach((a) => { if (!a.tr) return; a.tr.split(",").map((x) => x.trim()).filter(Boolean).forEach((t) => { const b = allArts.find((x) => x.slug === t); if (!b) { warn.push(`${a.slug}.md: translation "${t}" was not found yet, so no language link was added.`); return; } if (b === a || b.lang === a.lang) { warn.push(`${a.slug}.md: translation "${t}" is in the same language, so it was ignored.`); return; } link2(a, b); }); });
 allArts.forEach((a) => { a.alts.slice().forEach((b) => b.alts.forEach((c) => { if (c !== a && c.lang !== a.lang) link2(a, c); })); a.alts = a.alts.filter((b, i, l) => l.findIndex((x) => x.lang === b.lang) === i); a.alt = a.alts[0]; }); // one version per language
 
+// Translations share the competition, type and entities of their English version (one story, several languages).
+allArts.filter((a) => a.lang !== "en").forEach((a) => { const en = a.alts.find((b) => b.lang === "en"); if (!en) return; if (a.compSrc !== "explicit") { a.comp = en.comp; a.comps = en.comps.slice(); a.compSrc = "from-english"; } a.type = en.type; for (const k of Object.keys(a.entities)) if (!a.entities[k].length) a.entities[k] = en.entities[k].slice(); });
 { const seen = {}; allArts.forEach((a) => { if (seen[a.slug]) warn.push(`Two articles use the same web address "${a.slug}". One will overwrite the other.`); seen[a.slug] = 1; }); }
 const catMap = {}; arts.forEach((a) => { const k = slug(a.cat) || "articles"; (catMap[k] = catMap[k] || { name: a.cat, slug: k, list: [] }).list.push(a); });
 const cats = Object.values(catMap).sort((a, b) => b.list.length - a.list.length);
-const compMap = {}; arts.forEach((a) => { if (!a.comp) return; const k = slug(a.comp); (compMap[k] = compMap[k] || { name: a.comp, slug: k, list: [] }).list.push(a); });
+// Competition hubs (/competition/<name>/). A hub is only built when it has at least MIN_HUB English articles, so no thin pages.
+// Hubs that were already live before December 2026 (LEGACY_HUBS) are always kept, so no indexed address disappears.
+const MIN_HUB = 2, LEGACY_HUBS = new Set(["mls", "premier-league", "nations-league", "copa-del-rey", "la-liga", "champions-league", "international-friendlies"]);
+const compAll = {}; arts.forEach((a) => a.comps.forEach((c) => { const k = slug(c); (compAll[k] = compAll[k] || { name: c, slug: k, list: [] }).list.push(a); }));
+const compMap = {}; Object.values(compAll).forEach((c) => { if (c.list.length >= MIN_HUB || LEGACY_HUBS.has(c.slug)) compMap[c.slug] = c; });
 const comps = Object.values(compMap).sort((a, b) => b.list.length - a.list.length);
+const hubOf = (name) => compMap[slug(name || "")];
+const DOMESTIC = new Set(["mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "saudi-pro-league", "brasileirao"]);
+// Category pages: the four "type" categories collect every English article of that type (not only those with that exact category line).
+// A category whose name is also a competition hub (for example /category/champions-league/ and /competition/champions-league/) showed the
+// same articles twice. It is no longer built; vercel.json redirects its address (301) to the competition hub.
+const TYPE_CATS = { "match-previews": "preview", "match-reports": "report", "analysis": "analysis", "guides": "guide" };
+cats.forEach((c) => { const t = TYPE_CATS[c.slug]; if (t) { const set = new Set(c.list); arts.forEach((a) => { if (a.type === t) set.add(a); }); c.list = [...set].sort((x, y) => y.ts - x.ts || x.slug.localeCompare(y.slug)); } c.dupOf = compMap[c.slug] && !t ? `/competition/${c.slug}/` : ""; });
+const NOSITEMAP = new Set(cats.filter((c) => c.dupOf).map((c) => `/category/${c.slug}/`));
+const topCats = () => cats.filter((c) => !c.dupOf);
+const catHref = (a) => { const c = catMap[slug(a.cat)]; return c && c.dupOf ? c.dupOf : `/category/${slug(a.cat)}/`; };
 // Same day, no time: the order on the page may be wrong. Ask for a "time:" line.
 { const byDay = {}; allArts.forEach((a) => { if (a.date) (byDay[a.lang + a.date] = byDay[a.lang + a.date] || []).push(a); }); const nt = []; Object.values(byDay).forEach((l) => { if (l.length > 1) l.filter((a) => !a.time).forEach((a) => nt.push(a.slug)); }); if (nt.length) warn.push(`${nt.length} articles share a date with another article but have no "time:" line, so their order on that day is a guess. Add  time: 18:30  (Pakistan time) to: ${nt.join(", ")}`); }
 // SEO UPDATE: page titles. "Title | Pitchside Notes" when short enough, otherwise only the title (Google cuts titles longer than about 60-65 characters).
@@ -333,7 +410,18 @@ const SEARCH = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stro
 // ---------- top menu ----------
 // Menu: Home (mobile only, the logo is Home on desktop), the 4 biggest English topics, All articles, Live scores, About, اردو.
 // The old "Français" button is replaced by the small "FR" box (latest French articles) next to the search icon.
-const NAVCATS = 4;
+// Cross-site links to KickPulse Live: chosen by the article's competition and clubs, only from the checked lists at the top.
+const kpFor = (a) => { const c = a && KP_COMP[slug(a.comp || "")]; const out = []; if (c) { out.push([c.live, c.name + " live scores", "live"]); if (c.schedule) out.push([c.schedule, c.name + " schedule", "schedule"]); if (c.table) out.push([c.table, c.name + " standings", "table"]); }
+  ((a && a.entities && a.entities.teams) || []).forEach((t) => { if (KP_CLUB[t] && out.length < 6) out.push([KP_CLUB[t], t + " live score", "club"]); });
+  if (!out.length) out.push([KP_GENERAL, "Football matches today", "general"]); return out; };
+const liveHref = (a) => KP + kpFor(a)[0][0];
+// Player and manager hubs: one page each, with a section per person. No separate thin page per person.
+const hubDefs = [
+  { slug: "players", field: "players", name: "Player analysis", title: "Player Analysis and Injury News", h1: "Football player analysis and injury news", intro: "Our coverage of individual players: injury updates, form, records and their influence on big matches. Each section groups every English article that is about that player. Translations are linked from each article." },
+  { slug: "managers", field: "managers", name: "Manager analysis", title: "Manager Analysis: Careers, Records and Tactics", h1: "Football manager analysis: careers, records and tactics", intro: "Our coverage of head coaches: career records, titles, first matches in a new job and the tactical choices behind results. Each section groups every English article that is about that manager." },
+];
+const entCount = (field, n) => arts.filter((a) => a.entities[field].includes(n)).length;
+const navGroup = (label, items) => items.length ? `<details class="topicnav"><summary>${label}</summary><div class="topicnav-pop">${items.map((c) => `<a href="${c[0]}"${/^https?:/.test(c[0]) ? ' rel="noopener"' : ""}>${esc(c[1])}</a>`).join("")}</div></details>` : "";
 const frList = (n) => frArts.slice(0, n).map((a) => `<li><a href="/articles/${a.slug}/" lang="fr">${esc(a.title)}</a><small>${esc(fmtWhen(a.when, "fr"))}</small></li>`).join("");
 const LANGINFO = { en: { name: "English", url: "/", pool: arts }, fr: { name: "Français", url: "/fr/", pool: frArts }, es: { name: "Español", url: "/es/", pool: esArts }, ur: { name: "اردو", url: "/ur/", pool: urArts } };
 // Header language selector: same pill-button shape as the site's other nav controls (46px tall rounded box),
@@ -355,21 +443,26 @@ const langDrop = (ctx) => {
   return `<details class="langbox"><summary aria-label="Choose language"><span>Language</span></summary><div class="lang-pop"><b>Choose your language</b><ul class="list">${items}</ul></div></details>`;
 };
 const BURGER = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>`;
-const head = (ctx) => `<header class="top"><div class="w top-in"><a class="logo" href="/" aria-label="${NAME} home">Pitchside<b>Notes</b></a><nav class="nav" id="nav" aria-label="Main"><a class="nv-home" href="/">Home</a>${cats.slice(0, NAVCATS).map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join("")}<a href="/articles/">All articles</a><a href="${KP}/mls-live-scores/" rel="noopener">Live scores</a><a href="/about/">About</a></nav><div class="tools">${langDrop(ctx)}<a class="srch" href="/articles/#search" aria-label="Search articles">${SEARCH}</a><button class="burger" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">${BURGER}</button></div></div></header><script>(function(){var b=document.querySelector(".burger"),t=document.querySelector(".top");if(!b)return;b.onclick=function(){var o=t.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu")};document.addEventListener("click",function(e){var d=document.querySelector(".langbox[open]");if(d&&!d.contains(e.target))d.removeAttribute("open")})})()</script>`;
-const foot = () => `<footer><div class="w"><p>${NAME} is an independent football site. It is not affiliated with Major League Soccer, UEFA, any club or any broadcaster. Predictions are opinions for entertainment, not betting advice.</p><p>${footLinks().map((l) => `<a href="${l[0]}">${esc(l[1])}</a>`).join(" ")} <a href="${KP}/" rel="noopener">KickPulse live scores</a></p>${comps.length ? `<p class="kpfoot"><b>Competitions:</b> ${comps.map((c) => `<a href="/competition/${c.slug}/">${esc(c.name)}</a>`).join(" ")}</p>` : ""}<p class="kpfoot"><b>KickPulse:</b> ${kpLinks()}</p></div></footer>`;
+// Menu order: the most important competitions first (any other hub is added at the end automatically).
+const NAV_ORDER = ["mls", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "saudi-pro-league", "brasileirao", "champions-league", "europa-league", "conference-league", "copa-del-rey", "fa-cup", "nations-league", "world-cup", "international-friendlies"];
+const navSort = (l) => l.slice().sort((a, b) => ((NAV_ORDER.indexOf(a.slug) + 1) || 99) - ((NAV_ORDER.indexOf(b.slug) + 1) || 99));
+const head = (ctx) => { const L = navSort(comps.filter((c) => DOMESTIC.has(c.slug))).map((c) => [`/competition/${c.slug}/`, c.name]), C = navSort(comps.filter((c) => !DOMESTIC.has(c.slug))).map((c) => [`/competition/${c.slug}/`, c.name === "International friendlies" ? "International football" : c.name]);
+  const liveItems = [[KP + KP_GENERAL, "Football matches today"], ...["champions-league", "premier-league", "la-liga", "mls", "nations-league"].map((k) => [KP + KP_COMP[k].live, KP_COMP[k].name])];
+  return `<header class="top"><div class="w top-in"><a class="logo" href="/" aria-label="${NAME} home">Pitchside<b>Notes</b></a><nav class="nav" id="nav" aria-label="Main"><a class="nv-home" href="/">Home</a>${navGroup("Leagues", L)}${navGroup("Competitions", C)}<a href="/topics/players/">Players</a><a href="/topics/managers/">Managers</a><a href="/category/analysis/">Analysis</a><a href="/category/match-reports/">Match reports</a>${navGroup("Live scores", liveItems)}</nav><div class="tools">${langDrop(ctx)}<a class="srch" href="/articles/#search" aria-label="Search articles">${SEARCH}</a><button class="burger" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">${BURGER}</button></div></div></header><script>(function(){var b=document.querySelector(".burger"),t=document.querySelector(".top");if(b)b.onclick=function(){var o=t.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu")};var ds=[].slice.call(document.querySelectorAll(".topicnav,.langbox"));ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)ds.forEach(function(o){if(o!==d)o.removeAttribute("open")})})});document.addEventListener("click",function(e){ds.forEach(function(d){if(d.open&&!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")ds.forEach(function(d){if(d.open){d.removeAttribute("open");var s=d.querySelector("summary");if(s)s.focus()}})})})()</script>`; };
+const foot = () => `<footer><div class="w"><p>${NAME} is an independent football site. It is not affiliated with Major League Soccer, UEFA, FIFA, any club or any broadcaster. Predictions are opinions for entertainment, not betting advice.</p><p>${footLinks().map((l) => `<a href="${l[0]}">${esc(l[1])}</a>`).join(" ")}</p>${comps.length ? `<p class="kpfoot"><b>Competitions:</b> ${comps.map((c) => `<a href="/competition/${c.slug}/">${esc(c.name)}</a>`).join(" ")}</p>` : ""}<p class="kpfoot"><b>Topics:</b> <a href="/topics/players/">Players</a> <a href="/topics/managers/">Managers</a> ${topCats().map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join(" ")} <a href="/articles/">All articles</a></p><p class="kpfoot"><b>Other languages:</b> <a href="/fr/" lang="fr">Français</a> <a href="/es/" lang="es">Español</a> <a href="/ur/" lang="ur" dir="rtl">اردو</a></p><p class="kpfoot"><b>Live scores on KickPulse:</b> ${kpLinks()}</p></div></footer>`;
 // SEO UPDATE: footer links to the trust pages. A link only appears when the page really exists.
 const footLinks = () => [["/about/", "About"], ["/contact/", "Contact"], ["/editorial-policy/", "Editorial policy"], ["/corrections/", "Corrections"], ["/privacy-policy/", "Privacy policy"], [AUTHOR_URL, AUTHOR_NAME], ["/archive/", "Archive"]].filter((l) => ["/about/", "/privacy-policy/", AUTHOR_URL, "/archive/"].includes(l[0]) || (pageAt(l[0]) && pageAt(l[0]).footer));
 const meta2 = (a) => `<div class="by"><span>${esc(a.author)}</span>${a.when ? `<time datetime="${a.dt}">${esc(fmtWhen(a.when, a.lang))}</time>` : ""}<span>${a.min} ${T(a.lang).min}</span></div>`;
 // Full byline on the article page: By Sheeraz Khan · Published ... · Updated ... · 6 min read
 const byline = (a) => { const L = T(a.lang); return `<div class="by byline"><span class="au">${L.by} <a href="${AUTHOR_URL}" rel="author">${esc(a.author)}</a></span>${a.when ? `<span>${L.pub} <time datetime="${a.dt}">${esc(fmtWhen(a.when, a.lang))}</time></span>` : ""}${a.upd ? `<span class="upd">${L.upd} <time datetime="${a.upd.out}">${esc(fmtWhen(a.upd, a.lang))}</time></span>` : ""}<span>${a.min} ${L.min}</span></div>`; };
-const kick = (a) => (a.lang !== "en" ? `<a class="kick" href="/${a.lang}/">${T(a.lang).name}</a>` : `<a class="kick" href="/category/${slug(a.cat)}/">${esc(a.cat)}</a>`);
+const kick = (a) => (a.lang !== "en" ? `<a class="kick" href="/${a.lang}/">${T(a.lang).name}</a>` : `<a class="kick" href="${catHref(a)}">${esc(a.cat)}</a>`);
 const card = (a) => `<article class="c"${a.lang !== "en" ? ` lang="${a.lang}"${RTL[a.lang] ? ' dir="rtl"' : ""}` : ""} data-t="${esc((a.title + " " + a.cat + " " + a.desc).toLowerCase())}"><a class="img" href="/articles/${a.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(a.cover.src)}" alt="${esc(a.cover.alt)}" loading="lazy" width="1600" height="900"></a>${kick(a)}<h3><a href="/articles/${a.slug}/">${esc(a.title)}</a></h3>${meta2(a)}</article>`;
 const feature = (a) => `<article class="feature"><a class="img" href="/articles/${a.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(a.cover.src)}" alt="${esc(a.cover.alt)}" fetchpriority="high" width="1600" height="900"></a><div class="tx">${kick(a)}<h2><a href="/articles/${a.slug}/">${esc(a.title)}</a></h2><p>${esc(a.desc)}</p>${meta2(a)}</div></article>`;
-const liveBox = () => `<section class="box live"><h2>Follow the games live</h2><p>Scores, schedules and playoff matches are on our sister site KickPulse.</p><a class="btn" href="${KP}/mls-live-scores/" rel="noopener">MLS live scores today</a><p class="kpmore">${KPL.slice(1).map((l) => `<a href="${KP}${l[0]}" rel="noopener">${l[1]}</a>`).join("")}</p></section>`;
+const liveBox = (a) => { const k = kpFor(a); return `<section class="box live"><h2>Follow the games live</h2><p>Live scores, fixtures and tables are on our sister site KickPulse.</p><a class="btn" href="${KP}${k[0][0]}" rel="noopener">${esc(k[0][1])}</a>${k.length > 1 ? `<p class="kpmore">${k.slice(1, 4).map((l) => `<a href="${KP}${l[0]}" rel="noopener">${esc(l[1])}</a>`).join("")}</p>` : ""}</section>`; };
 // French box for empty side space: always shows the newest French articles (up to 4). With 0 articles it says "coming soon".
 const frBox = () => !frArts.length ? "" : `<section class="box frside" lang="fr"><h2>Articles en français</h2>${frArts.length ? `<ul class="list">${frList(4)}</ul>` : `<p>Bientôt disponible.</p>`}<a class="fr-all" href="/fr/">Voir tous les articles en français &rarr;</a></section>`;
 const esBox = () => !esArts.length ? "" : `<section class="box esside" lang="es"><h2>Artículos en español</h2><ul class="list">${esArts.slice(0, 4).map((a) => `<li><a href="/articles/${a.slug}/" lang="es">${esc(a.title)}</a><small>${esc(fmtWhen(a.when, "es"))}</small></li>`).join("")}</ul><a class="fr-all" href="/es/">Ver todos los artículos en español &rarr;</a></section>`;
-const side = (ex) => `<aside class="side">${ex === "/about/" ? "" : liveBox()}${frBox()}${esBox()}${arts.filter((a) => a.slug !== ex).length ? `<section class="box"><h2>Latest articles</h2><ul class="list">${arts.filter((a) => a.slug !== ex).slice(0, 5).map((a) => `<li><a href="/articles/${a.slug}/">${esc(a.title)}</a><small>${esc(fmtWhen(a.when, "en"))}</small></li>`).join("")}</ul></section>` : ""}${comps.length ? `<section class="box"><h2>Competitions</h2><ul class="list">${comps.map((c) => `<li><a href="/competition/${c.slug}/">${esc(c.name)}</a><small>${c.list.length} ${c.list.length === 1 ? "article" : "articles"}</small></li>`).join("")}</ul></section>` : ""}<section class="box"><h2>Topics</h2><ul class="list">${cats.map((c) => `<li><a href="/category/${c.slug}/">${esc(c.name)}</a><small>${c.list.length} ${c.list.length === 1 ? "article" : "articles"}</small></li>`).join("")}</ul></section></aside>`;
+const side = (ex) => `<aside class="side">${ex === "/about/" ? "" : liveBox(allArts.find(a=>a.slug===ex))}${frBox()}${esBox()}${arts.filter((a) => a.slug !== ex).length ? `<section class="box"><h2>Latest articles</h2><ul class="list">${arts.filter((a) => a.slug !== ex).slice(0, 5).map((a) => `<li><a href="/articles/${a.slug}/">${esc(a.title)}</a><small>${esc(fmtWhen(a.when, "en"))}</small></li>`).join("")}</ul></section>` : ""}${comps.length ? `<section class="box"><h2>Competitions</h2><ul class="list">${comps.map((c) => `<li><a href="/competition/${c.slug}/">${esc(c.name)}</a><small>${c.list.length} ${c.list.length === 1 ? "article" : "articles"}</small></li>`).join("")}</ul></section>` : ""}<section class="box"><h2>Topics</h2><ul class="list"><li><a href="/topics/players/">Player analysis</a></li><li><a href="/topics/managers/">Manager analysis</a></li>${topCats().map((c) => `<li><a href="/category/${c.slug}/">${esc(c.name)}</a><small>${c.list.length} ${c.list.length === 1 ? "article" : "articles"}</small></li>`).join("")}</ul></section></aside>`;
 const lay = (main, o = {}) => `<div class="w lay"><div class="main">${main}</div>${side(o.ex)}</div>`;
 const pagehead = (h, sub) => `<div class="w"><h1 class="pagehead">${esc(h)}</h1>${sub ? `<p class="psub">${esc(sub)}</p>` : ""}</div>`;
 const listPage = (h, list, extra = "") => pagehead(h) + `<div class="w">${extra}<div class="cards">${list.map(card).join("")}</div></div>`;
@@ -389,7 +482,7 @@ function page0(o) {
   // Urdu font: on Urdu pages the full Noto Nastaliq Urdu font; on other pages only the 4 letters of "اردو" in the menu (tiny file).
   const urFont = lg === "ur" ? '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap">' : '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@600&text=%D8%A7%D8%B1%D8%AF%D9%88&display=swap">';
   const art = o.art ? `<meta property="article:published_time" content="${o.art.pub}">${o.art.mod ? `<meta property="article:modified_time" content="${o.art.mod}">` : ""}<meta property="article:author" content="${esc(o.art.author)}">${o.art.section ? `<meta property="article:section" content="${esc(o.art.section)}">` : ""}` : "";
-  return `<!DOCTYPE html><html lang="${lg}"${RTL[lg] ? ' dir="rtl"' : ""}><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><title>${t}</title><meta name="description" content="${esc(o.desc)}">${VERIFY ? `<meta name="google-site-verification" content="${esc(VERIFY)}">` : ""}<link rel="canonical" href="${SITE}${o.url}">${hreflang(o)}<meta property="og:type" content="${o.type || "website"}"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${t}"><meta property="og:description" content="${esc(o.desc)}"><meta property="og:url" content="${SITE}${o.url}"><meta property="og:image" content="${esc(ogIm)}">${o.imageAlt ? `<meta property="og:image:alt" content="${esc(o.imageAlt)}"><meta name="twitter:image:alt" content="${esc(o.imageAlt)}">` : ""}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${t}"><meta name="twitter:description" content="${esc(o.desc)}"><meta name="twitter:image" content="${esc(ogIm)}">${art}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap">${urFont}<link rel="stylesheet" href="/style.css"><script>document.documentElement.classList.add("js")</script>${o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld) + "</script>" : ""}</head><body>${head({ alts: o.alts, lang: lg })}<main>${o.body}</main>${foot()}</body></html>`;
+  return `<!DOCTYPE html><html lang="${lg}"${RTL[lg] ? ' dir="rtl"' : ""}><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><title>${t}</title><meta name="description" content="${esc(o.desc)}">${VERIFY ? `<meta name="google-site-verification" content="${esc(VERIFY)}">` : ""}<link rel="canonical" href="${SITE}${o.canonical || o.url}">${hreflang(o)}<meta property="og:type" content="${o.type || "website"}"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${t}"><meta property="og:description" content="${esc(o.desc)}"><meta property="og:url" content="${SITE}${o.url}"><meta property="og:image" content="${esc(ogIm)}">${o.imageAlt ? `<meta property="og:image:alt" content="${esc(o.imageAlt)}"><meta name="twitter:image:alt" content="${esc(o.imageAlt)}">` : ""}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${t}"><meta name="twitter:description" content="${esc(o.desc)}"><meta name="twitter:image" content="${esc(ogIm)}">${art}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap">${urFont}<link rel="stylesheet" href="/style.css"><script>document.documentElement.classList.add("js")</script>${o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld) + "</script>" : ""}</head><body>${head({ alts: o.alts, lang: lg })}<main>${o.body}</main>${foot()}</body></html>`;
 }
 function write(p, html) { const f = path.join(OUT, p, "index.html"); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }
 
@@ -445,18 +538,43 @@ const tickerHtml = () => { const g = TICKER.concat(TICKER).map((t) => `<span>${e
 const f0 = arts[0];
 write("", page({
   // HOME TEXT (Step 4). Chosen from your Search Console queries: "mls matches today", "mls scores", "major league soccer results", previews, predictions, lineups.
-  title: `MLS Match Previews, Predictions & Scores Today | ${NAME}`, desc: "MLS match previews, predictions and predicted lineups for today's games, plus team news, scores and results from every playoff round. Free to read.", url: "/", image: f0 && f0.image,
-  body: pagehead("MLS match previews, predictions and scores today", "Previews, predicted lineups and team news for every MLS game, plus results and playoff guides. Written in plain English.") + statsHtml() + tickerHtml() +
-    `<div class="w"><div class="home-top">${sliderHtml()}<aside class="side">${liveBox()}${frBox()}</aside></div><section class="sec">${widget}</section>${comps.length ? `<section class="sec"><h2 class="sh">Browse by competition</h2><p class="kpmore">${comps.map((c) => `<a href="/competition/${c.slug}/">${esc(c.name)} (${c.list.length})</a>`).join(" ")} <a href="/archive/">Full archive</a></p></section>` : ""}${arts.length ? `<section class="sec"><h2 class="sh">Latest articles</h2><div class="cards">${arts.map(card).join("")}</div></section>` : ""}</div>`,
+  title: `Football Previews, Match Reports & Analysis | ${NAME}`, desc: "Football match previews, reports and analysis: MLS Cup Playoffs, Champions League, Copa del Rey, Nations League and more, in English, French, Spanish and Urdu.", url: "/", image: f0 && f0.image,
+  body: pagehead("Football previews, match reports and analysis", "MLS, Champions League, Premier League, La Liga, Copa del Rey and Nations League coverage, with kick-off times for readers in Pakistan, the UK and North America.") + statsHtml() + tickerHtml() +
+    `<div class="w"><div class="home-top">${sliderHtml()}<aside class="side">${liveBox()}${frBox()}</aside></div><section class="sec">${widget}</section>${comps.length ? `<section class="sec"><h2 class="sh">Browse by competition</h2><p class="kpmore">${comps.map((c) => `<a href="/competition/${c.slug}/">${esc(c.name)} (${c.list.length})</a>`).join(" ")} <a href="/topics/players/">Players</a> <a href="/topics/managers/">Managers</a> <a href="/archive/">Full archive</a></p></section>` : ""}${arts.length ? `<section class="sec"><h2 class="sh">Latest articles</h2><div class="cards">${arts.map(card).join("")}</div></section>` : ""}</div>`,
   ld: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", "@id": SITE + "/#website", name: NAME, url: SITE + "/", inLanguage: "en", publisher: { "@id": SITE + "/#organization" } }, ORG_LD] }
 }));
 // All articles (with search) + categories
 write("articles", page({ title: `All articles | ${NAME}`, desc: "Every football preview, match report and analysis piece published on " + NAME + ", newest first: MLS, Premier League, Nations League and more.", url: "/articles/", ld: collLd("All articles", "/articles/", arts), body: listPage("All articles", arts, `<input id="q" class="sbox" type="search" placeholder="Search articles" aria-label="Search articles"><script>var q=document.getElementById("q"),cs=[].slice.call(document.querySelectorAll(".c"));q.addEventListener("input",function(){var v=q.value.toLowerCase();cs.forEach(function(c){c.style.display=c.getAttribute("data-t").indexOf(v)>-1?"":"none"})});if(location.hash==="#search")q.focus()</script>`) }));
-for (const c of cats) write("category/" + c.slug, page({ title: `${c.name} | ${NAME}`, desc: `${c.name} on ${NAME}: ${c.list.length} football ${c.list.length === 1 ? "article" : "articles"}, newest first. ${c.list.slice(0, 2).map((a) => a.title).join("; ")}`.slice(0, 155), url: `/category/${c.slug}/`, ld: collLd(c.name, `/category/${c.slug}/`, c.list), body: listPage(c.name, c.list) }));
+const cut = (s, n) => { s = String(s); if (s.length <= n) return s; const t = s.slice(0, n - 1); return t.slice(0, Math.max(t.lastIndexOf(" "), n - 20)).replace(/[\s,;:–-]+$/, "") + "…"; };
+const CAT_H1 = { "match-previews": "Football match previews", "match-reports": "Football match reports", "analysis": "Football analysis", "guides": "Football guides: schedules, formats and draws" };
+const CAT_SUB = { "match-previews": "Previews with team news, predicted lineups, form and kick-off times, newest first.", "match-reports": "Reports with the final score, goals, key moments and what the result means, newest first.", "analysis": "Longer analysis of managers, players, title races and turning points, newest first.", "guides": "Schedules, formats, draws and how-to guides, newest first." };
+// A category that duplicates a competition hub is NOT built: vercel.json sends its old address to the hub with a 301 redirect
+// (approved 9 December 2026: /category/champions-league/, /category/mls/, /category/la-liga/, /category/copa-del-rey/).
+// If you start a NEW category with the same name as a competition, add the same kind of redirect to vercel.json.
+for (const c of cats) if (!c.dupOf) write("category/" + c.slug, page({ title: `${CAT_H1[c.slug] || c.name} | ${NAME}`, desc: cut(`${CAT_H1[c.slug] || c.name} on ${NAME}: ${c.list.length} ${c.list.length === 1 ? "article" : "articles"}. Latest: ${c.list.slice(0, 2).map((a) => a.title).join("; ")}`, 155), url: `/category/${c.slug}/`, canonical: c.dupOf || "", ld: collLd(c.name, `/category/${c.slug}/`, c.list),
+  body: pagehead(CAT_H1[c.slug] || c.name, CAT_SUB[c.slug] || "") + `<div class="w">${c.dupOf ? `<p class="topic-links">The complete ${esc(c.name)} coverage, with fixtures and tables, is on the <a href="${c.dupOf}">${esc(c.name)} hub</a>.</p>` : ""}<div class="cards">${c.list.map(card).join("")}</div></div>` }));
 // SEO UPDATE: competition pages (/competition/mls/, /competition/premier-league/ ...): plain links to every article of that competition.
 // SEO UPDATE 3: optional intro text for competition pages. Put plain text in competition-intros/<slug>.md (blank line = new paragraph).
-const compIntro = (slug) => { const f = path.join(__dirname, "competition-intros", slug + ".md"); if (!fs.existsSync(f)) return ""; return `<div class="body">${fs.readFileSync(f, "utf8").split(/\r?\n\s*\r?\n/).map((p) => p.trim()).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join("")}</div>`; };
-for (const c of comps) write("competition/" + c.slug, page({ title: `${c.name} previews, reports and analysis | ${NAME}`.length <= 65 ? `${c.name} previews, reports and analysis | ${NAME}` : `${c.name} | ${NAME}`, desc: `${c.name} articles on ${NAME}: match previews, reports and analysis. ${c.list.length} ${c.list.length === 1 ? "article" : "articles"}, newest first.`, url: `/competition/${c.slug}/`, ld: collLd(c.name, `/competition/${c.slug}/`, c.list), body: listPage(c.name, c.list, compIntro(c.slug)) }));
+const compIntro = (slug) => { const f = path.join(__dirname, "competition-intros", slug + ".md"); if (!fs.existsSync(f)) return ""; return `<div class="body hub-intro">${fs.readFileSync(f, "utf8").split(/\r?\n\s*\r?\n/).map((p) => p.trim()).filter(Boolean).map((p) => `<p>${inl(p)}</p>`).join("")}</div>`; };
+const TYPE_LABEL = { preview: "Match previews", report: "Match reports", analysis: "Analysis", guide: "Guides, schedules and draws", news: "News and injury updates" };
+const kpBox = (a, title) => { const k = kpFor(a); return `<section class="box kpbox"><h2>${esc(title)}</h2><p>Live scores, fixtures and tables are on our sister site KickPulse (a separate website).</p><p class="kpmore">${k.map((l) => `<a href="${KP}${l[0]}" rel="noopener">${esc(l[1])}</a>`).join("")}</p></section>`; };
+const entChips = (list) => { const out = []; for (const h of hubDefs) { const names = [...new Set(list.flatMap((a) => a.entities[h.field]))].filter((n) => entCount(h.field, n) >= 1).slice(0, 12); names.forEach((n) => out.push(`<a href="/topics/${h.slug}/#${slug(n)}">${esc(n)}</a>`)); } return out.length ? `<section class="sec"><h2 class="sh">Players and managers in this coverage</h2><p class="kpmore">${out.join("")}</p></section>` : ""; };
+const COMP_TITLE = (n) => [`${n} Previews, Match Reports and Analysis | ${NAME}`, `${n} Previews, Reports and Analysis | ${NAME}`, `${n} Previews and Match Reports | ${NAME}`, `${n} Previews and Reports | ${NAME}`, `${n} | ${NAME}`].find((t) => t.length <= 65) || `${n} | ${NAME}`;
+for (const c of comps) {
+  const url = `/competition/${c.slug}/`, groups = TYPES.map((t) => [t, c.list.filter((a) => a.type === t)]).filter((g) => g[1].length);
+  const lists = c.list.length >= 6 && groups.length > 1 ? groups.map((g) => `<section class="sec"><h2 class="sh">${TYPE_LABEL[g[0]]}</h2><div class="cards">${g[1].map(card).join("")}</div></section>`).join("") : `<section class="sec"><h2 class="sh">Latest ${esc(c.name)} articles</h2><div class="cards">${c.list.map(card).join("")}</div></section>`;
+  write("competition/" + c.slug, page({ title: COMP_TITLE(c.name), desc: cut(`${c.name} previews, match reports and analysis on ${NAME}. Latest: ${c.list.slice(0, 2).map((a) => a.title).join("; ")}`, 155), url, ld: collLd(c.name, url, c.list),
+    body: pagehead(`${c.name}: previews, reports and analysis`, `${c.list.length} English ${c.list.length === 1 ? "article" : "articles"}, newest first. Translations are linked from each article.`) + `<div class="w">${compIntro(c.slug)}${kpBox({ comp: c.name, entities: { teams: [] } }, `${c.name} scores, fixtures and table`)}${lists}${entChips(c.list)}</div>` }));
+}
+// Player and manager hubs: a section (with an anchor such as #lamine-yamal) for every person with 2+ English articles; people with one article are listed below.
+for (const h of hubDefs) {
+  const url = "/topics/" + h.slug + "/", list = arts.filter((a) => a.entities[h.field].length), names = [...new Set(list.flatMap((a) => a.entities[h.field]))].sort((x, y) => entCount(h.field, y) - entCount(h.field, x) || x.localeCompare(y));
+  const big = names.filter((n) => entCount(h.field, n) >= 2), small = names.filter((n) => entCount(h.field, n) < 2);
+  const about = (n) => ((ENT[h.field] || {})[n] || {}).about || "";
+  const top = names.slice(0, 3).join(", ");
+  write("topics/" + h.slug, page({ title: `${h.title} | ${NAME}`, desc: cut(`${h.intro.split(". ")[0]}. Featuring ${names.slice(0, 5).join(", ")}.`, 155), url, ld: collLd(h.name, url, list),
+    body: pagehead(h.h1, h.intro) + `<div class="w"><p class="kpmore">${names.map((n) => `<a href="#${slug(n)}">${esc(n)} (${entCount(h.field, n)})</a>`).join("")}</p>${big.map((n) => `<section class="sec" id="${slug(n)}"><h2 class="sh">${esc(n)}</h2>${about(n) ? `<p class="psub">${esc(about(n))}</p>` : ""}<div class="cards">${list.filter((a) => a.entities[h.field].includes(n)).map(card).join("")}</div></section>`).join("")}${small.length ? `<section class="sec"><h2 class="sh">Also covered</h2><ul class="also">${small.map((n) => { const a = list.find((x) => x.entities[h.field].includes(n)); return `<li id="${slug(n)}"><b>${esc(n)}</b>${about(n) ? ` <span>${esc(about(n))}</span>` : ""} <a href="/articles/${a.slug}/">${esc(a.title)}</a></li>`; }).join("")}</ul></section>` : ""}</div>` }));
+}
 // SEO UPDATE: archive with pages (50 links per page). Every article in every language, newest first, grouped by month.
 { const PER = 50, all = allArts.slice(), n = Math.max(1, Math.ceil(all.length / PER));
   for (let p = 1; p <= n; p++) {
@@ -475,25 +593,43 @@ write("ur", page({ lang: "ur", title: `اردو مضامین | ${NAME}`, desc: "
 const SH = { x: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>', fb: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg>', wa: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.7-.4z"/></svg>', li: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.9 8.7H3.6V20h3.3V8.7zM5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.5c0-3-1.6-4.9-4.2-4.9-1.4 0-2.4.8-2.8 1.5V8.7h-3.2V20h3.3v-5.6c0-1.5.3-2.9 2.1-2.9s1.8 1.7 1.8 3V20h3.3v-6.5h-.3z"/></svg>', ln: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg>' };
 const shareHtml = (a) => { const L = T(a.lang), u = encodeURIComponent(`${SITE}/articles/${a.slug}/`), t = encodeURIComponent(a.title);
   return `<div class="share"><b>${L.share}</b><div class="share-b"><a class="sh-x" href="https://twitter.com/intent/tweet?url=${u}&amp;text=${t}" rel="noopener nofollow" target="_blank" aria-label="Share on X">${SH.x}<span>X</span></a><a class="sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=${u}" rel="noopener nofollow" target="_blank" aria-label="Share on Facebook">${SH.fb}<span>Facebook</span></a><a class="sh-wa" href="https://wa.me/?text=${t}%20${u}" rel="noopener nofollow" target="_blank" aria-label="Share on WhatsApp">${SH.wa}<span>WhatsApp</span></a><a class="sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url=${u}" rel="noopener nofollow" target="_blank" aria-label="Share on LinkedIn">${SH.li}<span>LinkedIn</span></a><button class="sh-cp" type="button" data-u="${SITE}/articles/${a.slug}/" data-ok="${esc(L.copied)}">${SH.ln}<span>${L.copy}</span></button></div></div><script>(function(){var b=document.querySelector(".sh-cp");if(!b)return;b.onclick=function(){var u=b.getAttribute("data-u"),s=b.querySelector("span"),o=s.textContent;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){s.textContent=b.getAttribute("data-ok");setTimeout(function(){s.textContent=o},2000)}).catch(function(){prompt("",u)})}})()</script>`; };
-const RSTOP = new Set(["preview", "prediction", "match", "report", "guide", "today", "2026", "2027", "live", "score", "scores", "time", "with", "from", "after", "what", "lineups", "team", "news"]);
+const RSTOP = new Set(["preview", "prediction", "match", "report", "guide", "today", "2026", "2027", "live", "score", "scores", "time", "with", "from", "after", "what", "lineups", "team", "news", "urdu", "conference", "semifinal", "playoff", "playoffs"]);
+// Labels for the extra boxes on article pages, per language.
+const XL = {
+  en: { live: "Scores, fixtures and tables", liveP: "Follow it on our sister site KickPulse:", moreComp: (c) => `More ${c} coverage`, allComp: (c) => `All ${c} articles`, about: "More about", latestRep: "Latest match reports" },
+  fr: { live: "Scores, calendrier et classement", liveP: "À suivre sur notre site partenaire KickPulse (en anglais) :", moreComp: (c) => `Plus sur ${c}`, allComp: (c) => `Tous les articles ${c} (en anglais)`, about: "En savoir plus :", latestRep: "Derniers comptes rendus" },
+  es: { live: "Resultados, calendario y clasificación", liveP: "Síguelo en nuestra web hermana KickPulse (en inglés):", moreComp: (c) => `Más sobre ${c}`, allComp: (c) => `Todos los artículos de ${c} (en inglés)`, about: "Más sobre", latestRep: "Últimas crónicas" },
+  ur: { live: "لائیو اسکور، شیڈول اور ٹیبل", liveP: "ہماری ساتھی ویب سائٹ KickPulse پر دیکھیں (انگریزی):", moreComp: (c) => `${c} پر مزید`, allComp: (c) => `${c} کے تمام مضامین (انگریزی)`, about: "مزید:", latestRep: "تازہ میچ رپورٹس" },
+};
+const shared = (a, x, k) => a.entities[k].filter((v) => x.entities[k].includes(v)).length;
+// Related articles: shared players/managers count most, then shared clubs, then the same competition, same content type, a few
+// shared words in the address, and closeness in time. An article must share at least a competition, a club or a person to be shown.
+const relScore = (a, x) => { const p = shared(a, x, "players") + shared(a, x, "managers"), t = shared(a, x, "teams"), c = a.comp && x.comp === a.comp ? 1 : a.comps.some((y) => x.comps.includes(y)) ? 0.6 : 0;
+  if (!p && !t && !c) return 0; const kw = (y) => new Set(y.slug.split("-").filter((w) => w.length > 3 && !RSTOP.has(w))), mine = kw(a), words = Math.min(3, [...kw(x)].filter((w) => mine.has(w)).length);
+  const days = Math.abs(a.ts - x.ts) / 864e5; return 40 * p + 25 * Math.min(t, 3) + 20 * c + (x.type === a.type ? 4 : 0) + (a.type === "preview" && x.type === "report" ? 6 : 0) + 3 * words + Math.max(0, 8 - days / 4); };
 for (const a of allArts) {
-  const pool = poolOf(a.lang);
-  // SEO UPDATE: related articles = same competition, same teams/words in the address, same category, then newest. 4 plain links.
-  const kw = (x) => new Set(x.slug.split("-").filter((w) => w.length > 3 && !RSTOP.has(w))), mine = kw(a);
-  const score = (x) => (a.comp && x.comp === a.comp ? 4 : 0) + (x.cat === a.cat ? 1 : 0) + 2 * [...kw(x)].filter((w) => mine.has(w)).length;
-  const rel = pool.filter((x) => x !== a && !a.alts.includes(x)).map((x) => [score(x), x]).sort((p, q) => q[0] - p[0] || q[1].ts - p[1].ts).slice(0, 4).map((p) => p[1]);
-  const L = T(a.lang), url = `/articles/${a.slug}/`;
-  // breadcrumb: Home > Topic (or language section) > this article
-  const crumbs = a.lang === "en" ? [[L.home, "/"], [a.cat, `/category/${slug(a.cat)}/`], [a.title, url]] : [[L.home, "/"], [L.name, `/${a.lang}/`], [a.title, url]];
+  const pool = poolOf(a.lang), L = T(a.lang), X = XL[a.lang] || XL.en, url = `/articles/${a.slug}/`;
+  let rel = pool.filter((x) => x !== a && !a.alts.includes(x)).map((x) => [relScore(a, x), x]).filter((p) => p[0] >= 20).sort((p, q) => q[0] - p[0] || q[1].ts - p[1].ts).slice(0, 4).map((p) => p[1]);
+  if (a.lang !== "en" && rel.length < 2) { const en = arts.filter((x) => !a.alts.includes(x) && !rel.includes(x)).map((x) => [relScore(a, x), x]).filter((p) => p[0] >= 20).sort((p, q) => q[0] - p[0] || q[1].ts - p[1].ts).slice(0, 4 - rel.length).map((p) => p[1]); rel = rel.concat(en); }
+  const hub = hubOf(a.comp);
+  // breadcrumb: Home > Competition hub (or topic) > this article. Translations: Home > language section > this article.
+  const crumbs = a.lang === "en" ? [[L.home, "/"], hub ? [hub.name, `/competition/${hub.slug}/`] : [a.cat, catHref(a)], [a.title, url]] : [[L.home, "/"], [L.name, `/${a.lang}/`], [a.title, url]];
   const bc = `<nav class="crumbs" aria-label="Breadcrumb"><ol>${crumbs.map((c, i) => i < crumbs.length - 1 ? `<li><a href="${c[1]}">${esc(c[0])}</a></li>` : `<li aria-current="page">${esc(c[0])}</li>`).join("")}</ol></nav>`;
   const toc = a.toc.length >= 3 ? `<nav class="toc" aria-label="${L.toc}"><b>${L.toc}</b><ol>${a.toc.map((x) => `<li><a href="#${x.id}">${esc(x.text)}</a></li>`).join("")}</ol></nav>` : "";
   const sw = a.alts.length ? `<p class="langsw">${a.alts.map((b) => `<a href="/articles/${b.slug}/" hreflang="${b.lang}" lang="${b.lang}"${RTL[b.lang] ? ' dir="rtl"' : ""}>${T(b.lang).sw}</a>`).join("")}</p>` : "";
-  const cta = L.cta ? `<b>${L.ctaT}</b><p>${L.cta(KP + "/mls-live-scores/", KP + "/mls-schedule/")}</p>` : `<b>Follow the match live</b><p>Open <a href="${KP}/mls-live-scores/" rel="noopener">MLS live scores today</a> on KickPulse, check the <a href="${KP}/mls-schedule/" rel="noopener">MLS schedule</a>, or see <a href="${KP}/mls-on-tv/" rel="noopener">how to watch MLS on TV</a>.</p>`;
-  const body = lay(`<article class="post panel">${bc}${kick(a)}<h1>${esc(a.title)}</h1>${a.desc ? `<p class="dek">${esc(a.desc)}</p>` : ""}${byline(a)}${sw}${a.image ? `<figure class="cover"><img src="${esc(a.image)}" alt="${esc(a.imageAlt)}" fetchpriority="high"${dims(a.image, ' width="1600" height="900"')}></figure>` : ""}${toc}<div class="body">${a.html}</div><aside class="cta">${cta}</aside>${shareHtml(a)}<p class="back"><a href="${L.backUrl}">${RTL[a.lang] ? "&rarr;" : "&larr;"} ${L.back}</a></p></article>${rel.length ? `<section class="sec"><h2 class="sh">${L.more}</h2><div class="cards">${rel.map(card).join("")}</div></section>` : ""}`, { ex: a.slug });
+  const k = kpFor(a), dirA = (l) => (a.lang === "ur" ? ' dir="ltr"' : "");
+  const cta = `<b>${X.live}</b><p>${X.liveP}</p><p class="kpmore">${k.map((l) => `<a href="${KP}${l[0]}" rel="noopener" lang="en"${dirA(l)}>${esc(l[1])}</a>`).join("")}</p>`;
+  // Contextual links under the article: the competition hub, and the player/manager sections this article belongs to.
+  const people = ["players", "managers"].flatMap((f) => a.entities[f].filter((n) => entCount(f, n) >= 1).map((n) => [f, n]));
+  const topicLinks = [hub ? `<a href="/competition/${hub.slug}/">${esc(X.allComp(hub.name))}</a>` : "", ...people.slice(0, 4).map(([f, n]) => `<a href="/topics/${f}/#${slug(n)}">${esc(X.about)} ${esc(n)}</a>`)].filter(Boolean).join("");
+  const moreComp = a.lang === "en" && hub ? hub.list.filter((x) => x !== a && !rel.includes(x)).slice(0, 5) : [];
+  const moreHtml = moreComp.length ? `<section class="sec morecomp"><h2 class="sh">${esc(X.moreComp(hub.name))}</h2><ul class="also">${moreComp.map((x) => `<li><a href="/articles/${x.slug}/">${esc(x.title)}</a> <small>${esc(TYPE_LABEL[x.type] || "")} · ${esc(fmtWhen(x.when, "en"))}</small></li>`).join("")}</ul><p><a href="/competition/${hub.slug}/">${esc(X.allComp(hub.name))} &rarr;</a></p></section>` : "";
+  const body = lay(`<article class="post panel">${bc}${kick(a)}<h1>${esc(a.title)}</h1>${a.desc ? `<p class="dek">${esc(a.desc)}</p>` : ""}${byline(a)}${sw}${a.image ? `<figure class="cover"><img src="${esc(a.image)}" alt="${esc(a.imageAlt)}" fetchpriority="high"${dims(a.image, ' width="1600" height="900"')}></figure>` : ""}${toc}<div class="body">${a.html}</div>${topicLinks ? `<p class="topic-links kpmore">${topicLinks}</p>` : ""}<aside class="cta">${cta}</aside>${shareHtml(a)}<p class="back"><a href="${L.backUrl}">${RTL[a.lang] ? "&rarr;" : "&larr;"} ${L.back}</a></p></article>${rel.length ? `<section class="sec"><h2 class="sh">${L.more}</h2><div class="cards">${rel.map(card).join("")}</div></section>` : ""}${moreHtml}`, { ex: a.slug });
+  a.relCount = rel.length; a.relSlugs = rel.map((x) => x.slug);
   // Schema: NewsArticle + BreadcrumbList (+ FAQPage when the article has a FAQ section)
   const imgs = [a.image, ...[...a.html.matchAll(/<img src="([^"]+)"/g)].map((m) => m[1])].filter(Boolean).filter((x, i, l) => l.indexOf(x) === i).slice(0, 6).map((x) => (isUrl(x) ? x : SITE + x));
   const graph = [
-    { "@type": "NewsArticle", "@id": SITE + url + "#article", inLanguage: a.lang, headline: a.title.slice(0, 110), description: a.desc, ...(a.when ? { datePublished: a.when.iso, dateModified: (a.upd || a.when).iso } : {}), ...(imgs.length ? { image: imgs } : {}), author: { "@type": "Person", "@id": SITE + AUTHOR_URL + "#person", name: a.author, url: SITE + AUTHOR_URL }, publisher: { "@id": SITE + "/#organization" }, mainEntityOfPage: { "@type": "WebPage", "@id": SITE + url }, articleSection: a.comp || a.cat, isAccessibleForFree: true, wordCount: a.words },
+    { "@type": "NewsArticle", "@id": SITE + url + "#article", inLanguage: a.lang, headline: a.title.slice(0, 110), description: a.desc, ...(a.when ? { datePublished: a.when.iso, dateModified: (a.upd || a.when).iso } : {}), ...(imgs.length ? { image: imgs } : {}), author: { "@type": "Person", "@id": SITE + AUTHOR_URL + "#person", name: a.author, url: SITE + AUTHOR_URL }, publisher: { "@id": SITE + "/#organization" }, mainEntityOfPage: { "@type": "WebPage", "@id": SITE + url }, articleSection: a.comp || a.cat, ...((a.entities.players.length + a.entities.managers.length + a.entities.teams.length) ? { about: [...a.entities.players.map((n) => ({ "@type": "Person", name: n })), ...a.entities.managers.map((n) => ({ "@type": "Person", name: n })), ...a.entities.teams.slice(0, 6).map((n) => ({ "@type": "SportsTeam", name: n }))] } : {}), isAccessibleForFree: true, wordCount: a.words },
     ORG_LD,
     { "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c[0], item: SITE + c[1] })) },
   ];
@@ -532,11 +668,13 @@ fs.writeFileSync(path.join(OUT, "404.html"), page({ title: `Page not found | ${N
 // Articles also list their other-language versions (hreflang), and <lastmod> is the real updated/published date.
 const lm = (a) => { const w = a && (a.upd || a.when); return w ? (w.hasTime ? w.iso : w.day) : ""; };
 const LASTMOD = { "/": lm(arts[0]), "/articles/": lm(arts[0]), "/archive/": lm(allArts[0]), "/fr/": lm(frArts[0]), "/es/": lm(esArts[0]), "/ur/": lm(urArts[0]), [AUTHOR_URL]: lm(allArts[0]) };
-cats.forEach((c) => (LASTMOD[`/category/${c.slug}/`] = lm(c.list[0]))); comps.forEach((c) => (LASTMOD[`/competition/${c.slug}/`] = lm(c.list[0])));
+const newest = (list) => list.slice().sort((x, y) => ((y.upd || y.when || {}).ts || 0) - ((x.upd || x.when || {}).ts || 0))[0];
+cats.forEach((c) => (LASTMOD[`/category/${c.slug}/`] = lm(newest(c.list)))); comps.forEach((c) => (LASTMOD[`/competition/${c.slug}/`] = lm(newest(c.list))));
+hubDefs.forEach((h) => (LASTMOD[`/topics/${h.slug}/`] = lm(newest(arts.filter((a) => a.entities[h.field].length)))));
 PAGES.forEach((p) => { const u = parseWhen(p.updated); if (u) LASTMOD[p.url] = u.hasTime ? u.iso : u.day; });
 const ALTS = {}; allArts.forEach((a) => { LASTMOD[`/articles/${a.slug}/`] = lm(a); if (a.alts.length) ALTS[`/articles/${a.slug}/`] = [{ lang: a.lang, url: `/articles/${a.slug}/` }, ...a.alts.map((b) => ({ lang: b.lang, url: `/articles/${b.slug}/` }))]; });
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name === "index.html" ? [path.join(d, e.name)] : []));
-const urls = walk(OUT).map((f) => "/" + path.relative(OUT, path.dirname(f)).split(path.sep).join("/") + "/").map((u) => (u === "//" ? "/" : u)).sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)));
+const urls = walk(OUT).map((f) => "/" + path.relative(OUT, path.dirname(f)).split(path.sep).join("/") + "/").map((u) => (u === "//" ? "/" : u)).filter((u) => !NOSITEMAP.has(u)).sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)));
 const smAlt = (u) => { const l = ALTS[u]; if (!l) return ""; const en = l.find((x) => x.lang === "en") || l[0]; return l.map((x) => `<xhtml:link rel="alternate" hreflang="${x.lang}" href="${SITE}${x.url}"/>`).join("") + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${en.url}"/>`; };
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc>${LASTMOD[u] ? `<lastmod>${LASTMOD[u]}</lastmod>` : ""}${smAlt(u)}</url>`).join("\n")}\n</urlset>\n`);
 if (!fs.existsSync(path.join(STATIC, "og-default.jpg"))) warn.push("static/og-default.jpg is missing: pages without their own picture have no share image.");
@@ -553,6 +691,11 @@ if (/^[a-zA-Z0-9-]{8,128}$/.test(INDEXNOW_KEY)) fs.writeFileSync(path.join(OUT, 
 // SEO UPDATE: final check of the finished pages (titles, descriptions, canonical, broken links, sitemap). See seo-check.js.
 const seo = require("./seo-check.js")(OUT, SITE);
 seo.warn.forEach((w) => warn.push("SEO check: " + w));
+// REGRESSION TEST (December 2026): old addresses, hreflang pairs, canonicals, images, homepage order, KickPulse links. See regression-test.js.
+try { const rt = require("./regression-test.js")(OUT, SITE, ROOT, { KP, allowedKP: new Set([KP_GENERAL, ...Object.values(KP_COMP).flatMap((c) => [c.live, c.schedule, c.table, ...(c.more || []).map((m) => m[0])]).filter(Boolean), ...Object.values(KP_CLUB), ...KP_OTHER]) });
+  rt.errors.forEach((e) => seo.errors.push("REGRESSION: " + e)); rt.warn.forEach((w) => warn.push("Regression check: " + w)); console.log(rt.summary);
+  if (process.env.PN_REPORT === "1") fs.writeFileSync(path.join(ROOT, "build-report.json"), JSON.stringify({ built: new Date().toISOString(), summary: rt.stats, articles: allArts.map((a) => ({ slug: a.slug, lang: a.lang, comp: a.comp, comps: a.comps, compSrc: a.compSrc, type: a.type, cat: a.cat, teams: a.entities.teams, players: a.entities.players, managers: a.entities.managers, related: a.relSlugs, alts: a.alts.map((b) => b.slug), date: a.dt })) }, null, 1));
+} catch (e) { warn.push("regression-test.js could not run: " + e.message); }
 console.log("Built " + allArts.length + " articles (" + frArts.length + " in French, " + urArts.length + " in Urdu)");
 { const u = [...new Set(warn)]; warn.length = 0; warn.push(...u); }
 if (seo.errors.length) { console.log("\n=== SEO ERRORS (" + seo.errors.length + ") ==="); seo.errors.forEach((e) => console.log(" ! " + e)); if (process.env.SEO_STRICT === "1") { console.log("SEO_STRICT=1 is set, so the build stops here."); process.exit(1); } }

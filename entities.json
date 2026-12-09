@@ -1,0 +1,607 @@
+{
+ "_README": "Names that build.js recognises in an article's title, file name, description and tags (English articles; translations inherit from their English version). Explicit top-block lines (teams:, players:, managers:) always win. Add a name when you start covering it. 'about' is a short neutral label shown on the Players / Managers pages - keep it factual. 'league' is used ONLY as a last-resort guess when an article names no competition at all.",
+ "teams": {
+  "Barcelona": {
+   "league": "La Liga",
+   "aliases": [
+    "barcelona",
+    "barca",
+    "barça"
+   ],
+   "kind": "club"
+  },
+  "Real Madrid": {
+   "league": "La Liga",
+   "aliases": [
+    "real madrid"
+   ],
+   "kind": "club"
+  },
+  "Atlético Madrid": {
+   "league": "La Liga",
+   "aliases": [
+    "atletico madrid",
+    "atlético madrid",
+    "atletico",
+    "atlético"
+   ],
+   "kind": "club"
+  },
+  "Real Betis": {
+   "league": "La Liga",
+   "aliases": [
+    "real betis",
+    "betis"
+   ],
+   "kind": "club"
+  },
+  "Mallorca": {
+   "league": "La Liga",
+   "aliases": [
+    "mallorca"
+   ],
+   "kind": "club"
+  },
+  "Girona": {
+   "league": "La Liga",
+   "aliases": [
+    "girona"
+   ],
+   "kind": "club"
+  },
+  "Athletic Club": {
+   "league": "La Liga",
+   "aliases": [
+    "athletic club",
+    "athletic bilbao"
+   ],
+   "kind": "club"
+  },
+  "Elche": {
+   "league": "La Liga",
+   "aliases": [
+    "elche"
+   ],
+   "kind": "club"
+  },
+  "Rayo Vallecano": {
+   "league": "La Liga",
+   "aliases": [
+    "rayo vallecano"
+   ],
+   "kind": "club"
+  },
+  "Alcoyano": {
+   "league": "",
+   "aliases": [
+    "alcoyano"
+   ],
+   "kind": "club"
+  },
+  "Extremadura": {
+   "league": "",
+   "aliases": [
+    "extremadura"
+   ],
+   "kind": "club"
+  },
+  "Cartagena": {
+   "league": "",
+   "aliases": [
+    "cartagena"
+   ],
+   "kind": "club"
+  },
+  "Real Ávila": {
+   "league": "",
+   "aliases": [
+    "real avila",
+    "real ávila"
+   ],
+   "kind": "club"
+  },
+  "Zaragoza": {
+   "league": "",
+   "aliases": [
+    "zaragoza"
+   ],
+   "kind": "club"
+  },
+  "Numancia": {
+   "league": "",
+   "aliases": [
+    "numancia"
+   ],
+   "kind": "club"
+  },
+  "Huesca": {
+   "league": "",
+   "aliases": [
+    "huesca"
+   ],
+   "kind": "club"
+  },
+  "Arsenal": {
+   "league": "Premier League",
+   "aliases": [
+    "arsenal"
+   ],
+   "kind": "club"
+  },
+  "Manchester City": {
+   "league": "Premier League",
+   "aliases": [
+    "manchester city",
+    "man city"
+   ],
+   "kind": "club"
+  },
+  "Manchester United": {
+   "league": "Premier League",
+   "aliases": [
+    "manchester united",
+    "man united",
+    "man utd"
+   ],
+   "kind": "club"
+  },
+  "Liverpool": {
+   "league": "Premier League",
+   "aliases": [
+    "liverpool"
+   ],
+   "kind": "club"
+  },
+  "Chelsea": {
+   "league": "Premier League",
+   "aliases": [
+    "chelsea"
+   ],
+   "kind": "club"
+  },
+  "Crystal Palace": {
+   "league": "Premier League",
+   "aliases": [
+    "crystal palace"
+   ],
+   "kind": "club"
+  },
+  "AC Milan": {
+   "league": "Serie A",
+   "aliases": [
+    "ac milan"
+   ],
+   "kind": "club"
+  },
+  "Como": {
+   "league": "Serie A",
+   "aliases": [
+    "como"
+   ],
+   "kind": "club"
+  },
+  "Olympiacos": {
+   "league": "",
+   "aliases": [
+    "olympiacos"
+   ],
+   "kind": "club"
+  },
+  "Benfica": {
+   "league": "",
+   "aliases": [
+    "benfica"
+   ],
+   "kind": "club"
+  },
+  "Viktoria Plzeň": {
+   "league": "",
+   "aliases": [
+    "plzen",
+    "plzeň"
+   ],
+   "kind": "club"
+  },
+  "Botafogo": {
+   "league": "Brasileirão",
+   "aliases": [
+    "botafogo"
+   ],
+   "kind": "club"
+  },
+  "Corinthians": {
+   "league": "Brasileirão",
+   "aliases": [
+    "corinthians"
+   ],
+   "kind": "club"
+  },
+  "Inter Miami": {
+   "league": "MLS",
+   "aliases": [
+    "inter miami"
+   ],
+   "kind": "club"
+  },
+  "Columbus Crew": {
+   "league": "MLS",
+   "aliases": [
+    "columbus crew",
+    "columbus"
+   ],
+   "kind": "club"
+  },
+  "New England Revolution": {
+   "league": "MLS",
+   "aliases": [
+    "new england revolution",
+    "new england",
+    "revs"
+   ],
+   "kind": "club"
+  },
+  "Philadelphia Union": {
+   "league": "MLS",
+   "aliases": [
+    "philadelphia union"
+   ],
+   "kind": "club"
+  },
+  "Charlotte FC": {
+   "league": "MLS",
+   "aliases": [
+    "charlotte fc",
+    "charlotte"
+   ],
+   "kind": "club"
+  },
+  "Chicago Fire": {
+   "league": "MLS",
+   "aliases": [
+    "chicago fire"
+   ],
+   "kind": "club"
+  },
+  "FC Cincinnati": {
+   "league": "MLS",
+   "aliases": [
+    "fc cincinnati",
+    "cincinnati"
+   ],
+   "kind": "club"
+  },
+  "Orlando City": {
+   "league": "MLS",
+   "aliases": [
+    "orlando city"
+   ],
+   "kind": "club"
+  },
+  "Nashville SC": {
+   "league": "MLS",
+   "aliases": [
+    "nashville sc",
+    "nashville"
+   ],
+   "kind": "club"
+  },
+  "FC Dallas": {
+   "league": "MLS",
+   "aliases": [
+    "fc dallas"
+   ],
+   "kind": "club"
+  },
+  "Portland Timbers": {
+   "league": "MLS",
+   "aliases": [
+    "portland timbers",
+    "portland"
+   ],
+   "kind": "club"
+  },
+  "St. Louis CITY SC": {
+   "league": "MLS",
+   "aliases": [
+    "st. louis city",
+    "st louis city",
+    "stlouis city",
+    "st. louis"
+   ],
+   "kind": "club"
+  },
+  "LAFC": {
+   "league": "MLS",
+   "aliases": [
+    "lafc"
+   ],
+   "kind": "club"
+  },
+  "Vancouver Whitecaps": {
+   "league": "MLS",
+   "aliases": [
+    "vancouver whitecaps",
+    "whitecaps",
+    "vancouver"
+   ],
+   "kind": "club"
+  },
+  "San Jose Earthquakes": {
+   "league": "MLS",
+   "aliases": [
+    "san jose earthquakes",
+    "san jose"
+   ],
+   "kind": "club"
+  },
+  "Real Salt Lake": {
+   "league": "MLS",
+   "aliases": [
+    "real salt lake",
+    "rsl"
+   ],
+   "kind": "club"
+  },
+  "Seattle Sounders": {
+   "league": "MLS",
+   "aliases": [
+    "seattle sounders",
+    "sounders",
+    "seattle"
+   ],
+   "kind": "club"
+  },
+  "Argentina": {
+   "league": "",
+   "aliases": [
+    "argentina"
+   ],
+   "kind": "national"
+  },
+  "Costa Rica": {
+   "league": "",
+   "aliases": [
+    "costa rica"
+   ],
+   "kind": "national"
+  },
+  "Japan": {
+   "league": "",
+   "aliases": [
+    "japan"
+   ],
+   "kind": "national"
+  },
+  "Paraguay": {
+   "league": "",
+   "aliases": [
+    "paraguay"
+   ],
+   "kind": "national"
+  },
+  "Singapore": {
+   "league": "",
+   "aliases": [
+    "singapore"
+   ],
+   "kind": "national"
+  },
+  "Brazil": {
+   "league": "",
+   "aliases": [
+    "brazil"
+   ],
+   "kind": "national"
+  },
+  "Germany": {
+   "league": "",
+   "aliases": [
+    "germany"
+   ],
+   "kind": "national"
+  },
+  "Netherlands": {
+   "league": "",
+   "aliases": [
+    "netherlands",
+    "dutch"
+   ],
+   "kind": "national"
+  },
+  "Portugal": {
+   "league": "",
+   "aliases": [
+    "portugal"
+   ],
+   "kind": "national"
+  },
+  "Norway": {
+   "league": "",
+   "aliases": [
+    "norway"
+   ],
+   "kind": "national"
+  },
+  "England": {
+   "league": "",
+   "aliases": [
+    "england"
+   ],
+   "kind": "national"
+  },
+  "France": {
+   "league": "",
+   "aliases": [
+    "france"
+   ],
+   "kind": "national"
+  }
+ },
+ "players": {
+  "Lamine Yamal": {
+   "aliases": [
+    "lamine yamal",
+    "yamal"
+   ],
+   "about": "Barcelona forward. Injury news and his role in Barcelona's season."
+  },
+  "Lionel Messi": {
+   "aliases": [
+    "messi"
+   ],
+   "about": "Inter Miami forward. Coverage of Inter Miami's 2026 MLS Cup Playoffs run and elimination."
+  },
+  "Cristiano Ronaldo": {
+   "aliases": [
+    "cristiano ronaldo",
+    "ronaldo",
+    "cr7"
+   ],
+   "about": "Portugal forward. Our Nations League coverage of Portugal after his retirement, which our preview reports took place on 5 November 2026."
+  },
+  "Erling Haaland": {
+   "aliases": [
+    "haaland"
+   ],
+   "about": "Norway forward. Nations League coverage of Norway."
+  },
+  "Harry Kane": {
+   "aliases": [
+    "harry kane",
+    "kane"
+   ],
+   "about": "England forward. Nations League coverage of England."
+  },
+  "Vinícius Júnior": {
+   "aliases": [
+    "vinicius",
+    "vinícius"
+   ],
+   "about": "Brazil forward."
+  },
+  "Kylian Mbappé": {
+   "aliases": [
+    "mbappe",
+    "mbappé"
+   ],
+   "about": "Real Madrid forward."
+  },
+  "Idan Toklomati": {
+   "aliases": [
+    "toklomati"
+   ],
+   "about": "Charlotte FC forward."
+  },
+  "Robert Lewandowski": {
+   "aliases": [
+    "lewandowski"
+   ],
+   "about": "Chicago Fire forward in our 2026 MLS playoff coverage."
+  },
+  "Antoine Griezmann": {
+   "aliases": [
+    "griezmann"
+   ],
+   "about": "Forward featured in our 2026 MLS playoff coverage."
+  },
+  "Son Heung-min": {
+   "aliases": [
+    "son heung-min",
+    "son's lafc"
+   ],
+   "about": "LAFC forward."
+  },
+  "Carles Gil": {
+   "aliases": [
+    "carles gil"
+   ],
+   "about": "New England Revolution midfielder."
+  },
+  "Emmanuel Sabbi": {
+   "aliases": [
+    "sabbi"
+   ],
+   "about": "Vancouver Whitecaps forward."
+  },
+  "Evander": {
+   "aliases": [
+    "evander"
+   ],
+   "about": "FC Cincinnati midfielder."
+  }
+ },
+ "managers": {
+  "Tite": {
+   "aliases": [
+    "tite"
+   ],
+   "about": "Brazilian coach and former Brazil national team head coach. Career record, titles and his short Botafogo spell, which ended after the 2026 relegation."
+  },
+  "Mauricio Pochettino": {
+   "aliases": [
+    "pochettino"
+   ],
+   "about": "Argentine manager. His record and first matches as Manchester United manager."
+  },
+  "Hansi Flick": {
+   "aliases": [
+    "flick"
+   ],
+   "about": "Barcelona head coach."
+  },
+  "Enzo Maresca": {
+   "aliases": [
+    "maresca"
+   ],
+   "about": "Manchester City head coach in our Champions League coverage."
+  },
+  "Jürgen Klopp": {
+   "aliases": [
+    "klopp"
+   ],
+   "about": "Germany head coach in our Nations League coverage."
+  },
+  "Xavi": {
+   "aliases": [
+    "xavi"
+   ],
+   "about": "Netherlands head coach in our Nations League coverage."
+  },
+  "Carlo Ancelotti": {
+   "aliases": [
+    "ancelotti"
+   ],
+   "about": "Brazil head coach."
+  },
+  "Manuel Pellegrini": {
+   "aliases": [
+    "pellegrini"
+   ],
+   "about": "Real Betis head coach."
+  },
+  "Mikel Arteta": {
+   "aliases": [
+    "arteta"
+   ],
+   "about": "Arsenal manager."
+  },
+  "Thomas Tuchel": {
+   "aliases": [
+    "tuchel"
+   ],
+   "about": "England head coach."
+  },
+  "José Mourinho": {
+   "aliases": [
+    "mourinho"
+   ],
+   "about": "Real Madrid head coach in our Champions League coverage."
+  },
+  "Jorge Jesus": {
+   "aliases": [
+    "jorge jesus"
+   ],
+   "about": "Portugal head coach in our Nations League coverage."
+  }
+ }
+}

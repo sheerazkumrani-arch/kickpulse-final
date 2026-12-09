@@ -86,6 +86,26 @@
       "source": "/mls-live-scores{/}?",
       "destination": "/competition/mls/",
       "permanent": true
+    },
+    {
+      "source": "/category/champions-league{/}?",
+      "destination": "/competition/champions-league/",
+      "permanent": true
+    },
+    {
+      "source": "/category/mls{/}?",
+      "destination": "/competition/mls/",
+      "permanent": true
+    },
+    {
+      "source": "/category/la-liga{/}?",
+      "destination": "/competition/la-liga/",
+      "permanent": true
+    },
+    {
+      "source": "/category/copa-del-rey{/}?",
+      "destination": "/competition/copa-del-rey/",
+      "permanent": true
     }
   ],
   "trailingSlash": true

@@ -19,7 +19,7 @@ module.exports = function check(OUT, SITE) {
   const titles = {}, descs = {}, files = new Set();
   const walkAll = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => (e.isDirectory() ? walkAll(path.join(d, e.name)) : files.add("/" + path.relative(OUT, path.join(d, e.name)).split(path.sep).join("/"))));
   walkAll(OUT);
-  const gone = new Set();
+  const gone = new Set(), consolidated = new Set();
   for (const [u, h] of Object.entries(pages)) {
     const t = (h.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "", d = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
     const can = [...h.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map((m) => m[1]);
@@ -27,17 +27,21 @@ module.exports = function check(OUT, SITE) {
     if (!d.trim()) errors.push(`${u}: no meta description.`);
     else if (d.length > 165) warn.push(`${u}: description is ${d.length} characters (aim for 120-155).`);
     if (can.length !== 1) errors.push(`${u}: ${can.length} canonical tags (must be exactly 1).`);
-    else if (can[0] !== SITE + u) errors.push(`${u}: canonical points to ${can[0]} instead of itself.`);
+    else if (can[0] !== SITE + u) {
+      // Allowed ONLY for a deliberate consolidation: the target page exists and this page is kept out of the sitemap.
+      const t = can[0].replace(SITE, ""); if (!fs.existsSync(path.join(OUT, t, "index.html")) || inSm.has(u)) errors.push(`${u}: canonical points to ${can[0]} instead of itself.`); else consolidated.add(u);
+    }
     if (/<meta[^>]+name="robots"[^>]+noindex/i.test(h)) errors.push(`${u}: has noindex, so Google will not index it.`);
     if ((h.match(/<h1[\s>]/g) || []).length !== 1) warn.push(`${u}: should have exactly one <h1>.`);
-    if (!inSm.has(u)) warn.push(`${u}: is not in sitemap.xml.`);
+    if (!inSm.has(u) && !consolidated.has(u)) warn.push(`${u}: is not in sitemap.xml.`);
     (titles[t] = titles[t] || []).push(u); (descs[d] = descs[d] || []).push(u);
     if (u.startsWith("/articles/") && u !== "/articles/") {
       if (!/"datePublished"/.test(h)) errors.push(`${u}: article has no publish date (add "date:" to the top block).`);
       if (!/"author":\{"@type":"Person"/.test(h)) errors.push(`${u}: article has no author.`);
     }
     // SEO UPDATE 2: extra checks in simple words
-    if (u !== "/" && t.length > 65) warn.push(`${u}: title is ${t.length} characters. Google shows about 60. Add a shorter  seo_title:  line.`);
+    const tLen = t.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").length; // count what Google shows, not the HTML code
+    if (u !== "/" && tLen > 65) warn.push(`${u}: title is ${tLen} characters. Google shows about 60. Add a shorter  seo_title:  line.`);
     for (const img of h.match(/<img\b[^>]*>/g) || []) if (!/\balt="[^"]+"/.test(img)) warn.push(`${u}: a picture has no alt text (a short description for blind readers and Google): ${(img.match(/src="([^"]+)"/) || [])[1]}`);
     for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch (e) { errors.push(`${u}: the schema code (JSON-LD) is broken, so Google cannot read it.`); } }
     if (u.startsWith("/articles/") && u !== "/articles/") { const words = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length; if (words < 600) warn.push(`${u}: only about ${words} words. Short pages are often "Crawled - currently not indexed". Add your own analysis.`); }
