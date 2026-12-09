@@ -3,7 +3,7 @@ title: "MLS Cup 2026: Four Teams, No Champions — A First-Time Winner Is Guaran
 description: "Vancouver, New England, Charlotte and St. Louis have never won MLS Cup. Why the 2026 Conference Finals guarantee a brand-new champion."
 slug: "mls-cup-2026-first-time-champion"
 date: "2026-12-09"
-time: "03:36"
+time: "15:36"
 author: "Sheeraz Khan"
 category: "MLS"
 keywords: "MLS Cup 2026 first-time champion"
