@@ -11,16 +11,17 @@ translation: real-salt-lake-vs-vancouver-whitecaps-playoff-analysis
 category: MLS
 tags: ["MLS", "Séries éliminatoires MLS", "Whitecaps de Vancouver", "Real Salt Lake", "Emmanuel Sabbi"]
 keywords: ["whitecaps de vancouver real salt lake", "résultat vancouver real salt lake", "but emmanuel sabbi", "séries éliminatoires mls 2026", "whitecaps demi-finale de l'ouest", "analyse tactique whitecaps"]
-featured_image: /images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-fr.jpg
-og_image: /images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-fr.jpg
+featured_image: /images/real-salt-lake-vs-vancouver-whitecaps-hero-fr.jpg
+og_image: /images/real-salt-lake-vs-vancouver-whitecaps-hero-fr.jpg
 imageAlt: "Real Salt Lake 0-1 Whitecaps de Vancouver : infographie du Match 2, Vancouver gagne la série 2-0"
+seo_title: "Real Salt Lake – Vancouver : Sabbi qualifie les Whitecaps"
 ---
 
 # Real Salt Lake – Whitecaps de Vancouver : Sabbi envoie les Whitecaps en demi-finale
 
 Les Whitecaps de Vancouver sont en demi-finale de la Conférence Ouest. Emmanuel Sabbi a marqué à la 58e minute à l'America First Field, et la tête de série n° 1 a gagné le Match 2 1-0 pour balayer Real Salt Lake 2-0. Ce fut une victoire patiente et maîtrisée à l'extérieur. Real Salt Lake, obligé de gagner, n'a pas cadré une seule frappe.
 
-![Real Salt Lake 0-1 Whitecaps de Vancouver, Match 2 : Vancouver gagne la série 2-0](/images/real-salt-lake-vancouver-game-2/real-salt-lake-vs-vancouver-whitecaps-hero-fr.jpg)
+![Real Salt Lake 0-1 Whitecaps de Vancouver, Match 2 : Vancouver gagne la série 2-0](/images/real-salt-lake-vs-vancouver-whitecaps-hero-fr.jpg)
 *Match 2 à Sandy, dans l'Utah : un but, cinq tirs cadrés contre aucun.*
 
 ## Real Salt Lake – Whitecaps de Vancouver : une soirée sans droit à l'erreur
@@ -41,7 +42,7 @@ RSL a dû se découvrir, sans trouver la faille. Vancouver est monté à cinq ti
 
 L'équipe de Jesper Sørensen a ensuite géré, avec des changements tardifs et un bloc bas dans le temps additionnel. Yadaly Diaby a été averti à la 96e minute, puis le coup de sifflet final a confirmé la qualification.
 
-![Chronologie de Real Salt Lake – Vancouver, de l'avertissement de Quinton au coup de sifflet final](/images/real-salt-lake-vancouver-game-2/rsl-vancouver-match-timeline-fr.jpg)
+![Chronologie de Real Salt Lake – Vancouver, de l'avertissement de Quinton au coup de sifflet final](/images/rsl-vancouver-match-timeline-fr.jpg)
 *Les moments clés du Match 2, minute par minute.*
 
 ## Emmanuel Sabbi et les hommes forts de Vancouver
@@ -56,7 +57,7 @@ Pour Thomas Müller, les sources divergent : un flux le donne remplacé à la 72
 
 Côté RSL, le gardien Rafael Cabral a maintenu l'écart à 1-0 face à cinq tirs cadrés.
 
-![Le but d'Emmanuel Sabbi contre Real Salt Lake : passeur, minute et impact](/images/real-salt-lake-vancouver-game-2/emmanuel-sabbi-goal-vs-real-salt-lake-fr.jpg)
+![Le but d'Emmanuel Sabbi contre Real Salt Lake : passeur, minute et impact](/images/emmanuel-sabbi-goal-vs-real-salt-lake-fr.jpg)
 *Le but de Sabbi, la passe de Caicedo et le contexte de la série.*
 
 ## Analyse tactique : pourquoi Real Salt Lake n'a pas percé Vancouver
@@ -69,7 +70,7 @@ Notre analyse : le problème de RSL, c'est d'où venaient ses tirs. Neuf tentati
 
 Vancouver a aussi commis 16 fautes contre 12. Une partie relève sans doute de la gestion : casser le rythme et protéger l'avance.
 
-![Statistiques tactiques Vancouver – Real Salt Lake : possession, tirs, passes](/images/real-salt-lake-vancouver-game-2/vancouver-real-salt-lake-tactical-stats-fr.jpg)
+![Statistiques tactiques Vancouver – Real Salt Lake : possession, tirs, passes](/images/vancouver-real-salt-lake-tactical-stats-fr.jpg)
 *Les statistiques du Match 2, avec les systèmes de jeu.*
 
 ## Le parcours de Vancouver et le combat de Real Salt Lake
@@ -82,7 +83,7 @@ Pour Vancouver, c'est une victoire d'un autre genre que le Match 1, que la MLS a
 
 Nous n'avons pas trouvé de déclarations vérifiées des entraîneurs au moment d'écrire ces lignes ; aucune n'est donc citée.
 
-![Real Salt Lake – Whitecaps de Vancouver en 2026 : quatre matchs, quatre victoires de Vancouver](/images/real-salt-lake-vancouver-game-2/real-salt-lake-vancouver-2026-head-to-head-fr.jpg)
+![Real Salt Lake – Whitecaps de Vancouver en 2026 : quatre matchs, quatre victoires de Vancouver](/images/real-salt-lake-vancouver-2026-head-to-head-fr.jpg)
 *Toutes les confrontations de 2026 : 7-0 au total pour Vancouver.*
 
 ## Et maintenant, pour les Whitecaps et Real Salt Lake ?
@@ -97,7 +98,7 @@ Pour Vancouver, le défi sera de garder cet équilibre entre contrôle et effica
 
 Suivez la suite des séries sur notre [page des scores MLS en direct](https://kickpulse-football.vercel.app/mls-live-scores/) et retrouvez nos analyses sur la [page d'accueil de KickPulse](https://kickpulse-final.vercel.app/).
 
-![Demi-finale de l'Ouest des Whitecaps de Vancouver : adversaire et dates](/images/real-salt-lake-vancouver-game-2/vancouver-whitecaps-western-conference-semifinal-fr.jpg)
+![Demi-finale de l'Ouest des Whitecaps de Vancouver : adversaire et dates](/images/vancouver-whitecaps-western-conference-semifinal-fr.jpg)
 *La suite du parcours de Vancouver en séries éliminatoires.*
 
 ### Questions fréquentes

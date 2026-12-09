@@ -10,16 +10,20 @@ lang: "en"
 category: "MLS Cup Playoffs"
 tags: ["Vancouver Whitecaps", "San Jose Earthquakes", "MLS Cup Playoffs", "Conference Semifinal"]
 keywords: ["Vancouver Whitecaps San Jose Earthquakes match report 2026", "Whitecaps Western Conference Final 2026", "why San Jose lost to Vancouver Whitecaps", "Thomas Muller Whitecaps playoff goal", "Whitecaps record-breaking 2026 season"]
-featured_image: "/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-hero-en.jpg"
-og_image: "/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-hero-en.jpg"
+featured_image: "/images/vwsj-hero-en.jpg"
+og_image: "/images/vwsj-hero-en.jpg"
 imageAlt: "Vancouver Whitecaps 4-2 San Jose Earthquakes Western Conference Semifinal final score graphic"
+competition: "MLS"
+content_type: "report"
+teams: "Vancouver Whitecaps, San Jose Earthquakes"
+season: "2026"
 ---
 
 > **Quick answer:** Vancouver Whitecaps beat San Jose Earthquakes 4-2 on Sunday, December 6, 2026 at BC Place to reach the Western Conference Final for a second straight year. Thomas Müller scored twice and Ryan Gauld added a goal and three assists. Vancouver hosts St. Louis CITY SC on Saturday, December 12 at 7:00 PM PT / 10:00 PM ET.
 
 **Last updated: 7 December 2026, 09:03 AM PKT**
 
-![Vancouver Whitecaps 4-2 San Jose Earthquakes Western Conference Semifinal final score graphic](/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-hero-en.jpg)
+![Vancouver Whitecaps 4-2 San Jose Earthquakes Western Conference Semifinal final score graphic](/images/vwsj-hero-en.jpg)
 
 ## How the Whitecaps Beat San Jose at BC Place
 
@@ -31,7 +35,7 @@ Whatever was said in that locker room worked. Müller equalized in the 50th minu
 
 Vancouver's path here was built over six months, not one night. The Whitecaps finished the regular season 19-8-7 for a club-record 64 points, clinching the Western Conference's No. 1 seed for the first time in franchise history. That record earned them a bye past the play-in round and a Round One sweep of Real Salt Lake, who had themselves survived a penalty shootout just to reach the bracket. A full season of this form is why Sunday's match, despite the scare, ends with Vancouver exactly where their regular season said they belonged: one win from the MLS Cup Final.
 
-![Vancouver's road to the Final Four: record-breaking regular season to a second straight Conference Final](/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-road-en.jpg)
+![Vancouver's road to the Final Four: record-breaking regular season to a second straight Conference Final](/images/vwsj-road-en.jpg)
 
 This is Vancouver's second consecutive trip to a Conference Final. Last year the Whitecaps went all the way to MLS Cup itself before losing 3-1 to Lionel Messi's Inter Miami — a result that still shapes how this season is read. Getting back to a Conference Final isn't the achievement by itself; what matters is whether Vancouver can finish the job this time.
 
@@ -39,19 +43,19 @@ This is Vancouver's second consecutive trip to a Conference Final. Last year the
 
 San Jose arrived at BC Place having already done something notable: this was their first playoff appearance since 2023 and their first series win since 2010, and it very nearly went to a third consecutive dramatic finish. The No. 4 seed finished the regular season at 52 points (14-10-10) under Bruce Arena, then needed every bit of a seesawing Round One to get past Houston Dynamo — winning Game 1 2-1, losing Game 2 3-2 on a 94th-minute Lyle Foster goal, then closing it out with a 3-1 win in Game 3 behind a Preston Judd brace and a goal from Ousseni Bouda. Judd and Leroux pushed that form into Sunday's semifinal, giving San Jose a first-half lead against the best team in the conference. It wasn't enough in the end, but a No. 4 seed taking a 2-1 lead into halftime against the league's No. 1 seed, on the road, is not a nothing performance.
 
-![San Jose's playoff journey: fourth-place finish, the Houston series, and the semifinal elimination](/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-underdog-en.jpg)
+![San Jose's playoff journey: fourth-place finish, the Houston series, and the semifinal elimination](/images/vwsj-underdog-en.jpg)
 
 ## The Tactical Battle at BC Place
 
 **Confirmed:** San Jose's first-half approach produced two goals against the run of Vancouver's season-long form, and Vancouver's second-half response produced three goals in 29 minutes. Müller's missed penalty in the first half meant Vancouver went into the break still trailing despite the chance to level. **KickPulse analysis:** the pattern of this match — San Jose quick out of the gate, Vancouver overwhelming in the second half — reads as a team that trusted its full-season identity to show up eventually rather than panicking at 2-1 down. Whether that reflects a specific halftime tactical change from Jesper Sørensen is something neither he nor Bruce Arena had publicly addressed at the time of writing; this section describes what the match data shows, not coaching remarks.
 
-![Tactical battle: Vancouver's first-half scare and second-half surge against San Jose](/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-tactics-en.jpg)
+![Tactical battle: Vancouver's first-half scare and second-half surge against San Jose](/images/vwsj-tactics-en.jpg)
 
 ## Thomas Müller, Ryan Gauld and the Players Who Decided the Semifinal
 
 **Thomas Müller** finished with two goals despite the missed penalty — a reminder that his first season in MLS, after decades at the top of European football, has translated directly onto this stage. **Ryan Gauld** was arguably the more complete performer: a goal and three assists in a single match is as decisive an individual display as this postseason has produced from anyone. **Emmanuel Sabbi**'s off-the-ball movement for Müller's second goal was the game's most inventive single moment. For San Jose, **Preston Judd** and **Beau Leroux** both scored in a first half that briefly had Vancouver's season on the ropes, continuing form Judd had already shown with his Game 3 brace against Houston. Goalkeepers Yohei Takaoka (3 saves, Vancouver) and Earl Edwards Jr. (3 saves, San Jose) were both called into action.
 
-![Key players and match winners: Muller, Gauld, White and Judd's verified contributions](/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-players-en.jpg)
+![Key players and match winners: Muller, Gauld, White and Judd's verified contributions](/images/vwsj-players-en.jpg)
 
 ## Vancouver's Home Advantage and the Memory of Last Year's Final
 
@@ -61,7 +65,7 @@ BC Place drew 33,123 for Sunday's semifinal, and the second-half response from t
 
 Vancouver's reward for Sunday's comeback is hosting the Western Conference Final. St. Louis CITY SC, the No. 3 seed, beat FC Dallas 2-0 to reach their first-ever Western Conference Final. The match is set for **Saturday, December 12, 7:00 PM PT / 10:00 PM ET at BC Place**, with the winner advancing to MLS Cup on December 18.
 
-![The road to MLS Cup: Vancouver's Western Conference Final matchup and championship path](/images/vancouver-whitecaps-san-jose-earthquakes-result/vwsj-cup-en.jpg)
+![The road to MLS Cup: Vancouver's Western Conference Final matchup and championship path](/images/vwsj-cup-en.jpg)
 
 ## Can Vancouver Win Their First MLS Cup?
 
