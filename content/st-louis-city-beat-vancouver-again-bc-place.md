@@ -3,7 +3,7 @@ title: "Can St. Louis CITY Repeat Their Vancouver Upset? The Tactical Blueprint 
 seo_title: "St Louis City Record at BC Place: Can They Beat Vancouver?"
 description: "St Louis City's record at BC Place: a 3-1 win in September, then 0-0 at home. Can Damet's side repeat it in the Western Conference Final on 12 December?"
 date: "2026-12-11"
-time: "10:30 PKT"
+time: "01:00 PKT"
 updated: "2026-12-11"
 author: "Sheeraz Khan"
 lang: "en"

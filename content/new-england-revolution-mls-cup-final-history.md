@@ -3,7 +3,7 @@ title: "Five Finals, No MLS Cup: Can New England Revolution Finally End Their Ch
 seo_title: "New England's MLS Cup Heartbreak: Can They Finally Win?"
 description: "New England Revolution MLS Cup final history: five finals, five defeats, four after extra time. Can Carles Gil's 2026 side finally win the title?"
 date: "2026-12-11"
-time: "12:30 PKT"
+time: "09:00 PKT"
 updated: "2026-12-11"
 author: "Sheeraz Khan"
 lang: "en"

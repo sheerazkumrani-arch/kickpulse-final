@@ -3,7 +3,7 @@ title: "Matt Turner vs Kristijan Kahlina: Could the Goalkeepers Decide the MLS E
 seo_title: "Matt Turner vs Kahlina: Who Has the Goalkeeping Edge?"
 description: "Matt Turner vs Kristijan Kahlina: both played every 2026 minute, with near-identical save rates. Turner has 19 playoff saves. Who has the edge?"
 date: "2026-12-11"
-time: "12:00 PKT"
+time: "07:00 PKT"
 updated: "2026-12-11"
 author: "Sheeraz Khan"
 lang: "en"

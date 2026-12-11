@@ -3,7 +3,7 @@ title: "Who Will Host the 2026 MLS Cup Final? Every Possible Matchup and Stadium
 seo_title: "Who Will Host MLS Cup 2026? All Four Final Scenarios"
 description: "Who will host MLS Cup 2026? Vancouver host if they reach the 18 December final. Otherwise New England or Charlotte. St. Louis cannot host."
 date: "2026-12-11"
-time: "11:30 PKT"
+time: "05:00 PKT"
 updated: "2026-12-11"
 author: "Sheeraz Khan"
 lang: "en"

@@ -3,7 +3,7 @@ title: "Carles Gil vs Pep Biel: The Spanish Playmakers Who Could Decide the MLS 
 seo_title: "Carles Gil vs Pep Biel: MLS Eastern Final's Creative Duel"
 description: "Carles Gil vs Pep Biel: 26 vs 31 regular-season goal contributions, two playoff goals each and late winners. Who decides New England vs Charlotte?"
 date: "2026-12-11"
-time: "11:00 PKT"
+time: "03:00 PKT"
 updated: "2026-12-11"
 author: "Sheeraz Khan"
 lang: "en"
