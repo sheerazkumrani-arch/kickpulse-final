@@ -5,6 +5,9 @@ description: "St Louis City's record at BC Place: a 3-1 win in September, then 0
 date: "2026-12-11"
 time: "01:00 PKT"
 updated: "2026-12-11"
+datePublished: "2026-12-11T01:00:00+05:00"
+dateModified: "2026-12-11T01:00:00+05:00"
+publishedAt: "2026-12-11T01:00:00+05:00"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -42,6 +45,8 @@ St. Louis CITY's record at BC Place is one win, and a big one. They won 3-1 ther
 
 *PKT kickoff falls on the next day, Sunday 13 December.*
 
+![KickPulse Final results card: Vancouver 1-3 St. Louis on 5 September and St. Louis 0-0 Vancouver on 14 October 2026](/images/stl-van-bc-place-results-en.jpg)
+
 For the wider picture, start with our [Vancouver vs St. Louis Western Conference Final preview](https://kickpulse-final.vercel.app/articles/vancouver-vs-st-louis-western-conference-final-preview/). This piece looks only at the two regular-season meetings and asks whether their lessons still hold.
 
 ## Why Vancouver Should Be Concerned About St. Louis
@@ -71,6 +76,8 @@ The St. Louis match report lists both starting lineups. St. Louis used three cen
 | Corners (VAN–STL) | 6–2 | 10–5 | 16–7 |
 | Fouls (VAN–STL) | 18–18 | 14–18 | 32–36 |
 
+![KickPulse Final graphic comparing Vancouver and St. Louis shots, shots on target, corners and fouls across the two 2026 meetings](/images/stl-van-bc-place-stats-en.jpg)
+
 *Source: St. Louis CITY SC official match reports, 5 September and 14 October 2026.*
 
 St. Louis then kept Vancouver to zero shots on target in the second half. In October, with Gauld and White both starting at Energizer Park, it finished 0-0.
@@ -99,6 +106,8 @@ Vancouver won 16 corners across the two meetings and scored from none of them. T
 | St. Louis | 3 goals, one clean sheet | Last two playoff games: 3-0 aggregate, two clean sheets |
 | Vancouver key men | Gauld and White on the bench in September | Müller brace and Gauld 1g/3a vs San Jose |
 | St. Louis attack | Holse assisted the equaliser | Holse injured; Navarro 1 assist in 4 playoff games |
+
+![KickPulse Final key matchups graphic featuring Alex Măţan, Simon Becher, Ryan Gauld and Thomas Müller](/images/stl-van-bc-place-players-en.jpg)
 
 *Sources: MLSsoccer.com, St. Louis CITY SC, Vancouver Whitecaps FC.*
 

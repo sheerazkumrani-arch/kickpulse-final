@@ -5,6 +5,9 @@ description: "Who will host MLS Cup 2026? Vancouver host if they reach the 18 De
 date: "2026-12-11"
 time: "05:00 PKT"
 updated: "2026-12-11"
+datePublished: "2026-12-11T05:00:00+05:00"
+dateModified: "2026-12-11T05:00:00+05:00"
+publishedAt: "2026-12-11T05:00:00+05:00"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -51,6 +54,8 @@ Conference seed and playoff results do not count.
 
 *Sources: MLSsoccer.com (points), CBS Sports and Fox Sports standings, FBref (Charlotte goal difference). As reported, not independently checked.*
 
+![KickPulse Final hosting decision matrix ranking Vancouver, New England, Charlotte and St. Louis by points, wins and goal difference](/images/mls-cup-host-matrix-en.jpg)
+
 ## All Four Possible MLS Cup Final Matchups
 
 | Potential Final | Host Club | Stadium | Reason |
@@ -80,6 +85,8 @@ St. Louis would have to travel for a third straight playoff round. With 54 point
 | Broadcast | FOX and FOX Deportes (US), TSN and RDS (Canada), Apple TV worldwide (reported) |
 
 The exact kickoff time had not been confirmed when this was published, and it may depend on which club hosts. If the final starts at 8:00 pm ET, that is 01:00 UK, 02:00 CET and **06:00 PKT on Saturday 19 December**. A 9:00 pm ET start would be 02:00 UK, 03:00 CET and **07:00 PKT on Saturday 19 December**. *PKT falls on the next day in both cases.*
+
+![KickPulse Final graphic showing the three possible MLS Cup 2026 venues and the 18 December date](/images/mls-cup-host-venue-date-en.jpg)
 
 For the Saturday semi-finals in your time zone, see our [Conference Finals kickoff times guide](https://kickpulse-final.vercel.app/articles/mls-conference-finals-2026-kickoff-times-tv/). For more on each tie, read the [Vancouver vs St. Louis preview](https://kickpulse-final.vercel.app/articles/vancouver-vs-st-louis-western-conference-final-preview/) and the [New England vs Charlotte preview](https://kickpulse-final.vercel.app/articles/new-england-vs-charlotte-eastern-conference-final-preview/).
 

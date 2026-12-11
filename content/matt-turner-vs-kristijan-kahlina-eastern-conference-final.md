@@ -5,6 +5,9 @@ description: "Matt Turner vs Kristijan Kahlina: both played every 2026 minute, w
 date: "2026-12-11"
 time: "07:00 PKT"
 updated: "2026-12-11"
+datePublished: "2026-12-11T07:00:00+05:00"
+dateModified: "2026-12-11T07:00:00+05:00"
+publishedAt: "2026-12-11T07:00:00+05:00"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -65,6 +68,8 @@ MLSsoccer.com describes the two clubs as mirror images, and both rely on an elit
 
 *Sources: New England Revolution and Charlotte FC official player pages; playoff figures from ESPN match logs (Turner) and Charlotte FC (Kahlina). ESPN lists slightly lower regular-season save totals (138 and 154). Comparable goals-prevented (post-shot xG) data was not available from one consistent source, so we have left it out.*
 
+![KickPulse Final graphic comparing Matt Turner and Kristijan Kahlina's 2026 saves, save percentage, clean sheets and goals conceded](/images/turner-vs-kahlina-stats-en.jpg)
+
 Records:
 
 - Turner was a 2026 MLS Goalkeeper of the Year finalist. Brian Schwake of Nashville won the award (MLSsoccer.com / AP).
@@ -77,6 +82,8 @@ Records:
 
 Turner's playoff run stands out. He made 10 saves in the 1-0 Game 2 defeat at Philadelphia, which kept the series alive, then six against Columbus according to the AP (ESPN's log records five). That was the most by any goalkeeper that weekend. New England often sit in a mid-block and trust Turner to hold the game until [Carles Gil decides it late](https://kickpulse-final.vercel.app/articles/carles-gil-late-goals-mls-playoffs/). His 2026 season, his ninth in MLS, came after three years in England and starting at the 2022 World Cup for the US.
 
+![KickPulse Final graphic of Matt Turner and Kristijan Kahlina's saves in each 2026 playoff match](/images/turner-vs-kahlina-playoffs-en.jpg)
+
 ## Kristijan Kahlina's Importance to Charlotte
 
 Kahlina was one of the league's busiest goalkeepers, and Charlotte won by outscoring teams (66 goals) rather than shutting them down. His playoff save rate of 72.7% is lower than his regular-season figure. Charlotte's club stats show a 45% success rate on his long balls in 2026, which supports a team that wants to break quickly. Without captain Tim Ream (Achilles) and with Henry Kessler's fitness in doubt, Kahlina may have to organise an unfamiliar back line. Read more in [Charlotte's road to the Eastern Conference Final](https://kickpulse-final.vercel.app/articles/charlotte-fc-road-to-mls-cup-2026/).
@@ -84,6 +91,8 @@ Kahlina was one of the league's busiest goalkeepers, and Charlotte won by outsco
 ## Which Goalkeeper Faces the More Difficult Tactical Challenge?
 
 **KickPulse Final's analysis.** Kahlina's test is the more specific one. New England scored decisive goals from a free kick and a penalty in their last two games, and Charlotte conceded a stoppage-time penalty in May's 1-0 loss at Gillette. Turner's test comes from Charlotte's attack, which scored seven goals in three playoff games, often on fast breaks. That relies on his shot-stopping and on reading through balls. Both teams play a similar 4-3-3, so whichever goalkeeper deals better with the moments in transition probably matters most.
+
+![KickPulse Final graphic outlining the tactical tests facing Matt Turner and Kristijan Kahlina](/images/turner-vs-kahlina-tactics-en.jpg)
 
 ## Could Penalties Decide the Match?
 

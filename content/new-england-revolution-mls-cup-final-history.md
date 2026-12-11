@@ -5,6 +5,9 @@ description: "New England Revolution MLS Cup final history: five finals, five de
 date: "2026-12-11"
 time: "09:00 PKT"
 updated: "2026-12-11"
+datePublished: "2026-12-11T09:00:00+05:00"
+dateModified: "2026-12-11T09:00:00+05:00"
+publishedAt: "2026-12-11T09:00:00+05:00"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -46,6 +49,8 @@ No. MLS records list New England with five appearances and no wins, the most fin
 
 *Sources: MLSsoccer.com MLS Cup archive; MLS Cup match records via Wikipedia. Records are as reported and have not been independently checked against MLS's official records.*
 
+![KickPulse Final results card of New England Revolution's five MLS Cup finals from 2002 to 2014](/images/revs-mls-cup-history-finals-en.jpg)
+
 Key facts:
 
 - New England became the first club to lose five MLS Cup finals in 2014 (MLS Cup 2014 record).
@@ -59,6 +64,8 @@ Key facts:
 
 The opponents matter too. LA and Houston won seven of the 13 MLS Cups from 2002 to 2014 between them, and New England met them in every final they reached.
 
+![KickPulse Final graphic: five finals lost, four went to extra time, three goals in five finals](/images/revs-mls-cup-history-pattern-en.jpg)
+
 ## What Makes the 2026 Team Different?
 
 | Factor | 2002–2007 era | 2014 | 2026 |
@@ -71,6 +78,8 @@ The opponents matter too. LA and Houston won seven of the 13 MLS Cups from 2002 
 New England reached this stage with late winners in the playoffs. Gil scored 89th-minute goals against Philadelphia and Columbus, both covered in our [Columbus 1-2 New England report](https://kickpulse-final.vercel.app/articles/columbus-crew-new-england-revolution-conference-semifinal/) and [Round One Game 1 report](https://kickpulse-final.vercel.app/articles/revolution-beat-union-2-0-game-1-match-report/). Summer signing Jack Harrison scored in back-to-back matches, and homegrown winger Peyton Miller is a regular threat. Matt Turner started all 34 regular-season games and was a Goalkeeper of the Year finalist.
 
 **KickPulse Final's analysis.** The old teams struggled to score in finals. This team has made a habit of scoring late. That is a different profile, though it is not proof they will win a final.
+
+![KickPulse Final graphic comparing New England's 2002-07, 2014 and 2026 teams](/images/revs-mls-cup-history-eras-en.jpg)
 
 ## Carles Gil and the Search for a First Championship
 
