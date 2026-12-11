@@ -5,12 +5,8 @@ description: "Carles Gil vs Pep Biel: 26 vs 31 regular-season goal contributions
 date: "2026-12-11"
 time: "03:00 PKT"
 updated: "2026-12-11"
-datePublished: "2026-12-11T03:00:00+05:00"
-dateModified: "2026-12-11T03:00:00+05:00"
-publishedAt: "2026-12-11T03:00:00+05:00"
 author: "Sheeraz Khan"
 lang: "en"
-
 category: "MLS"
 competition: "MLS Cup Playoffs"
 content_type: "Player Analysis"
