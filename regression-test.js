@@ -15,6 +15,11 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
   let legacy = []; try { legacy = fs.readFileSync(path.join(ROOT, "tests", "legacy-urls.txt"), "utf8").split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#")); } catch (e) { warn.push("tests/legacy-urls.txt is missing, so old addresses were not checked."); }
   const lost = legacy.filter((u) => !pages[u] && !redirected(u)); lost.forEach((u) => errors.push(`old address ${u} no longer exists and has no redirect.`));
   stats.legacyChecked = legacy.length; stats.legacyPreserved = legacy.length - lost.length; stats.legacyViaRedirect = legacy.filter((u) => !pages[u] && redirected(u)).length;
+  // 1b. (SEO 2026-12) sitemap must not list redirected URLs, and every redirect destination must exist
+  let rdefs = []; try { rdefs = JSON.parse(fs.readFileSync(path.join(ROOT, "vercel.json"), "utf8")).redirects || []; } catch (e) {}
+  try { const sm = fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8"); [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, "")).filter(redirected).forEach((u) => errors.push(`sitemap lists ${u}, which vercel.json redirects.`)); } catch (e) { warn.push("sitemap.xml could not be read."); }
+  rdefs.forEach((r) => { const d = r.destination || ""; if (d.startsWith("/") && !/[:$]/.test(d) && !pages[d] && !redirected(d)) errors.push(`redirect ${r.source} points to ${d}, which does not exist.`); });
+  if (pages["/"]) { const nc = (pages["/"].match(/<article class="c[" ]/g) || []).length; stats.homepageCards = nc; if (!nc) errors.push("homepage has no article cards."); }
   // 2. canonical, hreflang, lang, dir
   const can = {}, hl = {}; let hlPairs = 0, consolidated = [];
   for (const [u, h] of Object.entries(pages)) {

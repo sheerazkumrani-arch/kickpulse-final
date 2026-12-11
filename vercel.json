@@ -58,11 +58,6 @@
       "permanent": true
     },
     {
-      "source": "/fr{/}?",
-      "destination": "/articles/",
-      "permanent": true
-    },
-    {
       "source": "/articles/major-league-soccer-live-scores-scoreboard-guide{/}?",
       "destination": "/articles/mls-scores-today-live-results-guide/",
       "permanent": true
@@ -105,6 +100,16 @@
     {
       "source": "/category/copa-del-rey{/}?",
       "destination": "/competition/copa-del-rey/",
+      "permanent": true
+    },
+    {
+      "source": "/category/mls-cup-playoffs{/}?",
+      "destination": "/competition/mls-cup-playoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/champions-league-matchday-6-preview-december-2026{/}?",
+      "destination": "/articles/champions-league-matchday-6-preview-december-2026/",
       "permanent": true
     }
   ],
