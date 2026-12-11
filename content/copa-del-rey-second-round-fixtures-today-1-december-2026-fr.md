@@ -49,7 +49,6 @@ Chaque horaire et chaque stade ont été vérifiés auprès de deux sources ou p
 
 ## Les Plus Grosses Affiches de la Coupe du Roi
 
-![Graphique comparatif des cinq plus grosses affiches du soir](/images/copa-del-rey-second-round-fixtures-today-1-december-2026-biggest-matches-fr.jpg)
 *Cinq matchs qui comptent le plus ce soir, et pourquoi.*
 
 **Numancia - Athletic Club.** Un club de quatrième division de Soria qui reçoit un géant basque de calibre européen : l'affiche la plus romanesque de la soirée. L'itinéraire de déplacement de l'Athletic ressemble à celui d'un jour de routine [@35b9b3].

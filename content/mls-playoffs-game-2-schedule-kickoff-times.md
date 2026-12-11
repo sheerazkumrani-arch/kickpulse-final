@@ -103,6 +103,10 @@ The late games are worth noting for viewers in Pakistan and South Asia. LAFC vs 
 
 KickPulse shows each match as it happens, with the score, match minute and kickoff time already converted for your location. Use the [MLS live scores page](https://kickpulse-football.vercel.app/mls-live-scores/) for the whole weekend, the [Inter Miami live score](https://kickpulse-football.vercel.app/inter-miami-live-score/) for the Columbus game, and the [MLS standings](https://kickpulse-football.vercel.app/mls-standings/) to see the regular-season table behind the seeds.
 
+## Related reading
+
+- [Orlando City 1-3 FC Cincinnati: Evander Steals Wild Card](/articles/orlando-city-1-3-fc-cincinnati-wild-card-report/)
+
 ## Frequently asked questions
 
 ### When is Inter Miami vs Columbus Game 2?

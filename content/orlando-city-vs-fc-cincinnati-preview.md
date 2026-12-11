@@ -73,3 +73,7 @@ MLS lists **Apple TV** as the way to watch this game. Check the MLS playoffs pag
 Orlando have the home crowd and Griezmann in form, but Cincinnati have the better attack on paper and nothing to lose. A tight game that goes the distance looks likely, and a penalty shootout would not surprise anyone. Our pick is **Orlando City 2-1 FC Cincinnati**, with **1-1 and penalties** as the realistic alternative.
 
 *Editor's note: Predictions are editorial opinions for football fans, not betting advice. Confirm kickoff time and lineups on matchday.*
+
+## Related reading
+
+- [How to read an MLS match preview: a 6-point checklist](/articles/mls-match-preview-checklist/)

@@ -99,6 +99,10 @@ seo_title: "ایم ایل ایس پلے آف گیم 2 شیڈول: اوقات ا�
 
 کک پلس اسکور، میچ کا منٹ اور آپ کے وقت کے مطابق کک آف دکھاتا ہے۔ دیکھیں: [ایم ایل ایس لائیو اسکور](https://kickpulse-football.vercel.app/mls-live-scores/)، [انٹر میامی لائیو اسکور](https://kickpulse-football.vercel.app/inter-miami-live-score/) اور [ایم ایل ایس پوائنٹس ٹیبل](https://kickpulse-football.vercel.app/mls-standings/)۔
 
+## مزید پڑھیں
+
+- [انٹر میامی پلے آف: کیا میسی ٹائٹل بچا پائیں گے؟](/articles/inter-miami-playoffs-messi-title-defence-ur/)
+
 ## اکثر پوچھے جانے والے سوالات
 
 ### انٹر میامی بمقابلہ کولمبس گیم 2 کب ہے؟

@@ -53,6 +53,10 @@ The Eastern Conference Final puts Gil against Charlotte's Pep Biel, another Span
 
 New England have not reached MLS Cup since 2014 and have lost all five of their previous finals. The context is in [why MLS Cup 2026 will crown a first-time champion](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/).
 
+## Related reading
+
+- [Five Finals, No MLS Cup: Can New England Revolution Finally End Their Championship Heartbreak?](/articles/new-england-revolution-mls-cup-final-history/)
+
 ## Frequently Asked Questions
 
 **How many playoff winners has Carles Gil scored in 2026?**

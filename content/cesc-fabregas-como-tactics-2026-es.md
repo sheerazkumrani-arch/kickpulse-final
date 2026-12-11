@@ -1,6 +1,6 @@
 ---
 title: "Cesc Fàbregas: cómo el técnico del Como construyó un aspirante en la Champions League desde la Serie B"
-seo_title: "Tácticas de Cesc Fàbregas en el Como: de la Serie B al top 4 europeo"
+seo_title: "Cesc Fàbregas en el Como: de la Serie B al top 4"
 description: "Cómo Cesc Fàbregas llevó al Como de la Serie B a ser 4.º en la Champions League, con un 4-1 al Man United y un récord 1-9 en Lens. Su táctica, explicada."
 date: "2026-12-10"
 time: "13:30"

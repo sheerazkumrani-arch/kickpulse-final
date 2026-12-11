@@ -1,5 +1,6 @@
 ---
 title: "St. Louis CITY's Historic Double Bid: Open Cup and MLS Cup in 2026"
+seo_title: "St. Louis CITY's Open Cup and MLS Cup Double Bid"
 description: "St. Louis CITY won the 2026 US Open Cup and are two wins from the first Open Cup–MLS Cup double since the 2005 LA Galaxy. Here's how."
 slug: "st-louis-city-open-cup-mls-cup-double"
 date: "2026-12-09"
@@ -59,6 +60,10 @@ They were the only away team to win in the Conference Semifinals, and they did i
 BC Place is the toughest assignment left, but St. Louis won 3-1 there in September. Read our [Vancouver vs St. Louis Western Conference Final preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/) for the full tactical picture. If they get through, the opponent would be New England or Charlotte ([Eastern Conference Final preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/)).
 
 Whatever happens, 2026 has already changed what St. Louis CITY is. And as we explain in [MLS Cup 2026: Four Teams, No Champions](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/), the league is guaranteed a first-time winner either way.
+
+## Related reading
+
+- [Can St. Louis CITY Repeat Their Vancouver Upset? The Tactical Blueprint for an MLS Cup Final Place](/articles/st-louis-city-beat-vancouver-again-bc-place/)
 
 ## Frequently Asked Questions
 

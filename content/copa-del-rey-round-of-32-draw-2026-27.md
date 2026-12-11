@@ -1,5 +1,6 @@
 ---
 title: "Copa del Rey Round of 32 Draw 2026-27: Full Fixtures"
+seo_title: "Copa del Rey Draw 2026/27: Round of 32 Fixtures and Dates"
 description: "The Copa del Rey Round of 32 draw 2026-27 is set: Real Madrid face Real Avila, Barcelona meet Zaragoza. See all 16 fixtures, dates and how the pots work."
 date: "2026-12-04"
 time: "23:59"

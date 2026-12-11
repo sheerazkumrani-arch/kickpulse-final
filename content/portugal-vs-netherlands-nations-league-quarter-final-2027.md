@@ -82,6 +82,11 @@ Want more match analysis? Browse [Pitchside Notes](https://kickpulse-final.verce
 
 **The return leg.** Portugal finish the tie at home.
 
+## Related reading
+
+- [Jürgen Klopp’s Germany Gear Up for Xavi’s High-Stakes Dutch Clash](/articles/germany-vs-netherlands-nations-league-preview/)
+- [Nations League quarter finals 2026/27: schedule, dates, teams and draw](/articles/nations-league-quarter-finals-2026-27-schedule-dates-teams/)
+
 ## FAQ
 
 **When do the Netherlands play Portugal?**

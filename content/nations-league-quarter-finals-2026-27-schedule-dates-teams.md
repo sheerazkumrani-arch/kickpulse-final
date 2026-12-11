@@ -74,3 +74,8 @@ Teams and dates are correct as of the evening of 17 November 2026.
 - [101 Great Goals: When are the Nations League quarter finals?](https://www.101greatgoals.com/football/internationals/when-are-the-nations-league-quarter-finals-dates-schedule-knockout-stage-fixtures-play-offs/)
 - [Sports Mole: When is the 2026-27 quarter-final draw?](https://www.sportsmole.co.uk/football/england/uefa-nations-league/news/when-is-the-nations-league-quarter-final-draw_609036.html)
 - [The National: Ronaldo retires from international football](https://www.thenationalnews.com/sport/football/2026/11/05/cristiano-ronaldo-calls-time-on-portugal-career-and-retires-from-international-football/)
+
+## Related reading
+
+- [Jürgen Klopp’s Germany Gear Up for Xavi’s High-Stakes Dutch Clash](/articles/germany-vs-netherlands-nations-league-preview/)
+- [Nations League Quarter-Final Draw 2026/27: Who Faces Who?](/articles/nations-league-quarter-final-draw-2026-27/)

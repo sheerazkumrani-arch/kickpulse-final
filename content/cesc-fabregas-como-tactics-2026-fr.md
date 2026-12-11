@@ -1,6 +1,6 @@
 ---
 title: "Cesc Fàbregas : comment l'entraîneur de Côme a bâti un prétendant en Ligue des champions depuis la Serie B"
-seo_title: "Cesc Fàbregas, la tactique de Côme : de la Serie B au top 4 européen"
+seo_title: "Cesc Fàbregas à Côme : de la Serie B au top 4 européen"
 description: "Comment Cesc Fàbregas a mené Côme de la Serie B à la 4e place de la Ligue des champions, avec un 4-1 contre Man United et un record 9-1 à Lens."
 date: "2026-12-10"
 time: "13:30"

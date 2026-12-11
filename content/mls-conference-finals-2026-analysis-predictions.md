@@ -93,6 +93,11 @@ These are editorial opinions, not model-based probabilities.
 
 The winners meet on Friday 18 December. Vancouver would host if they advance; otherwise the Eastern champion hosts. Whatever happens, it will be a first-time champion — [here is why](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/). St. Louis are also chasing a rare [Open Cup–MLS Cup double](https://kickpulse-final.vercel.app/st-louis-city-open-cup-mls-cup-double/), and Charlotte a first-ever final ([their road](https://kickpulse-final.vercel.app/charlotte-fc-road-to-mls-cup-2026/)).
 
+## Related reading
+
+- [Matt Turner vs Kristijan Kahlina: Could the Goalkeepers Decide the MLS Eastern Conference Final?](/articles/matt-turner-vs-kristijan-kahlina-eastern-conference-final/)
+- [Can St. Louis CITY Repeat Their Vancouver Upset? The Tactical Blueprint for an MLS Cup Final Place](/articles/st-louis-city-beat-vancouver-again-bc-place/)
+
 ## Frequently Asked Questions
 
 **When are the 2026 MLS Conference Finals?**

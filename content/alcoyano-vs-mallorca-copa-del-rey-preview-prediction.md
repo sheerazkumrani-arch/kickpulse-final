@@ -102,6 +102,10 @@ On paper, Mallorca have the edge: they play two divisions higher, they are unbea
 2. How Alcoyano defend set pieces and attack them at the other end.
 3. Squad rotation: a heavily changed Mallorca side gives Alcoyano more hope.
 
+## Related reading
+
+- [Alcoyano 1-3 Mallorca (AET): Match Report, Goals & Highlights – Copa del Rey 2026](/articles/alcoyano-1-3-mallorca-copa-del-rey-match-report/)
+
 ## Frequently Asked Questions
 
 ### What time is Alcoyano vs Mallorca?

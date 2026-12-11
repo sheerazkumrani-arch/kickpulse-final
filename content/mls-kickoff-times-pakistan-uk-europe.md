@@ -65,3 +65,8 @@ Once the match starts, you can follow the MLS scoreboard live, with goals and ca
 5. Follow the MLS score today on KickPulse during the match.
 
 That is all it takes. After a few weeks, you will convert kickoff times in your head without thinking about it.
+
+## Related reading
+
+- [How to read an MLS match preview: a 6-point checklist](/articles/mls-match-preview-checklist/)
+- [MLS team news: where lineups and injury updates come from](/articles/mls-team-news-lineups-injuries-guide/)

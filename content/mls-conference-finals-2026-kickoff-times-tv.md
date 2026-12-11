@@ -1,5 +1,6 @@
 ---
 title: "MLS Conference Finals 2026 Kickoff Times: UK, Pakistan, Europe, USA"
+seo_title: "MLS Conference Finals 2026: Kickoff Times and TV"
 description: "MLS Conference Finals 2026 kickoff times in ET, PT, GMT, CET and PKT, plus how to watch New England vs Charlotte and Vancouver vs St. Louis on Apple TV."
 slug: "mls-conference-finals-2026-kickoff-times-tv"
 date: "2026-12-09"
@@ -65,6 +66,11 @@ Both Conference Finals are single matches. If they are level after 90 minutes, t
 - [Why MLS Cup 2026 will crown a first-time champion](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/)
 
 Follow both matches minute by minute on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
+
+## Related reading
+
+- [Who Will Host the 2026 MLS Cup Final? Every Possible Matchup and Stadium Explained](/articles/who-will-host-mls-cup-2026/)
+- [MLS kickoff times in Pakistan, the UK and Europe](/articles/mls-kickoff-times-pakistan-uk-europe/)
 
 ## Frequently Asked Questions
 

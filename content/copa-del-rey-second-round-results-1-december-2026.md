@@ -96,6 +96,8 @@ Thursday 3 December completes the second round with six more ties, including Sev
 
 ## Keep Reading
 
+
+- [Copa del Rey Round of 32 Draw 2026-27: Full Fixtures](/articles/copa-del-rey-round-of-32-draw-2026-27/)
 For our full preview of these same ten fixtures, see [Copa del Rey second round: Day 1 fixtures](/articles/copa-del-rey-second-round-fixtures-today-1-december-2026/). Read our dedicated [Extremadura vs Real Betis preview](/articles/extremadura-vs-real-betis-copa-del-rey-preview/) for the build-up to that tie. Browse every Copa del Rey story on [our competition hub](/competition/copa-del-rey/), and follow live Spanish football scores on [KickPulse](https://kickpulse-football.vercel.app/).
 
 **Sources:** ESPN match centers, Xinhua, Yahoo Sports, athletic-club.eus, gironafc.cat, cdnumancia.com, elchecf.es, the42.ie.

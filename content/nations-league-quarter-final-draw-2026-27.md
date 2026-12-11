@@ -99,6 +99,10 @@ The Nations League began in 2018/19 to replace low-stakes friendlies with compet
 
 The coaches add to the story: Zinedine Zidane (France), Jürgen Klopp (Germany), Thomas Tuchel (England), Jorge Jesus (Portugal) and Xavi (Netherlands).
 
+## Related reading
+
+- [Nations League quarter finals 2026/27: schedule, dates, teams and draw](/articles/nations-league-quarter-finals-2026-27-schedule-dates-teams/)
+
 ## Nations League Draw FAQ
 
 **When is the 2026/27 Nations League quarter-final draw?**

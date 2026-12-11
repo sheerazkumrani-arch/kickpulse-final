@@ -1,5 +1,6 @@
 ---
 title: "MLS Cup 2026: Four Teams, No Champions — A First-Time Winner Is Guaranteed"
+seo_title: "MLS Cup 2026: A First-Time Champion Is Guaranteed"
 description: "Vancouver, New England, Charlotte and St. Louis have never won MLS Cup. Why the 2026 Conference Finals guarantee a brand-new champion."
 slug: "mls-cup-2026-first-time-champion"
 date: "2026-12-09"
@@ -65,6 +66,11 @@ That variety is the point. There is no single blueprint left in this bracket, wh
 | Vancouver Whitecaps vs St. Louis CITY SC | BC Place, Vancouver | 9:00 pm | 02:00 Sun | 07:00 Sun 13 Dec |
 
 The higher seed hosts both Conference Finals. MLS Cup is hosted by the finalist with more regular-season points, so Vancouver would host if they advance; if they lose, the East winner would host. For kickoff times in your country, use our [Conference Finals viewing guide](https://kickpulse-final.vercel.app/mls-conference-finals-2026-kickoff-times-tv/), and follow scores on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
+
+## Related reading
+
+- [Who Will Host the 2026 MLS Cup Final? Every Possible Matchup and Stadium Explained](/articles/who-will-host-mls-cup-2026/)
+- [Five Finals, No MLS Cup: Can New England Revolution Finally End Their Championship Heartbreak?](/articles/new-england-revolution-mls-cup-final-history/)
 
 ## Frequently Asked Questions
 

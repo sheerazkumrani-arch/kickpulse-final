@@ -1,11 +1,12 @@
 ---
 title: "Champions League Matchday 6: European Giants Collide as Surprise Contenders Rewrite the Script"
-seo_title: "Champions League Matchday 6 Preview: Fixtures & Analysis"
+seo_title: "Champions League Matchday 6 Fixtures, 8-9 Dec 2026: Preview"
 meta_description: "Champions League Matchday 6 preview: Arsenal-Real Madrid, Barcelona-Man City, Betis-Como, all 18 fixtures, kickoff times and qualification scenarios."
 slug: "/champions-league-matchday-6-preview-december-2026/"
 lang: "en"
 date: "2026-12-07"
 time: "22:42"
+updated: "2026-12-12"
 author: "KickPulse Final Editorial"
 category: "Champions League"
 competition: "Champions League"
@@ -17,6 +18,8 @@ season: "2026-27"
 # Champions League Matchday 6: European Giants Collide as Surprise Contenders Rewrite the Script
 
 ![Europe's giants collide — Champions League Matchday 6 hero banner](/images/hero-banner-cl-md6-en.jpg)
+
+> **Update, 12 December 2026:** Matchday 6 has been played. Read our match reports: [Liverpool 1-2 Porto](/articles/liverpool-vs-porto-match-report-2026/) and [Real Betis 0-0 Como](/articles/real-betis-vs-como-match-report-2026/). The preview below was written before kickoff.
 
 European football's biggest midweek stage returns on 8-9 December 2026, and the traditional giants are not the only ones with real stakes. Real Madrid arrive at Arsenal with a perfect five-match record, Manchester City travel to Barcelona under a new manager, and Serie B graduate Como sits above both in the table. Matchday 6 is a fork in the road: some royalty face a fight for a play-off place, while Como and Betis edge closer to a top-eight finish few predicted in August.
 
@@ -139,5 +142,8 @@ No, not mathematically. Napoli sit 28th with 4 points, which places them in the 
 Barcelona vs Manchester City is effectively a six-pointer for the final automatic top-eight slot, with Barcelona four points clear of the chasing pack and City defending that last automatic spot. Arsenal vs Real Madrid pits the league phase's best defence against its only unbeaten, perfect-record side, with added historical weight: Arsenal are unbeaten across both of their previous Champions League knockout meetings with Real Madrid, including the 5-1 aggregate win that ended Madrid's title defence in 2024-25.
 
 ## Related Reading
+
+- [Liverpool 1-2 Porto: Borja Sainz Ends 26 Attempts Without a Win as Porto Triumph in England for the First Time](/articles/liverpool-vs-porto-match-report-2026/)
+- [Real Betis 0-0 Como: Three Woodwork Strikes, a VAR Reprieve and a Point Each in the Top-Eight Race](/articles/real-betis-vs-como-match-report-2026/)
 - Follow every Champions League score live: https://kickpulse-football.vercel.app/champions-league-live-scores/
 - Explore more from KickPulse Final: https://kickpulse-final.vercel.app/

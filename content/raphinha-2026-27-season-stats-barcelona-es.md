@@ -1,6 +1,6 @@
 ---
 title: "Raphinha 2026-27: cómo el líder del Barcelona se convirtió en el jugador más en forma de Europa"
-seo_title: "Estadísticas de Raphinha 2026-27: 21 goles en 15 partidos de LaLiga"
+seo_title: "Raphinha 2026-27: 21 goles en 15 partidos de LaLiga"
 description: "Raphinha suma 21 goles en 15 partidos de LaLiga y 26 en total en la 2026-27. Sus números, sus hat-tricks, el gol al City y cómo sostiene al Barcelona."
 date: "2026-12-10"
 time: "14:00"

@@ -51,7 +51,6 @@ Every time and venue was checked against two or more sources [@8936e0 @355980].
 
 ## The Biggest Matches to Watch in the Copa del Rey
 
-![Head-to-head comparison graphic for the five biggest ties tonight](/images/copa-del-rey-second-round-fixtures-today-1-december-2026-biggest-matches-en.jpg)
 *Five ties carrying the most weight tonight, and why.*
 
 **Numancia vs Athletic Club.** A fourth-tier Soria side hosting a Champions League-calibre Basque giant — the night's most romantic mismatch, with Athletic's travel itinerary reading like a routine away day [@35b9b3].

@@ -119,3 +119,7 @@ Yes. RSL lost both Round One games (2-0 and 1-0), so their season is over.
 The winner of San Jose Earthquakes vs Houston Dynamo, at BC Place on 5 or 6 December.
 
 *Sources: [VAVEL live match report](https://www.vavel.com/en-us/soccer/2026/11/27/1281076-real-salt-lake-vs-vancouver-whitecaps-live-latest-score-goals-and-mls-updates.html), [Whitecaps FC preview](https://www.whitecapsfc.com/news/preview-caps-aim-to-progress-down-in-salt-lake), [MLS Game 1 report](https://www.mlssoccer.com/news/vancouver-whitecaps-open-playoffs-in-style-with-victory-over-real-salt-lake), [ESPN 19 Sept result](https://www.espn.com/soccer/match/_/gameId/761825/vancouver-whitecaps-real-salt-lake). Graphics are KickPulse data graphics, not match photos.*
+
+## Related reading
+
+- [RSL Beat Sounders on Penalties: MLS Score & Match Report](/articles/real-salt-lake-beat-seattle-sounders-penalties-match-report/)

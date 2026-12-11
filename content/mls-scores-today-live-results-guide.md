@@ -1,6 +1,7 @@
 ---
 title: MLS scores today: how to follow live scores and results
-description: How to follow MLS scores today: live scores, finished results, kickoff times in your time zone and how to read each match card.
+seo_title: "MLS Scores Today: Live Scoreboard & Results Guide"
+description: "MLS scores and scoreboard guide: where to follow live Major League Soccer scores, final results and kickoff times in ET, PT, UK and Pakistan time."
 date: 2026-11-17
 category: Guides
 image: /images/mls-scores-today.jpg
@@ -9,6 +10,8 @@ competition: "MLS"
 content_type: "guide"
 season: "2026"
 ---
+> **Quick answer:** For live MLS scores and today's scoreboard, use [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/), which updates during matches. This page is a guide: it explains how to read match status, live versus final scores, and kickoff times in your time zone. It does not show live scores itself.
+
 If you want to know the MLS scores today, the quickest answer is a live scores page that updates on its own. But there is a bit more to it than refreshing a page. Knowing how to read the score, the match status and the time makes following Major League Soccer much easier, especially when you live far from North America.
 
 This guide explains where to find MLS scores, what the labels mean and a few habits that save time on match day.
@@ -64,3 +67,7 @@ Scores tell you what happened. They do not tell you why. For previews, team news
 4. After full-time, check the Finished tab and the league table to see how the result changes the standings.
 
 With that routine, you will always know the MLS scores today without hunting for them.
+
+## Related reading
+
+- [MLS team news: where lineups and injury updates come from](/articles/mls-team-news-lineups-injuries-guide/)

@@ -56,6 +56,10 @@ Our [full Western Conference Final tactical preview](https://kickpulse-final.ver
 
 If Vancouver win, they host MLS Cup for the first time in club history on Friday 18 December. Their opponent would be New England or Charlotte — previewed in our [Eastern Conference Final preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/). For more on the trio around Müller, read [Ryan Gauld's remarkable playoff performances](https://kickpulse-final.vercel.app/ryan-gauld-mls-playoffs-2026/), and see [why MLS Cup 2026 will crown a first-time champion](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/).
 
+## Related reading
+
+- [Can St. Louis CITY Repeat Their Vancouver Upset? The Tactical Blueprint for an MLS Cup Final Place](/articles/st-louis-city-beat-vancouver-again-bc-place/)
+
 ## Frequently Asked Questions
 
 **How many playoff goals has Thomas Müller scored in 2026?**

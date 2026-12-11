@@ -69,3 +69,7 @@ While you wait for kickoff, fans of Major League Soccer can follow [MLS scores t
 - [ESPN: Singapore v Brazil match page](https://www.espn.com/soccer/match/_/gameId/401916335/brazil-singapore)
 - [The Kallang: Mizuho Blue Challenge tickets and schedule](https://www.thekallang.com.sg/en/things-to-do/events/mizuho-blue-challenge-the-kallang-football-series-singapore.html)
 - [Mothership: ticket announcement](https://mothership.sg/2026/09/singapore-brazil-football-friendly-national-stadium/)
+
+## Related reading
+
+- [Japan vs Paraguay: International Friendly Preview, Lineups & Live Guide](/articles/japan-vs-paraguay-international-friendly-preview/)

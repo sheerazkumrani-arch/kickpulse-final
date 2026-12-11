@@ -70,3 +70,8 @@ Raphinha missed this match because of his suspension, a reminder that discipline
 Singapore 0-7 Brazil will mostly be remembered for one thing: Vinicius Jr finally delivering a hat-trick in the famous yellow shirt, and doing it inside twenty minutes. The result will not settle every debate around Ancelotti's side, but it restores confidence after a bruising defeat, and Ancelotti will hope that momentum carries into the next international window. For more results, scorers and fixtures, keep [KickPulse live scores](https://kickpulse-football.vercel.app/) open.
 
 *Editor's note: Goal minutes are taken from published match reports. Please confirm final details with official sources.*
+
+## Related reading
+
+- [Singapore v Brazil: live score, prediction, team news, time and tickets](/articles/singapore-v-brazil-prediction-live-score-time-tickets/)
+- [Argentina Bounce Back After Uruguay Loss with 7-0 Rout of Costa Rica](/articles/argentina-vs-costa-rica-7-0/)

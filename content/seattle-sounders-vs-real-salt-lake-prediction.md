@@ -193,6 +193,10 @@ Still, a home crowd and playoff experience can make a difference in a one-game k
 
 This is an editorial opinion based on form, team news and home advantage. It is not a guaranteed result or betting advice.
 
+## Related reading
+
+- [MLS team news: where lineups and injury updates come from](/articles/mls-team-news-lineups-injuries-guide/)
+
 ## 8. Frequently Asked Questions
 
 **What time is Seattle Sounders vs Real Salt Lake?**

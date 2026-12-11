@@ -98,6 +98,10 @@ A defeat would not be disastrous for either side, given their lead over the team
 
 Whatever happens, both clubs have already shown that this season's league phase is not only for Europe's traditional giants.
 
+## Related reading
+
+- [Real Betis 0-0 Como: Three Woodwork Strikes, a VAR Reprieve and a Point Each in the Top-Eight Race](/articles/real-betis-vs-como-match-report-2026/)
+
 ## Frequently Asked Questions
 
 **What time is Real Betis vs Como in Pakistan?**

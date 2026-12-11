@@ -107,6 +107,8 @@ Liverpool are rightful favourites at home, but Porto's form makes an upset a gen
 
 ## Related reading
 
+
+- [Liverpool 1-2 Porto: Borja Sainz Ends 26 Attempts Without a Win as Porto Triumph in England for the First Time](/articles/liverpool-vs-porto-match-report-2026/)
 - [Champions League Matchday 6 preview: all 18 fixtures and kickoff times](https://kickpulse-final.vercel.app/articles/champions-league-matchday-6-preview-december-2026/)
 - [Live Champions League table and scores](https://kickpulse-football.vercel.app/champions-league-live-scores/)
 

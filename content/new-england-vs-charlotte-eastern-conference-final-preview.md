@@ -1,5 +1,6 @@
 ---
 title: "New England vs Charlotte Preview: Eastern Conference Final Tactics"
+seo_title: "New England vs Charlotte: East Final Preview"
 description: "New England Revolution host Charlotte FC in the 2026 Eastern Conference Final. Tactics, Gil vs Biel, head-to-head, kickoff times and prediction."
 slug: "new-england-vs-charlotte-eastern-conference-final-preview"
 date: "2026-12-09"

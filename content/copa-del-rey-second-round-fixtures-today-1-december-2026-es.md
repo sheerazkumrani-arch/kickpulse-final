@@ -49,7 +49,6 @@ Cada horario y estadio fue verificado con dos o más fuentes [@8936e0 @355980].
 
 ## Los Partidos Más Interesantes de la Copa del Rey
 
-![Gráfico comparativo de los cinco partidos más destacados de hoy](/images/copa-del-rey-second-round-fixtures-today-1-december-2026-biggest-matches-es.jpg)
 *Cinco eliminatorias con más peso esta noche, y por qué.*
 
 **Numancia - Athletic Club.** Un equipo de Soria de cuarta división recibiendo a un gigante vasco de nivel europeo: el emparejamiento más romántico de la noche. El propio itinerario de viaje del Athletic parece el de un día de trámite [@35b9b3].
