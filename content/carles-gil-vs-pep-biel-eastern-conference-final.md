@@ -3,10 +3,11 @@ title: "Carles Gil vs Pep Biel: The Spanish Playmakers Who Could Decide the MLS 
 seo_title: "Carles Gil vs Pep Biel: MLS Eastern Final's Creative Duel"
 description: "Carles Gil vs Pep Biel: 26 vs 31 regular-season goal contributions, two playoff goals each and late winners. Who decides New England vs Charlotte?"
 date: "2026-12-11"
-time: "03:00 PKT"
+time: "03:00"
 updated: "2026-12-11"
 author: "Sheeraz Khan"
 lang: "en"
+
 category: "MLS"
 competition: "MLS Cup Playoffs"
 content_type: "Player Analysis"
@@ -23,7 +24,7 @@ imageAlt: "KickPulse Final graphic splitting New England navy and red with Charl
 
 # Carles Gil vs Pep Biel: The Spanish Playmakers Who Could Decide the MLS Eastern Conference Final
 
-![KickPulse Final graphic splitting New England navy and red with Charlotte blue: Carles Gil vs Pep Biel, Eastern Conference Final](/images/gil-vs-biel-hero-en.jpg)
+![KickPulse Final graphic splitting New England navy and red with Charlotte blue: Carles Gil vs Pep Biel, Eastern Conference Final](/images/gil-vs-biel-hero-en.jpg "Carles Gil vs Pep Biel")
 
 Carles Gil and Pep Biel finished the 2026 regular season with 57 goal contributions between them. Both have also scored a late playoff winner. On Saturday, New England host Charlotte at Gillette Stadium for a place in MLS Cup, and both teams' attacks are built around these two Spanish No. 10s.
 
@@ -68,14 +69,14 @@ The two regular-season meetings were tight. New England won 1-0 on 2 May through
 
 *Sources: New England Revolution, Charlotte FC, MLSsoccer.com. \*Gil's key-pass total is as reported after the season. The Revolution confirmed he led MLS with 91 at the end of October. Playoff assists for Gil could not be verified.*
 
-![KickPulse Final graphic comparing Carles Gil and Pep Biel's 2026 regular-season goals, assists, goal contributions and key passes](/images/gil-vs-biel-stats-en.jpg)
-
 Records and milestones:
 
 - Gil was named to the 2026 MLS Best XI, his third selection (Revolution / Boston Globe).
 - Gil has 62 goals and a club-record 100 assists in regular-season MLS play for New England (MLSsoccer.com).
 - Biel's 31 goal contributions are the first 30-plus season by a Charlotte player. He is also the club's all-time leader in goal contributions (Charlotte FC).
 - Biel assisted 27% of Charlotte's club-record 66 goals, and was involved in 47% of them overall (Charlotte FC).
+
+![KickPulse Final graphic comparing Carles Gil and Pep Biel's 2026 regular-season goals, assists, goal contributions and key passes](/images/gil-vs-biel-stats-en.jpg "Carles Gil vs Pep Biel: key numbers")
 
 ## How Carles Gil Controls New England's Attack
 
@@ -85,7 +86,7 @@ Gil is the Revolution's captain and main creator. His 97 key passes reported for
 
 Charlotte describe Biel as the central midfielder in their 4-3-3, orchestrating play from deeper so The Crown can counter-attack. He links up with Allan Saint-Maximin, Liel Abada and Rodolfo Aloko out wide and Toklomati up front. Biel finished the regular season strongly, with eight assists in the last seven matches. His 66 key passes were 21 more than any team-mate managed, but Charlotte's goals came from a wider spread of players than New England's.
 
-![KickPulse Final graphic comparing the tactical roles of Carles Gil and Pep Biel](/images/gil-vs-biel-influence-en.jpg)
+![KickPulse Final graphic comparing the tactical roles of Carles Gil and Pep Biel](/images/gil-vs-biel-influence-en.jpg "Carles Gil vs Pep Biel: tactical roles")
 
 ## Which Player Has Been More Decisive in the Playoffs?
 
@@ -96,9 +97,9 @@ Charlotte describe Biel as the central midfielder in their 4-3-3, orchestrating 
 | NE 2-1 Columbus (semifinal) | Gil | 89' (pen) | Winner |
 | Charlotte 3-1 Cincinnati (semifinal) | Biel | 89' | Third goal |
 
-![KickPulse Final timeline of Carles Gil and Pep Biel's 2026 MLS Cup Playoffs goals](/images/gil-vs-biel-timeline-en.jpg)
-
 **KickPulse Final's analysis.** On match-winning goals, Gil leads 2-1. Both of his came with the score level in elimination games. Biel's second goal came with Charlotte already 2-1 up against ten men. Biel has also added a Round One assist and plays a deeper, more distributive role, so his influence shows up less in the scoring summary.
+
+![KickPulse Final timeline of Carles Gil and Pep Biel's 2026 MLS Cup Playoffs goals](/images/gil-vs-biel-timeline-en.jpg "Carles Gil vs Pep Biel: playoff goal timeline")
 
 ## How Each Team Can Restrict the Opposing Playmaker
 

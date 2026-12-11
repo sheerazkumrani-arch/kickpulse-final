@@ -3,11 +3,8 @@ title: "Five Finals, No MLS Cup: Can New England Revolution Finally End Their Ch
 seo_title: "New England's MLS Cup Heartbreak: Can They Finally Win?"
 description: "New England Revolution MLS Cup final history: five finals, five defeats, four after extra time. Can Carles Gil's 2026 side finally win the title?"
 date: "2026-12-11"
-time: "09:00 PKT"
+time: "09:00"
 updated: "2026-12-11"
-datePublished: "2026-12-11T09:00:00+05:00"
-dateModified: "2026-12-11T09:00:00+05:00"
-publishedAt: "2026-12-11T09:00:00+05:00"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -27,7 +24,7 @@ imageAlt: "KickPulse Final graphic in New England Revolution navy and red: Five 
 
 # Five Finals, No MLS Cup: Can New England Revolution Finally End Their Championship Heartbreak?
 
-![KickPulse Final graphic in New England Revolution navy and red: Five finals, no MLS Cup, 2002 to 2014](/images/revs-mls-cup-history-hero-en.jpg)
+![KickPulse Final graphic in New England Revolution navy and red: Five finals, no MLS Cup, 2002 to 2014](/images/revs-mls-cup-history-hero-en.jpg "Five Finals, No MLS Cup")
 
 New England Revolution have played in five MLS Cup finals and lost all five. No club has reached more finals without winning one. Four of those defeats came after extra time. On Saturday, Carles Gil's team host Charlotte FC at Gillette Stadium with a place in a sixth final at stake.
 
@@ -49,8 +46,6 @@ No. MLS records list New England with five appearances and no wins, the most fin
 
 *Sources: MLSsoccer.com MLS Cup archive; MLS Cup match records via Wikipedia. Records are as reported and have not been independently checked against MLS's official records.*
 
-![KickPulse Final results card of New England Revolution's five MLS Cup finals from 2002 to 2014](/images/revs-mls-cup-history-finals-en.jpg)
-
 Key facts:
 
 - New England became the first club to lose five MLS Cup finals in 2014 (MLS Cup 2014 record).
@@ -58,13 +53,15 @@ Key facts:
 - The 2006 final was the first in MLS Cup history to be decided by a penalty shootout.
 - Steve Nicol coached the first four finals, and Jay Heaps the 2014 final (New England Revolution / ESPN).
 
+![KickPulse Final results card of New England Revolution's five MLS Cup finals from 2002 to 2014](/images/revs-mls-cup-history-finals-en.jpg "Five Finals, No MLS Cup: every final")
+
 ## Why Previous Championship Opportunities Ended in Defeat
 
 **KickPulse Final's analysis.** The results show a clear pattern. New England scored only three goals in five finals, more than 500 minutes of football, and never more than one in a game. Four of the five went to extra time, which tells you they could compete with the favourites but rarely got ahead of them. In 2007 they took the lead through Taylor Twellman and then lost it in the second half, after Houston made a tactical change, according to the match record. In 2014, Chris Tierney's 79th-minute equaliser forced extra time before Robbie Keane won it.
 
 The opponents matter too. LA and Houston won seven of the 13 MLS Cups from 2002 to 2014 between them, and New England met them in every final they reached.
 
-![KickPulse Final graphic: five finals lost, four went to extra time, three goals in five finals](/images/revs-mls-cup-history-pattern-en.jpg)
+![KickPulse Final graphic: five finals lost, four went to extra time, three goals in five finals](/images/revs-mls-cup-history-pattern-en.jpg "Five Finals, No MLS Cup: the pattern")
 
 ## What Makes the 2026 Team Different?
 
@@ -79,7 +76,7 @@ New England reached this stage with late winners in the playoffs. Gil scored 89t
 
 **KickPulse Final's analysis.** The old teams struggled to score in finals. This team has made a habit of scoring late. That is a different profile, though it is not proof they will win a final.
 
-![KickPulse Final graphic comparing New England's 2002-07, 2014 and 2026 teams](/images/revs-mls-cup-history-eras-en.jpg)
+![KickPulse Final graphic comparing New England's 2002-07, 2014 and 2026 teams](/images/revs-mls-cup-history-eras-en.jpg "Five Finals, No MLS Cup: then vs now")
 
 ## Carles Gil and the Search for a First Championship
 
