@@ -1,104 +1,75 @@
 ---
-title: "Deportivo vs Athletic Club Prediction, Team News and Preview"
-description: "Deportivo vs Athletic Club preview: kickoff time, team news, predicted lineups, Aubameyang, Nico Williams' return and our LaLiga prediction."
+title: "Aubameyang at 37: Deportivo's Athletic Club Test"
+description: "Aubameyang has 7 goals in 12 games for promoted Deportivo at 37. Can he lead them past Athletic Club at Riazor, the first meeting since 2018?"
 slug: deportivo-vs-athletic-club-preview-2026
 lang: en
 date: 2026-12-12
 time: "18:34"
-updated: 2026-12-12
+updated: 2026-12-13
 author: Sheeraz Khan
 category: Match previews
 competition: La Liga
 content_type: preview
 season: 2026-27
-keywords: [deportivo vs athletic club prediction, deportivo vs athletic team news, deportivo athletic kickoff time, deportivo athletic head to head]
+keywords: [aubameyang deportivo goals, aubameyang deportivo la coruña 2026, deportivo athletic first meeting since 2018, deportivo laliga revival, nico williams deportivo]
 image: /images/deportivo-vs-athletic-club-preview-2026-hero.jpg
 image_alt: "Deportivo vs Athletic Club LaLiga preview graphic with kickoff times"
 ---
 
-# Deportivo vs Athletic Club: Riazor's First Big Test After the 120th Celebrations
+# Aubameyang at 37: Can Deportivo Rewrite History Against Athletic Club at Riazor?
 
-![Deportivo vs Athletic Club LaLiga preview graphic with kickoff times](/images/deportivo-vs-athletic-club-preview-2026-hero.jpg)
+![Deportivo vs Athletic Club at Riazor, LaLiga Matchday 16](/images/deportivo-vs-athletic-club-preview-2026-hero.jpg)
 
-**Quick Answer:** Deportivo host Athletic Club at the Abanca-Riazor in LaLiga Matchday 16 on Sunday 13 December, kicking off at 16:15 in Spain (15:15 UK, 10:15 ET, 20:15 PKT). Promoted Deportivo are 12th on 18 points; Athletic are sixth on 23. It is the clubs' first meeting since April 2018.
+**Quick Answer:** Pierre-Emerick Aubameyang has scored seven goals in 12 appearances for promoted Deportivo at the age of 37. On Sunday 13 December (16:15 CET, 20:15 PKT) he leads their attack against Athletic Club at Riazor in LaLiga Matchday 16, the clubs' first meeting since April 2018. Deportivo are 12th on 18 points, Athletic sixth on 23.
 
-### Kickoff time and where to watch
+## Aubameyang at 37: why his goals still matter
+
+Most strikers who reach 37 are managing decline. Aubameyang, the former Borussia Dortmund and Arsenal forward, is instead the reference point of a newly promoted side. Seven goals in 12 games is a strong return for any forward in a team that spends long spells without the ball, and he scored again last weekend as Deportivo came from behind to win 2-1 at Racing Santander, alongside Giacomo Quagliata.
+
+His value is not only the goals. Antonio Hidalgo pairs him with Bil Nsongo in a front two, which gives Deportivo a direct outlet when they cannot play through pressure. Aubameyang's role has changed from the sprinter who ran in behind Premier League defences to a forward who picks his moments: fewer sprints, better timing, and finishing that has not left him.
+
+## Deportivo's return to the Spanish football spotlight
+
+Deportivo spent eight years outside LaLiga before promotion. The club turned 120 on 8 December, marking its 1906 founding with a day of celebrations at Riazor. Sunday is not an anniversary fixture, but it is the first home league game since, against a club that last visited for a top-flight match before Deportivo's 2018 relegation.
+
+The revival has been steady rather than spectacular: four wins, six draws and five defeats, six points above the relegation zone. Hidalgo has spoken about reaching 42 points as quickly as possible, and that depends on Riazor. So far the home record is mixed, with nine points from seven games and goals conceded in seven straight home league matches.
+
+![Riazor timeline: 1906 founding, 2018 last meeting, 2026 return](/images/deportivo-vs-athletic-club-preview-2026-riazor.jpg)
+
+## A historic rivalry returns to Riazor
+
+These are two of Spain's most traditional clubs, and their league meetings stopped when Deportivo went down. The last one, in April 2018, ended with a 3-2 Deportivo win at San Mamés; the game at Riazor that season finished 2-2. Before that, Athletic had the better of the fixture, with Deportivo winning only one of the last seven meetings.
+
+## Aubameyang against Athletic's defensive structure
+
+Athletic arrive in form: unbeaten in three league games, a 1-1 draw with Real Madrid and a 5-0 win at Rayo Vallecano, although that match resumed from the 24th minute after being abandoned in October. Edin Terzić's side have also scored in each of their last six away games.
+
+The opening for Aubameyang is at centre-back. Athletic are without Gorka Guruzeta, Maroan Sannadi and Unai Egiluz, and Dani Vivian is a major doubt. If Athletic play a less familiar pairing, a forward who attacks the space between centre-backs at the right moment is exactly the problem they would want to avoid. Deportivo's set pieces add a second route: in a tight game, a corner or free-kick is a realistic chance.
+
+![LaLiga table before Matchday 16: Athletic 6th, Deportivo 12th](/images/deportivo-vs-athletic-club-preview-2026-table.jpg)
+
+## The Williams brothers and Deportivo's tactical challenge
+
+The danger runs the other way on the flanks. Nico Williams is expected back in the starting XI alongside Iñaki Williams and Álex Berenguer, and Nico has three goals and three assists in 14 league games. Quagliata gives Deportivo energy on the left, but every forward run he makes leaves space for the Williams brothers to attack. Deportivo's midfield pair, Amatucci and Casado, will also have to keep the ball under Athletic's high press.
+
+## Team news and match details
+
+Deportivo are without Bright Ede (hamstring), and Noé is also reported injured. Athletic miss Guruzeta, Sannadi and Egiluz, and Beñat Gerenabarrena is suspended. These are reported absences and predicted line-ups, not confirmed XIs.
 
 | | |
 |---|---|
-| Competition | LaLiga, Matchday 16 |
-| Venue | Abanca-Riazor, A Coruña |
-| Spain | 16:15 CET, Movistar Plus+ / M+ LALIGA (DAZN also listed for LaLiga) |
-| UK | 15:15 GMT |
-| USA | 10:15 ET, ESPN+ |
-| Pakistan | 20:15 PKT |
+| Kickoff | Sun 13 Dec, 16:15 CET · 15:15 UK · 10:15 ET · 20:15 PKT |
+| Venue | Abanca-Riazor |
+| TV (Spain) | Movistar Plus+ / M+ LALIGA |
 
-## A new chapter at Riazor
+Follow the score on [KickPulse Live LaLiga](https://kickpulse-football.vercel.app/la-liga-live-scores/).
 
-![Riazor timeline: deportivo vs athletic club](/images/deportivo-vs-athletic-club-preview-2026-riazor.jpg)
+## What this match means for Deportivo's revival
 
-Deportivo turned 120 on 8 December. The club, founded in 1906, marked it with a day of celebrations at Riazor, a legends match and a closing moment at 19:06. Sunday's game is not part of those events, but it is the first home league fixture since, and the visitors give it weight: Athletic have not been to Riazor in the league since Deportivo's relegation in 2018.
+A positive result would move Deportivo closer to the clubs chasing Europe and reward a home crowd still waiting for a convincing Riazor performance. Defeat would not threaten their position, but it would show the gap that remains between a solid promoted side and LaLiga's upper half. Either way, the story is Aubameyang: if he scores, his 37-year-old renaissance becomes one of the season's best LaLiga stories.
 
-Antonio Hidalgo's promoted side have earned their place in the conversation. They sit 12th with four wins, six draws and five defeats, six points clear of the relegation zone and five behind Athletic. They arrive on a two-game winning run, including a 2-1 comeback at Racing Santander last weekend with goals from Giacomo Quagliata and Pierre-Emerick Aubameyang. Hidalgo has said the target is reaching 42 points quickly, and that depends on home form.
+**KickPulse view (opinion):** Athletic's width makes them slight favourites, but Aubameyang gives Deportivo a genuine chance to win the duel that matters most.
 
-That is the concern. Deportivo have taken nine points from seven home league games, and they have conceded in seven straight LaLiga home matches.
+More on LaLiga in our [La Liga hub](/competition/la-liga/), and more player stories in our [players section](/topics/players/). Athletic face Granada in the [Copa del Rey round of 32](/articles/copa-del-rey-round-of-32-draw-2026-27/) next, and LaLiga's wildest recent weekend is in our [Week 49 roundup](/articles/premier-league-la-liga-week-49-chelsea-palace-atletico-betis-2026/).
 
-## Athletic's form: read the 5-0 carefully
-
-Edin Terzić's Athletic are unbeaten in three league games and have won three of their last four in all competitions. They held Real Madrid 1-1 at San Mamés on 6 December, then beat Rayo Vallecano 5-0 on Wednesday.
-
-That scoreline needs context. The Rayo match had been abandoned in October after fan protests and resumed from the 24th minute, so it was effectively a 66-minute game against a side in turmoil. It shows Athletic's attacking depth, but it is not a normal away performance.
-
-Athletic also face Granada in the [Copa del Rey round of 32](/articles/copa-del-rey-round-of-32-draw-2026-27/) next week, a reminder of how busy their December is. LaLiga's wildest recent weekend is covered in our [Week 49 roundup](/articles/premier-league-la-liga-week-49-chelsea-palace-atletico-betis-2026/).
-
-More telling is Athletic's away record, the sixth-best in the division, and the fact that they have scored in each of their last six away games.
-
-## The tactical battle
-
-**Athletic's width against Deportivo's full-backs.** With Nico Williams expected back in the starting XI alongside Iñaki Williams and Álex Berenguer, Athletic will try to isolate Deportivo's full-backs. Nico has three goals and three assists in 14 league games. Quagliata, who scored last weekend, gives Deportivo attacking drive on the left, but leaving space behind him against the Williams brothers is a risk.
-
-**Pressing and the middle.** Athletic like to win the ball high and attack quickly. Deportivo's double pivot of Amatucci and Casado has to keep possession under that pressure, with Mario Soriano (two goals, two assists) the link to the front two.
-
-**Aubameyang as the reference point.** At 37, Aubameyang has seven goals in 12 appearances. Paired with Bil Nsongo, he gives Deportivo a direct outlet. Athletic's centre-backs may be short of options, with Dani Vivian a major doubt.
-
-**Set pieces.** Both sides are physical. In a tight game, a set piece is a realistic way for the home side to score.
-
-## Team news
-
-**Deportivo:** Bright Ede is out with a hamstring injury; Noé is also reported injured. Hidalgo is expected to keep the side that won at Racing.
-
-**Athletic:** Gorka Guruzeta, Maroan Sannadi and Unai Egiluz are out injured. Dani Vivian and Yuri Berchiche are major doubts. Beñat Gerenabarrena is suspended after a fifth yellow card against Rayo.
-
-These are reported absences and predicted line-ups, not confirmed XIs.
-
-**Predicted Deportivo XI:** Román; Altimira, Giménez, Loureiro, Quagliata; Mella, Amatucci, Casado, Soriano; Aubameyang, Nsongo.
-
-**Predicted Athletic XI:** Simón; Rincón, Paredes, Laporte, Areso; Canales, Ruiz de Galarreta; Berenguer, Sancet, N. Williams; I. Williams.
-
-![LaLiga table snapshot: Deportivo 12th, Athletic 6th](/images/deportivo-vs-athletic-club-preview-2026-table.jpg)
-
-## Head to head
-
-Deportivo have won only one of their last seven meetings with Athletic, but that win was the most recent, 3-2 at San Mamés in April 2018. The match at Riazor that season ended 2-2.
-
-## Prediction
-
-Deportivo score regularly at home but rarely keep clean sheets; Athletic score away from home almost every week. Both teams to score looks the most likely outcome.
-
-**KickPulse prediction (opinion): Deportivo 1-2 Athletic Club.** Athletic's wide threat and depth should just edge it, but a Riazor draw would not be a surprise.
-
-## FAQs
-
-**What time is Deportivo vs Athletic in Pakistan?**
-20:15 PKT on Sunday 13 December 2026.
-
-**Where can I watch Deportivo vs Athletic Club?**
-On Movistar Plus+ (M+ LALIGA) in Spain and ESPN+ in the United States. Follow the score on [KickPulse Live La Liga scores](https://kickpulse-football.vercel.app/la-liga-live-scores/) and find more coverage on our [La Liga hub](/competition/la-liga/).
-
-**Who is injured for Deportivo vs Athletic?**
-Deportivo are without Ede. Athletic are missing Guruzeta, Sannadi and Egiluz, with Gerenabarrena suspended and Vivian and Berchiche doubtful.
-
-**When did Deportivo and Athletic last meet?**
-April 2018, when Deportivo won 3-2 at San Mamés.
-
-*Sources: LaLiga.com, Sports Mole, Yahoo Sports, The Stats Zone, scores24, tufutbolero, futbolenlatv.es, riazor.org, La Voz de Galicia, AS, ESPN. By Sheeraz Khan.*
+*Sources: LaLiga, Athletic Club, Sports Mole, Yahoo Sports, AS, riazor.org, La Voz de Galicia, tufutbolero. By Sheeraz Khan.*

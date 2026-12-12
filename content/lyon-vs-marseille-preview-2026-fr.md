@@ -1,97 +1,62 @@
 ---
-title: "OL – OM : compositions probables, chaîne et enjeux"
-description: "OL – OM, 14e journée : compositions probables, absents, chaîne, supporters marseillais interdits et enjeux du podium à un point d'écart."
+title: "Le retour de Genesio à Lyon : un OL – OM décisif"
+description: "Ancien joueur et entraîneur de l'OL, Bruno Genesio revient à Lyon avec l'OM, un point devant les Gones dans la course à la Ligue des champions."
 slug: lyon-vs-marseille-preview-2026-fr
 lang: fr
 date: 2026-12-12
 time: "21:12"
-updated: 2026-12-12
+updated: 2026-12-13
 author: Sheeraz Khan
 category: Match previews
 competition: Ligue 1
 content_type: preview
 season: 2026-27
-keywords: [ol om compositions probables, ol om chaîne, olympico enjeux, ol om classement, ol om supporters interdits]
+keywords: [bruno genesio retour lyon, genesio om tactique, ol om compositions probables, olympico enjeux, ol om classement]
 image: /images/lyon-vs-marseille-preview-2026-hero-fr.jpg
 image_alt: "Affiche OL – OM, Ligue 1, avec l'heure du coup d'envoi"
 translation: lyon-vs-marseille-preview-2026
 ---
 
-# OL – OM : quels enjeux pour l'Olympico ?
+# Le retour de Bruno Genesio à Lyon : l'OL – OM qui peut redessiner la course à la Ligue des champions
 
-![Affiche OL – OM, Ligue 1, avec l'heure du coup d'envoi](/images/lyon-vs-marseille-preview-2026-hero-fr.jpg)
+![OL – OM, 14e journée de Ligue 1](/images/lyon-vs-marseille-preview-2026-hero-fr.jpg)
 
-**Réponse rapide :** L'OL reçoit l'OM au Groupama Stadium pour la 14e journée de Ligue 1, dimanche 13 décembre à 20h45, sur Ligue 1+. Marseille est 2e avec 24 points, Lyon 4e avec 23 : une victoire lyonnaise ferait passer les Gones devant leur rival.
+**Réponse rapide :** Bruno Genesio, joueur de l'OL de 1985 à 1995 puis entraîneur du club, revient au Groupama Stadium sur le banc de l'OM dimanche 13 décembre à 20h45 (Ligue 1+). Marseille est 2e avec 24 points, Lyon 4e avec 23 : l'Olympico est un duel direct pour une place en Ligue des champions.
 
-### Heure, chaîne et arbitrage
+## Genesio en terrain connu
 
-| | |
-|---|---|
-| Compétition | Ligue 1, 14e journée |
-| Stade | Groupama Stadium, Décines-Charpieu |
-| Heure | Dimanche 13 décembre, 20h45 |
-| Chaîne | Ligue 1+ |
-| Pakistan | 00h45 PKT, lundi 14 décembre |
+Formé au club, Genesio a disputé 171 matchs de championnat avec l'OL entre 1985 et 1995 avant d'entraîner l'équipe première. L'OM l'a nommé à l'été 2026 après le départ d'Habib Beye ; il a pris ses fonctions le 1er juillet. Il revient sans supporters marseillais : la préfecture du Rhône a interdit leur déplacement, cinquième OL – OM consécutif à Lyon sans parcage visiteur.
+
+## L'identité de l'OM de Genesio
+
+Depuis la défaite 3-2 au Mans fin novembre, l'OM est invaincu en quatre matchs (trois victoires, un seul but encaissé). Jeffrey de Lange reste sur deux clean sheets en Ligue 1, dont le 1-0 contre Nice signé Højbjerg dans le temps additionnel. Højbjerg et Nnadi tiennent le milieu, Gouiri, Harit et Maupay permutent devant, et Marseille a marqué lors de ses neuf derniers matchs de championnat. Genesio a dit vouloir garder son effectif tel quel cet hiver.
+
+## Pourquoi cet Olympico dépasse la rivalité
+
+![Classement avant la 14e journée : OM 24, Paris FC 24, OL 23](/images/lyon-vs-marseille-preview-2026-table-fr.jpg)
+
+Après 13 journées, l'OM et le Paris FC ont 24 points, l'OL 23. Le PSG compte huit points d'avance : l'enjeu n'est pas le titre, mais la Ligue des champions. Une victoire lyonnaise ferait passer l'OL devant ; une victoire marseillaise creuserait un écart de quatre points avant la trêve. Les deux équipes ont joué jeudi en Ligue Europa (OL 2-2 Union SG, OM 1-1 Celta).
 
 ## Compositions probables et absents
 
-**OL :** Pavel Šulc et Mohamed Ouédraogo souffrent du genou, Tyler Morton d'une lésion à l'aine, Clinton Mata d'une gêne musculaire et Mads Bidstrup du pied. Alejandro Gomes Rodríguez, buteur à Troyes, est incertain (cuisse).
+**OL :** Šulc, Ouédraogo, Morton, Mata et Bidstrup absents, Gomes Rodríguez incertain. **OM :** Cornelius incertain, Emerson en reprise. Compositions probables, pas officielles.
 
-**OM :** Derek Cornelius est incertain (hanche) et Emerson Palmieri se remet d'une blessure au genou.
+## L'attaque lyonnaise face à l'organisation marseillaise
 
-Il s'agit d'absences rapportées et de compositions probables, pas des onze officiels, publiés environ une heure avant le coup d'envoi.
+![La forme : l'OL à domicile, l'OM devant et derrière](/images/lyon-vs-marseille-preview-2026-form-fr.jpg)
 
-**OL probable :** Greif ; Athekame, Bacher, Niakhaté, Abner ; Nartey, Tessmann ; Boudache, Tolisso, Nakamura ; Openda.
+L'OL de Carlos Vicens compte quatre victoires, un nul et une défaite à domicile, avec neuf buts lors des quatre dernières réceptions. Mais Lyon reste sur trois matchs sans victoire au Groupama Stadium, dont la défaite 3-1 contre Monaco, et n'a pas encore enchaîné deux succès en Ligue 1. Clés du match : les appels d'Openda et la bataille du milieu, où Tessmann et Tolisso doivent empêcher Højbjerg de se retourner.
 
-**OM probable :** De Lange ; Weah, Egan-Riley, Aguerd, Garcia ; Nnadi, Højbjerg, Paixão ; Maupay, Gouiri, Harit.
+## Les enjeux pour la Ligue des champions
 
-## Un point d'écart et une place en Ligue des champions
+Lyon a gagné deux de ses trois dernières réceptions de l'OM en championnat, sans encaisser. Marseille a remporté trois des quatre derniers duels mais n'a plus gagné au Groupama Stadium depuis septembre 2024. Dimanche 20h45, sur Ligue 1+. Score sur [KickPulse Live Ligue 1](https://kickpulse-football.vercel.app/ligue-1-live-scores/) et [classement](https://kickpulse-football.vercel.app/ligue-1-standings/).
 
-![Graphique du classement: lyon vs marseille](/images/lyon-vs-marseille-preview-2026-table-fr.jpg)
+## Ce que révèle l'Olympico
 
-Après 13 journées, l'OM est 2e avec 24 points, à égalité avec le Paris FC (3e), et l'OL 4e avec 23. Le PSG compte huit points d'avance : ce n'est pas un match pour le titre, mais un duel direct pour les places européennes. Suivez le [classement de la Ligue 1](https://kickpulse-football.vercel.app/ligue-1-standings/).
+Pour l'OL, un test de solidité ; pour l'OM, un test de caractère dans le stade le plus hostile qui soit pour Genesio. Comme [Rúben Amorim à l'AC Milan](/articles/ruben-amorim-ac-milan-tactics-record-2026-fr/), il reconstruit un grand club par l'organisation, à l'opposé du [Monaco de Filipe Luís](/articles/rennes-vs-monaco-preview-2026-fr/), qui joue à Rennes le même jour.
 
-Les deux clubs ont joué jeudi en Ligue Europa : Lyon a concédé le nul 2-2 face à l'Union Saint-Gilloise après avoir mené, Marseille a arraché le 1-1 contre le Celta Vigo. Aucun n'a eu une semaine plus légère.
+**Avis KickPulse :** un nul paraît le plus probable, mais l'OM de Genesio est l'équipe la plus stable.
 
-## L'OL : efficace à domicile, mais fragile
+Voir aussi [Nice – Lens](/articles/nice-vs-lens-preview-2026-fr/), [Cesc Fàbregas](/articles/cesc-fabregas-como-tactics-2026-fr/) et [Francesco Farioli](/articles/francesco-farioli-porto-tactics-2026-fr/).
 
-![Graphique de forme: lyon vs marseille](/images/lyon-vs-marseille-preview-2026-form-fr.jpg)
-
-L'OL de Carlos Vicens compte quatre victoires, un nul et une défaite à domicile en championnat, avec neuf buts marqués lors des quatre derniers matchs de Ligue 1 au Groupama Stadium. Mais Lyon reste sur trois matchs sans victoire à domicile toutes compétitions confondues, dont la défaite 3-1 contre Monaco, et n'a pas encore enchaîné deux victoires en Ligue 1 cette saison.
-
-L'histoire récente rassure : Lyon a gagné deux de ses trois dernières réceptions de l'OM en championnat, sans encaisser de but lors de ces deux victoires.
-
-## L'OM de Genesio : plus solide, toujours efficace
-
-Ancien joueur et entraîneur de l'OL, Bruno Genesio revient au Groupama Stadium avec un OM relancé depuis la défaite 3-2 au Mans fin novembre : quatre matchs sans défaite, trois victoires et un seul but encaissé. Jeffrey de Lange reste sur deux clean sheets en Ligue 1, dont le 1-0 contre Nice, signé Pierre-Emile Højbjerg dans le temps additionnel (voir notre [avant-match Nice – Lens](/articles/nice-vs-lens-preview-2026-fr/)).
-
-Marseille a marqué lors de ses neuf derniers matchs de Ligue 1 et a remporté trois des quatre dernières confrontations, dont la dernière (3-2). Mais l'OM n'a plus gagné au Groupama Stadium depuis septembre 2024.
-
-## Les duels clés
-
-**Højbjerg face au milieu lyonnais.** Le Danois donne le tempo aux côtés de Nnadi. Si Tessmann et Tolisso l'empêchent de se retourner, l'attaque marseillaise sera privée de ballons.
-
-**La mobilité marseillaise face à la défense lyonnaise.** Gouiri, Harit et Maupay permutent beaucoup, un test pour une défense lyonnaise friable à domicile ces dernières semaines.
-
-**Openda face au bloc de l'OM.** Ses appels en profondeur, soutenus par Nakamura et Boudache, devront trouver la faille dans un bloc marseillais compact. Les coups de pied arrêtés peuvent compter.
-
-## Supporters marseillais interdits
-
-La préfecture du Rhône a interdit le déplacement des supporters de l'OM. C'est le cinquième OL – OM consécutif à Lyon sans parcage visiteur.
-
-## Pronostic
-
-**Pronostic KickPulse (avis) : OL 1-1 OM.** Les deux équipes devraient marquer.
-
-## Questions fréquentes
-
-**À quelle heure et sur quelle chaîne voir OL – OM ?**
-Dimanche 13 décembre à 20h45, sur Ligue 1+. Score en direct sur [KickPulse Live Ligue 1](https://kickpulse-football.vercel.app/ligue-1-live-scores/).
-
-**Quel est l'écart entre l'OL et l'OM au classement ?**
-Un point : 24 pour Marseille, 23 pour Lyon après 13 journées.
-
-**Les supporters de l'OM peuvent-ils aller à Lyon ?**
-Non, un arrêté préfectoral interdit leur déplacement.
-
-*Sources : Sports Mole, Foot Mercato, mercatolive.fr, Le Figaro, Le Parisien/AFP, OL billetterie, 20 Minutes, Coeur Marseillais, matchendirect.fr. Par Sheeraz Khan.*
+*Sources : Sports Mole, Foot Mercato, Le Figaro, Le Parisien/AFP, OL, L'Équipe. Par Sheeraz Khan.*

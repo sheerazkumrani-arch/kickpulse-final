@@ -1,93 +1,64 @@
 ---
-title: "Deportivo – Athletic Bilbao : compositions et pronostic"
-description: "Deportivo La Corogne – Athletic Bilbao, 16e journée de Liga : heure, absents, compositions probables, Aubameyang et notre pronostic."
+title: "Aubameyang à 37 ans : le Deportivo défie l'Athletic"
+description: "À 37 ans, Aubameyang compte 7 buts en 12 matchs avec le Deportivo. Peut-il mener le promu face à l'Athletic Bilbao au Riazor, première depuis 2018 ?"
 slug: deportivo-vs-athletic-club-preview-2026-fr
 lang: fr
 date: 2026-12-12
 time: "18:34"
-updated: 2026-12-12
+updated: 2026-12-13
 author: Sheeraz Khan
 category: Match previews
 competition: La Liga
 content_type: preview
 season: 2026-27
-keywords: [deportivo athletic bilbao pronostic, deportivo athletic compositions probables, deportivo athletic chaîne, aubameyang la corogne]
+keywords: [aubameyang deportivo buts, aubameyang la corogne, deportivo athletic bilbao, deportivo athletic compositions, nico williams deportivo]
 image: /images/deportivo-vs-athletic-club-preview-2026-hero-fr.jpg
 image_alt: "Affiche Deportivo – Athletic Bilbao, Liga, avec l'heure du coup d'envoi"
 translation: deportivo-vs-athletic-club-preview-2026
 ---
 
-# Deportivo – Athletic Bilbao : premier grand test au Riazor après les 120 ans
+# Aubameyang à 37 ans : le Deportivo peut-il réécrire l'histoire face à l'Athletic au Riazor ?
 
-![Affiche Deportivo – Athletic Bilbao, Liga, avec l'heure du coup d'envoi](/images/deportivo-vs-athletic-club-preview-2026-hero-fr.jpg)
+![Deportivo – Athletic Bilbao au Riazor, 16e journée de Liga](/images/deportivo-vs-athletic-club-preview-2026-hero-fr.jpg)
 
-**Réponse rapide :** Le Deportivo La Corogne reçoit l'Athletic Bilbao au Riazor pour la 16e journée de Liga, dimanche 13 décembre à 16h15 (heure de Paris, 20h15 PKT). Le promu galicien est 12e avec 18 points, l'Athletic 6e avec 23. C'est la première confrontation depuis avril 2018.
+**Réponse rapide :** à 37 ans, Pierre-Emerick Aubameyang compte sept buts en 12 matchs avec le Deportivo La Corogne, promu cette saison. Dimanche 13 décembre (16h15, 20h15 PKT), il mène l'attaque face à l'Athletic Bilbao au Riazor, pour la 16e journée de Liga et la première confrontation depuis avril 2018. Le Deportivo est 12e avec 18 points, l'Athletic 6e avec 23.
 
-### Heure du match
+## Aubameyang à 37 ans : pourquoi ses buts comptent encore
 
-| | |
-|---|---|
-| Compétition | Liga, 16e journée |
-| Stade | Abanca-Riazor, La Corogne |
-| France / Espagne | 16h15 |
-| États-Unis | 10h15 ET, ESPN+ |
-| Pakistan | 20h15 PKT |
+À 37 ans, la plupart des attaquants gèrent leur déclin. L'ancien buteur du Borussia Dortmund, d'Arsenal et de l'OM est au contraire la référence offensive d'un promu. Sept buts en 12 matchs, dans une équipe qui passe de longues périodes sans le ballon, c'est remarquable. Il a encore marqué le week-end dernier lors de la remontée à Santander (2-1), avec Giacomo Quagliata.
 
-## Compositions probables et absents
+Associé à Bil Nsongo par Antonio Hidalgo, il offre une solution directe quand le Deportivo ne parvient pas à ressortir. Moins de sprints, plus de timing, et une finition intacte.
 
-**Deportivo :** Bright Ede est toujours blessé aux ischio-jambiers, Noé également. Antonio Hidalgo devrait reconduire le onze vainqueur à Santander.
+## Le retour du Deportivo sur le devant de la scène
 
-**Athletic :** Guruzeta, Sannadi et Egiluz sont blessés ; Dani Vivian et Yuri Berchiche sont très incertains. Beñat Gerenabarrena est suspendu après un cinquième carton jaune contre le Rayo.
+Le club galicien a passé huit ans hors de l'élite. Il a fêté ses 120 ans le 8 décembre au Riazor, et dimanche marque son premier match de championnat à domicile depuis ces célébrations. Le bilan reste solide mais perfectible : quatre victoires, six nuls, cinq défaites, six points d'avance sur la zone rouge, et un but encaissé lors de chacune des sept réceptions.
 
-Il s'agit d'absences rapportées et de compositions probables, pas des onze officiels.
+![Frise du Riazor : 1906, 2018, 2026](/images/deportivo-vs-athletic-club-preview-2026-riazor-fr.jpg)
 
-**Deportivo probable :** Román ; Altimira, Giménez, Loureiro, Quagliata ; Mella, Amatucci, Casado, Soriano ; Aubameyang, Nsongo.
+## Une affiche historique de retour au Riazor
 
-**Athletic probable :** Simón ; Rincón, Paredes, Laporte, Areso ; Canales, Ruiz de Galarreta ; Berenguer, Sancet, N. Williams ; I. Williams.
+Deux clubs parmi les plus traditionnels d'Espagne se retrouvent enfin. Dernier duel en avril 2018 : victoire 3-2 du Deportivo à San Mamés ; au Riazor, la même saison, 2-2. Auparavant, le Deportivo n'avait gagné qu'une des sept dernières confrontations.
 
-## Un nouveau chapitre au Riazor
+## Aubameyang face à la défense de l'Athletic
 
-![Frise chronologique du Riazor: deportivo vs athletic club](/images/deportivo-vs-athletic-club-preview-2026-riazor-fr.jpg)
+L'Athletic d'Edin Terzić est invaincu depuis trois journées (1-1 contre le Real Madrid, 5-0 au Rayo, match repris à la 24e minute après une interruption en octobre). Mais sa charnière est fragilisée : Guruzeta, Sannadi et Egiluz sont absents, Dani Vivian incertain. Un attaquant qui attaque l'espace entre deux centraux au bon moment peut faire la différence. Les coups de pied arrêtés sont l'autre arme galicienne.
 
-Le Deportivo a fêté ses 120 ans le 8 décembre. Fondé en 1906, le club a célébré l'événement au Riazor avec un match de légendes et un moment symbolique à 19h06. Le match de dimanche ne fait pas partie de ces festivités, mais c'est le premier à domicile en championnat depuis, et l'adversaire lui donne du poids : l'Athletic n'était plus venu au Riazor en Liga depuis la relégation de 2018.
+![Classement avant la 16e journée : Athletic 6e, Deportivo 12e](/images/deportivo-vs-athletic-club-preview-2026-table-fr.jpg)
 
-Les hommes d'Hidalgo restent sur deux victoires, dont une remontée 2-1 à Santander grâce à Giacomo Quagliata et Pierre-Emerick Aubameyang. Ils comptent six points d'avance sur la zone rouge et cinq de retard sur l'Athletic. Mais à domicile, le bilan est moyen : neuf points en sept matchs, et un but encaissé lors de chacune des sept dernières réceptions.
+## Les frères Williams, le défi tactique du Deportivo
 
-## L'Athletic de Terzić : un 5-0 à relativiser
+Le danger vient des couloirs. Nico Williams devrait retrouver le onze aux côtés d'Iñaki Williams et de Berenguer ; Nico compte trois buts et trois passes décisives en 14 matchs. Chaque montée de Quagliata laisse de l'espace dans son dos.
 
-![Graphique du classement: deportivo vs athletic club](/images/deportivo-vs-athletic-club-preview-2026-table-fr.jpg)
+## Absents et infos pratiques
 
-L'Athletic d'Edin Terzić est invaincu depuis trois journées et a gagné trois de ses quatre derniers matchs. Il a tenu le Real Madrid en échec (1-1) le 6 décembre, puis s'est imposé 5-0 au Rayo mercredi.
+Deportivo : Bright Ede (ischio-jambiers) et Noé blessés. Athletic : Guruzeta, Sannadi, Egiluz blessés, Gerenabarrena suspendu. Compositions probables, pas officielles. Coup d'envoi dimanche à 16h15 au Riazor. Score en direct sur [KickPulse Live Liga](https://kickpulse-football.vercel.app/la-liga-live-scores/).
 
-Ce score demande du contexte : le match avait été arrêté en octobre après des protestations de supporters et a repris à la 24e minute. Plus parlant : l'Athletic possède le sixième meilleur bilan à l'extérieur et a marqué lors de ses six derniers déplacements. Il affronte aussi Grenade en [seizièmes de finale de la Coupe du Roi](/articles/tirage-seiziemes-copa-del-rey-2026-27/) la semaine prochaine.
+## Ce que ce match signifie pour le Deportivo
 
-## Les clés tactiques
+Un bon résultat rapprocherait le Deportivo du haut de tableau et récompenserait un public qui attend un grand match au Riazor. Quoi qu'il arrive, l'histoire, c'est Aubameyang.
 
-**Les couloirs.** Avec Nico Williams de retour aux côtés d'Iñaki Williams et Berenguer, l'Athletic cherchera à isoler les latéraux galiciens. Nico compte trois buts et trois passes décisives en 14 matchs.
+**Avis KickPulse :** l'Athletic part légèrement favori grâce à ses couloirs, mais Aubameyang donne au Deportivo une vraie chance.
 
-**Le pressing.** Le double pivot Amatucci-Casado devra résister au pressing basque, avec Mario Soriano (deux buts, deux passes) comme relais.
+Plus d'articles dans notre [rubrique Liga](/competition/la-liga/) et notre [rubrique joueurs](/topics/players/). L'Athletic affronte Grenade en [seizièmes de la Coupe du Roi](/articles/tirage-seiziemes-copa-del-rey-2026-27/).
 
-**Aubameyang en pointe.** À 37 ans, il compte sept buts en 12 matchs et offre, avec Bil Nsongo, une solution directe face à une défense peut-être privée de Vivian.
-
-**Les coups de pied arrêtés** peuvent faire la différence dans un match serré.
-
-## Face-à-face
-
-Le Deportivo n'a gagné qu'une de ses sept dernières confrontations avec l'Athletic, mais c'était la plus récente : 3-2 à San Mamés en avril 2018.
-
-## Pronostic
-
-**Pronostic KickPulse (avis) : Deportivo 1-2 Athletic Bilbao.** Les deux équipes devraient marquer ; un nul ne serait pas une surprise.
-
-## Questions fréquentes
-
-**À quelle heure est Deportivo – Athletic ?**
-À 16h15 (heure de Paris) dimanche 13 décembre. Score en direct sur [KickPulse Live Liga](https://kickpulse-football.vercel.app/la-liga-live-scores/) ; plus d'articles dans notre [rubrique Liga](/competition/la-liga/).
-
-**Quels sont les absents ?**
-Côté Deportivo, Ede. Côté Athletic, Guruzeta, Sannadi, Egiluz (blessés) et Gerenabarrena (suspendu).
-
-**Quand se sont-ils affrontés pour la dernière fois ?**
-En avril 2018, victoire 3-2 du Deportivo à San Mamés.
-
-*Sources : LaLiga.com, Athletic Club, Sports Mole, Yahoo Sports, AS, riazor.org, La Voz de Galicia. Par Sheeraz Khan.*
+*Sources : LaLiga, Athletic Club, Sports Mole, Yahoo Sports, AS, riazor.org. Par Sheeraz Khan.*

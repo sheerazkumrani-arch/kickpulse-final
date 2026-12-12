@@ -1,108 +1,69 @@
 ---
-title: "Rennes vs Monaco Prediction, Team News and Tactical Preview"
-description: "Rennes vs Monaco preview: kickoff time, team news, predicted lineups, Filipe Luís's tactics, Lepaul's form and our Ligue 1 prediction."
+title: "Filipe Luís's Monaco Tactics: Resilience vs Risk"
+description: "Monaco have taken 12 points after conceding first this season, yet conceded in 11 straight league games. Filipe Luís's tactics before Rennes away."
 slug: rennes-vs-monaco-preview-2026
 lang: en
 date: 2026-12-12
 time: "21:17"
-updated: 2026-12-12
+updated: 2026-12-13
 author: Sheeraz Khan
 category: Match previews
 competition: Ligue 1
 content_type: preview
 season: 2026-27
-keywords: [rennes vs monaco prediction, rennes vs monaco team news, monaco formation, filipe luis monaco tactics]
+keywords: [filipe luis monaco tactics, filipe luis monaco pressing system, monaco comeback record 2026, why monaco concede so many goals, rennes monaco tactical analysis]
 image: /images/rennes-vs-monaco-preview-2026-hero.jpg
 image_alt: "Rennes vs Monaco Ligue 1 preview graphic with kickoff times"
 ---
 
-# Rennes vs Monaco: The Tactical Battle at Roazhon Park
+# Filipe Luís's Monaco: The Art of Coming Back and the Cost of Defensive Risk
 
-![Rennes vs Monaco Ligue 1 preview graphic with kickoff times](/images/rennes-vs-monaco-preview-2026-hero.jpg)
+![Rennes vs Monaco at Roazhon Park, Ligue 1 Matchday 14](/images/rennes-vs-monaco-preview-2026-hero.jpg)
 
-**Quick Answer:** Rennes host Monaco at Roazhon Park in Ligue 1 Matchday 14 on Sunday 13 December, kicking off at 17:15 in France (16:15 UK, 11:15 ET, 21:15 PKT). Monaco are fifth on 23 points; Rennes are ninth on 20. Rennes won and Monaco drew in Europe on Thursday.
+**Quick Answer:** Monaco have conceded the first goal six times in Ligue 1 this season and avoided defeat every time, collecting 12 points. They have also conceded in 11 consecutive league games. That contradiction defines Filipe Luís's team before Sunday's trip to Rennes (17:15 CET, 21:15 PKT), where fifth-placed Monaco (23 points) face ninth-placed Rennes (20).
 
-### Kickoff time
+## The tactical identity Filipe Luís is building at Monaco
 
-| | |
-|---|---|
-| Competition | Ligue 1, Matchday 14 |
-| Venue | Roazhon Park, Rennes |
-| France | 17:15 CET |
-| UK | 16:15 GMT |
-| USA | 11:15 ET |
-| Pakistan | 21:15 PKT |
+Filipe Luís arrived from Flamengo, where he won major trophies in under two years, to replace Sébastien Pocognoli, signing until June 2028. Monaco's own presentation of his work highlights the same principles: high pressing and long spells of possession.
 
-## Three points between them
+At Monaco that has translated into a back three, with wing-backs pushed high and two attacking midfielders behind the striker. The predicted line-up for Rennes shows it: Teze, Salisu and Mawissa at the back, Vanderson and Nazinho as wing-backs, Minamino and Abline behind Balogun.
 
-Monaco sit fifth after beating Angers 2-1 and are three points clear of Rennes, who climbed to ninth with a 4-3 win over Brest. Rennes are only a couple of points below the European places, so a home win would pull them level with their visitors.
+The start was impressive: one defeat in his first 11 official matches. Then November brought a 3-1 defeat at Paris FC, a 1-1 draw at Le Mans and four league games without a win. Monaco have since won two in a row, and a third would equal his longest league winning run at the club.
 
-Both sides played in Europe on Thursday. Rennes beat Dinamo Zagreb 2-1 in the Europa League to stay in a knockout position. Monaco came from two goals down to draw 2-2 with Brighton and reach the Conference League knockout stage. Neither had a lighter week. Elsewhere on Matchday 14, the race for Europe also runs through [Lyon vs Marseille](/articles/lyon-vs-marseille-preview-2026/) and [Nice vs Lens](/articles/nice-vs-lens-preview-2026/).
+## Monaco's comeback record explained
 
-## Rennes: a team in transition that keeps scoring
+![Form before Matchday 14: Rennes and Monaco](/images/rennes-vs-monaco-preview-2026-form.jpg)
 
-Rennes are being led by Sébastien Tambouret, and this is reportedly his last game in charge. Le Parisien reports that former Morocco coach Walid Regragui is set to be appointed next week; the club has not confirmed it.
+Six times Monaco have fallen behind in the league and still taken something, 12 points in total. The latest example came against Angers, when Matthis Abline scored twice, the winner in the 89th minute. In Europe the pattern repeated on Thursday, when Monaco came from two goals down to draw 2-2 with Brighton and reach the Conference League knockout stage.
 
-Whatever happens on the bench, the attack is working. Rennes rank second in Ligue 1 for expected goals after 13 rounds and have scored six times in their last two home games. Esteban Lepaul has three goals in two matches, including a brace against Brest.
+Three things explain it. A possession side that is behind can keep pushing without changing its identity. Attacking wing-backs give Monaco numbers in the box late in games. And the squad has finishers who can turn a single chance, as Abline did. Resilience is real, but it is partly a symptom: a team that comes back this often is a team that falls behind too often.
 
-The defence is the problem. Rennes have conceded 12 goals in their last five league games, and their league matches have averaged more than four goals this season.
+## Why Monaco's attacking ambition creates defensive risks
 
-## Monaco under Filipe Luís: pressing, possession and resilience
+Conceding in 11 straight league games is the cost of the system. When both wing-backs are high and the press is beaten, Monaco's three centre-backs must defend wide areas as well as the box. Every turnover in midfield becomes a three-against-three or worse.
 
-Filipe Luís replaced Sébastien Pocognoli and signed until June 2028. His teams are built on high pressing and long spells of possession, the style that won him major trophies at Flamengo. (More coach profiles are in our [managers section](/topics/managers/).)
+## How Rennes can exploit Monaco's transition weaknesses
 
-His Monaco start was strong, with one defeat in his first 11 official matches, before a November dip: a 3-1 loss at Paris FC, a 1-1 draw at Le Mans and a run of four league games without a win. They have since recovered with back-to-back league wins, and a third would equal his longest league winning run at the club.
+![Predicted shapes: Rennes 4-2-3-1 and Monaco 3-4-2-1](/images/rennes-vs-monaco-preview-2026-shapes.jpg)
 
-Monaco's defining trait is resilience. Six times in the league this season they have conceded first and still avoided defeat, collecting 12 points. Against Angers, Matthis Abline scored twice, the winner in the 89th minute. The other side of that record is that they have conceded in 11 straight Ligue 1 games.
+Rennes are built to punish exactly that. They rank second in Ligue 1 for expected goals and have scored six times in their last two home games. If their double pivot of Rongier and Thomasson can break Monaco's first line of pressure, Ludovic Blas and Mohamed Dia will find space behind the wing-backs. Rennes also have history on their side: Monaco have not won at Roazhon Park in more than two years, although they have won five of the last six league meetings overall.
 
-## The tactical battle
+## Esteban Lepaul and Rennes' attacking threat
 
-![predicted shapes graphic: rennes vs monaco](/images/rennes-vs-monaco-preview-2026-shapes.jpg)
+Esteban Lepaul has three goals in his last two matches, including a brace in the 4-3 win over Brest. His movement between centre-backs is the clearest threat to a back three that is often defending in open space.
 
-**Monaco's back three against Lepaul.** Monaco are expected to use a back three of Teze, Salisu and Mawissa, with Vanderson and Nazinho as wing-backs. Lepaul's movement between centre-backs will test that structure, especially if the wing-backs are pushed high.
+The bench is in transition. Sébastien Tambouret leads the side on Sunday. Walid Regragui is widely reported (Le Parisien, RMC Sport, Foot Mercato) to be taking over next week, but as of 13 December the club had not made an official announcement.
 
-**Monaco's press against Rennes's build-up.** Filipe Luís's side press high. Rennes's double pivot of Rongier and Thomasson must break that first line, because turnovers near their own box are how Monaco hurt teams.
+## Team news and match details
 
-**Wide areas.** If Monaco's wing-backs push on, Rennes's wide players Blas and Dia will have space to attack on the counter. If Rennes get pinned back, Minamino and Abline can find gaps between the lines behind Balogun.
+Rennes may miss Mahdi Camara (ankle), Quentin Merlin (groin) and Brice Samba (hip surgery). Monaco are without Paris Brunner and Ansu Fati, with Aleksandr Golovin and Philipp Köhn doubts. Formations are predicted, not confirmed. Kickoff: Sun 13 Dec, 17:15 CET · 16:15 UK · 21:15 PKT. Follow it on [KickPulse Live Ligue 1](https://kickpulse-football.vercel.app/ligue-1-live-scores/).
 
-These formations come from predicted line-ups, not confirmed team sheets.
+## Can Filipe Luís balance resilience with defensive control?
 
-![Rennes and Monaco form graphic](/images/rennes-vs-monaco-preview-2026-form.jpg)
+The comparison with [Rúben Amorim at AC Milan](/articles/ruben-amorim-ac-milan-tactics-record-2026/) is instructive. Both coaches use back threes, but Amorim's side are built to defend first and attack in transition, while Filipe Luís's Monaco want the ball and accept the risk behind. Other approaches, such as [Cesc Fàbregas at Como](/articles/cesc-fabregas-como-tactics-2026/) and [Francesco Farioli at Porto](/articles/francesco-farioli-porto-tactics-2026/), show there is more than one way to build a modern possession side.
 
-## Team news
+**KickPulse view (opinion):** Monaco's comeback habit is a strength, but against an in-form Rennes attack the bigger question is whether they can avoid needing one. Expect goals at both ends.
 
-**Rennes:** Mahdi Camara may miss out with an ankle strain, Quentin Merlin has a groin problem and Brice Samba is recovering from hip surgery.
+More coach analysis in our [managers section](/topics/managers/). On the same matchday: [Lyon vs Marseille](/articles/lyon-vs-marseille-preview-2026/) and [Nice vs Lens](/articles/nice-vs-lens-preview-2026/).
 
-**Monaco:** Paris Brunner and Ansu Fati are out with hamstring strains, Aleksandr Golovin has a calf issue and Philipp Köhn is doubtful with a muscle injury.
-
-**Predicted Rennes XI:** Belazzoug; Frankowski, Cresswell, Aït Boudlal, Nagida; Rongier, Thomasson; Blas, Szymański, Dia; Lepaul.
-
-**Predicted Monaco XI:** Hrádecký; Teze, Salisu, Mawissa; Vanderson, Camara, Zakaria, Nazinho; Minamino, Abline; Balogun.
-
-These are predicted, not confirmed. Official XIs are usually released about an hour before kickoff.
-
-## Head to head
-
-Monaco have won five of the last six league meetings, but they have not won at Roazhon Park in more than two years. Rennes are aiming to beat Monaco at home in consecutive league games for the first time since 2008-2010.
-
-## Prediction
-
-Both teams score freely and concede regularly. Rennes have the home record against Monaco; Monaco have the better squad and a habit of recovering.
-
-**KickPulse prediction (opinion): Rennes 2-2 Monaco.**
-
-## FAQs
-
-**What time is Rennes vs Monaco in Pakistan?**
-21:15 PKT on Sunday 13 December 2026.
-
-**Who is Monaco's coach?**
-Filipe Luís, the former Flamengo coach, who replaced Sébastien Pocognoli.
-
-**Who will coach Rennes?**
-Sébastien Tambouret leads the side on Sunday. Walid Regragui is reported to be taking over next week, but this is not yet official.
-
-**Where can I follow the score?**
-On [KickPulse Live Ligue 1 scores](https://kickpulse-football.vercel.app/ligue-1-live-scores/), with the table on [Ligue 1 standings](https://kickpulse-football.vercel.app/ligue-1-standings/).
-
-*Sources: AS Monaco, Sports Mole, Yahoo Sports, Le Parisien via footeo, O Globo, footballwhispers, Get French Football News, FotMob, matchendirect.fr. By Sheeraz Khan.*
+*Sources: AS Monaco, Sports Mole, Yahoo Sports, Le Parisien, RMC Sport, bein Sports, O Globo, footballwhispers. By Sheeraz Khan.*
