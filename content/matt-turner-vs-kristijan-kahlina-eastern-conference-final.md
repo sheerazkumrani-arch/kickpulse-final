@@ -1,10 +1,10 @@
 ---
-title: "Matt Turner vs Kristijan Kahlina: Could the Goalkeepers Decide the MLS Eastern Conference Final?"
-seo_title: "Matt Turner vs Kahlina: Who Has the Goalkeeping Edge?"
-description: "Matt Turner vs Kristijan Kahlina: both played every 2026 minute, with near-identical save rates. Turner has 19 playoff saves. Who has the edge?"
+title: "Matt Turner vs Kristijan Kahlina: Who Has the Goalkeeping Edge?"
+seo_title: "Matt Turner vs Kahlina: MLS Save Stats"
+description: "Matt Turner vs Kahlina save stats: 74.9% vs 75.6% save rate, 140 vs 158 saves, and Turner's 19 playoff saves before the Eastern Final."
 date: "2026-12-11"
 time: "07:00"
-updated: "2026-12-11"
+updated: "2026-12-13"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -17,16 +17,18 @@ players: ["Matt Turner", "Kristijan Kahlina", "Carles Gil", "Pep Biel", "Henry K
 managers: ["Marko Mitrović", "Dean Smith"]
 season: "2026"
 
-tags: ["Matt Turner vs Kristijan Kahlina", "Matt Turner MLS 2026 saves", "Kristijan Kahlina Charlotte FC stats", "MLS best goalkeepers 2026", "Charlotte FC goalkeeper clean sheets", "MLS Eastern Conference Final goalkeeper battle"]
+tags: ["Matt Turner vs Kahlina stats", "Matt Turner vs Kristijan Kahlina", "Matt Turner MLS 2026 saves", "Kristijan Kahlina Charlotte FC stats", "MLS best goalkeepers 2026", "Charlotte FC goalkeeper clean sheets", "MLS Eastern Conference Final goalkeeper battle"]
 featured_image: "/images/turner-vs-kahlina-hero-en.jpg"
 imageAlt: "KickPulse Final graphic in New England navy and red and Charlotte blue: Matt Turner vs Kristijan Kahlina, Eastern Conference Final goalkeeper duel"
 ---
 
-# Matt Turner vs Kristijan Kahlina: Could the Goalkeepers Decide the MLS Eastern Conference Final?
+# Matt Turner vs Kristijan Kahlina: Who Has the Goalkeeping Edge?
 
 ![KickPulse Final graphic in New England navy and red and Charlotte blue: Matt Turner vs Kristijan Kahlina, Eastern Conference Final goalkeeper duel](/images/turner-vs-kahlina-hero-en.jpg "Matt Turner vs Kristijan Kahlina")
 
 Matt Turner and Kristijan Kahlina both played all 3,060 regular-season minutes in 2026, and their save percentages were almost identical. Turner has been the busier goalkeeper in the playoffs. On Saturday, one of them will be 90 minutes, or a penalty shootout, away from MLS Cup.
+
+**Matt Turner vs Kahlina stats in one line:** near-identical save rates, more saves for Kahlina, stronger playoff numbers for Turner.
 
 **Quick Answer:** On regular-season numbers, there is no clear statistical winner. Turner saved 74.9% of shots on target and Kahlina 75.6%, according to their clubs. Kahlina made more saves (158 to 140) and conceded more goals (51 to 47). Turner has the stronger playoff numbers: 19 saves and one clean sheet in four games, against Kahlina's 8 saves and no clean sheets in three.
 
@@ -40,6 +42,9 @@ Matt Turner and Kristijan Kahlina both played all 3,060 regular-season minutes i
 | If level | 2 × 15 minutes extra time, then penalties |
 
 *CET and PKT kickoff times fall on the next day.*
+
+
+> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
 
 ## Why Goalkeeping Could Decide the Eastern Final
 
@@ -98,6 +103,11 @@ A draw after 120 minutes means a shootout. Neither goalkeeper's 2026 shootout or
 ## KickPulse Final's Verdict
 
 *Opinion, not a statistical projection.* The regular-season numbers don't separate them, and we won't pretend they do. Turner comes into the game in better recent form, with 19 playoff saves at around 86%, and he plays at home. Kahlina has the higher season save percentage and more experience of a heavy workload. If the game stays tight, Turner's playoff form gives New England a narrow edge in goal. If Charlotte create chances at the rate they did against Cincinnati, Turner's shot-stopping will face its biggest test.
+
+
+## Related MLS Cup Playoffs coverage
+
+[Carles Gil vs Pep Biel stats](/articles/carles-gil-vs-pep-biel-eastern-conference-final/) · [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/) · [St. Louis's record at BC Place](/articles/st-louis-city-beat-vancouver-again-bc-place/) · [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) · [MLS live scores](https://kickpulse-football.vercel.app/mls-live-scores/)
 
 ## Frequently Asked Questions
 

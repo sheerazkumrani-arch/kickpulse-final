@@ -1,10 +1,10 @@
 ---
-title: "Five Finals, No MLS Cup: Can New England Revolution Finally End Their Championship Heartbreak?"
-seo_title: "New England's MLS Cup Heartbreak: Can They Finally Win?"
-description: "New England Revolution MLS Cup final history: five finals, five defeats, four after extra time. Can Carles Gil's 2026 side finally win the title?"
+title: "Has New England Ever Won MLS Cup? Five Finals, No Title"
+seo_title: "Has New England Ever Won MLS Cup?"
+description: "Has New England ever won MLS Cup? No: five finals (2002, 2005, 2006, 2007, 2014), five defeats. Can Carles Gil's 2026 side end the wait?"
 date: "2026-12-11"
 time: "09:00"
-updated: "2026-12-11"
+updated: "2026-12-13"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -17,12 +17,12 @@ players: ["Carles Gil", "Matt Turner", "Taylor Twellman", "Chris Tierney", "Jack
 managers: ["Marko Mitrović", "Steve Nicol", "Jay Heaps"]
 season: "2026"
 
-tags: ["New England Revolution MLS Cup final history", "Has New England Revolution ever won MLS Cup", "New England Revolution MLS Cup final losses", "New England Revolution first MLS Cup title", "New England Revolution 2026 playoffs", "Carles Gil MLS Cup dream"]
+tags: ["Has New England ever won MLS Cup", "New England Revolution MLS Cup final history", "Has New England Revolution ever won MLS Cup", "New England Revolution MLS Cup final losses", "New England Revolution first MLS Cup title", "New England Revolution 2026 playoffs", "Carles Gil MLS Cup dream"]
 featured_image: "/images/revs-mls-cup-history-hero-en.jpg"
 imageAlt: "KickPulse Final graphic in New England Revolution navy and red: Five finals, no MLS Cup, 2002 to 2014"
 ---
 
-# Five Finals, No MLS Cup: Can New England Revolution Finally End Their Championship Heartbreak?
+# Has New England Ever Won MLS Cup? Five Finals, No Title
 
 ![KickPulse Final graphic in New England Revolution navy and red: Five finals, no MLS Cup, 2002 to 2014](/images/revs-mls-cup-history-hero-en.jpg "Five Finals, No MLS Cup")
 
@@ -87,6 +87,11 @@ Gil joined from Deportivo de La Coruña in 2019. He won the 2021 Landon Donovan 
 First they have to beat Charlotte, who won all three of their playoff games (see our [Eastern Conference Final preview](https://kickpulse-final.vercel.app/articles/new-england-vs-charlotte-eastern-conference-final-preview/)). If they get through, New England would host MLS Cup only against St. Louis. Against Vancouver they would travel to BC Place.
 
 **KickPulse Final's verdict (opinion).** History doesn't decide matches, but it does show what has gone wrong before: too few goals and too many extra-time defeats. A team led by its most decisive late-game player in years has the best chance since 2014 of ending the run. They are still two wins from doing it.
+
+
+## Related MLS Cup Playoffs coverage
+
+[Carles Gil vs Pep Biel stats](/articles/carles-gil-vs-pep-biel-eastern-conference-final/) · [Matt Turner vs Kahlina save stats](/articles/matt-turner-vs-kristijan-kahlina-eastern-conference-final/) · [St. Louis's record at BC Place](/articles/st-louis-city-beat-vancouver-again-bc-place/) · [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) · [MLS live scores](https://kickpulse-football.vercel.app/mls-live-scores/)
 
 ## Frequently Asked Questions
 

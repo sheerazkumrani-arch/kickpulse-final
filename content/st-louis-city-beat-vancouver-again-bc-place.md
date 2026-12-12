@@ -1,10 +1,10 @@
 ---
-title: "Can St. Louis CITY Repeat Their Vancouver Upset? The Tactical Blueprint for an MLS Cup Final Place"
-seo_title: "St Louis City Record at BC Place: Can They Beat Vancouver?"
-description: "St Louis City's record at BC Place: a 3-1 win in September, then 0-0 at home. Can Damet's side repeat it in the Western Conference Final on 12 December?"
+title: "How St. Louis CITY Beat Vancouver at BC Place, and Can They Do It Again?"
+seo_title: "How St Louis Beat Vancouver at BC Place"
+description: "St Louis City's record at BC Place: a 3-1 win in September 2026. How they did it, what has changed and what it means for the Western Conference Final."
 date: "2026-12-11"
 time: "01:00"
-updated: "2026-12-11"
+updated: "2026-12-13"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -17,12 +17,12 @@ players: ["Alex Măţan", "Simon Becher", "Rafael Navarro", "Roman Bürki", "Tho
 managers: ["Yoann Damet", "Jesper Sørensen"]
 season: "2026"
 
-tags: ["St Louis City record at BC Place", "Vancouver Whitecaps vs St Louis head to head", "St Louis City Vancouver 3-1", "St Louis City tactical analysis", "Yoann Damet tactics", "Western Conference Final", "MLS Cup Playoffs 2026"]
+tags: ["St Louis record at BC Place", "St Louis City record at BC Place", "Vancouver Whitecaps vs St Louis head to head", "St Louis City Vancouver 3-1", "St Louis City tactical analysis", "Yoann Damet tactics", "Western Conference Final", "MLS Cup Playoffs 2026"]
 featured_image: "/images/stl-van-bc-place-hero-en.jpg"
 imageAlt: "KickPulse Final graphic in St. Louis CITY red and Vancouver Whitecaps navy: Can St. Louis beat Vancouver again at BC Place?"
 ---
 
-# Can St. Louis CITY Repeat Their Vancouver Upset? The Tactical Blueprint for an MLS Cup Final Place
+# How St. Louis CITY Beat Vancouver at BC Place, and Can They Do It Again?
 
 ![KickPulse Final graphic in St. Louis CITY red and Vancouver Whitecaps navy: Can St. Louis beat Vancouver again at BC Place?](/images/stl-van-bc-place-hero-en.jpg "Can St. Louis CITY Repeat Their Vancouver Upset")
 
@@ -45,6 +45,9 @@ St. Louis CITY's record at BC Place is one win, and a big one. They won 3-1 ther
 For the wider picture, start with our [Vancouver vs St. Louis Western Conference Final preview](https://kickpulse-final.vercel.app/articles/vancouver-vs-st-louis-western-conference-final-preview/). This piece looks only at the two regular-season meetings and asks whether their lessons still hold.
 
 ![KickPulse Final results card: Vancouver 1-3 St. Louis on 5 September and St. Louis 0-0 Vancouver on 14 October 2026](/images/stl-van-bc-place-results-en.jpg "Can St. Louis CITY Repeat Their Vancouver Upset: head-to-head results")
+
+
+> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
 
 ## Why Vancouver Should Be Concerned About St. Louis
 
@@ -121,6 +124,11 @@ To repeat the upset, St. Louis need three things. They have to keep Vancouver's 
 ## KickPulse Final's Tactical Verdict
 
 *Opinion, not a statistical projection.* Two of the three lessons still apply. St. Louis have twice limited Vancouver to poor chances, and they have not conceded from Vancouver's corners. The transition threat is less certain without Holse, and it may depend on Navarro finally scoring in the playoffs. We still see Vancouver as narrow favourites at home. St. Louis's results in these two meetings make a tight game, and possibly extra time, a realistic outcome.
+
+
+## Related MLS Cup Playoffs coverage
+
+[Carles Gil vs Pep Biel stats](/articles/carles-gil-vs-pep-biel-eastern-conference-final/) · [Matt Turner vs Kahlina save stats](/articles/matt-turner-vs-kristijan-kahlina-eastern-conference-final/) · [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/) · [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) · [MLS live scores](https://kickpulse-football.vercel.app/mls-live-scores/)
 
 ## Frequently Asked Questions
 

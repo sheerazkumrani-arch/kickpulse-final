@@ -1,10 +1,10 @@
 ---
-title: "Who Will Host the 2026 MLS Cup Final? Every Possible Matchup and Stadium Explained"
-seo_title: "Who Will Host MLS Cup 2026? All Four Final Scenarios"
-description: "Who will host MLS Cup 2026? Vancouver host if they reach the 18 December final. Otherwise New England or Charlotte. St. Louis cannot host."
+title: "Who Will Host MLS Cup 2026? Every Final Scenario Explained"
+seo_title: "Who Will Host MLS Cup 2026?"
+description: "Who will host MLS Cup 2026? Vancouver host against anyone; New England or Charlotte host otherwise. St. Louis cannot host. Final on 18 December."
 date: "2026-12-11"
 time: "05:00"
-updated: "2026-12-11"
+updated: "2026-12-13"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -22,13 +22,16 @@ featured_image: "/images/mls-cup-host-matchups-en.jpg"
 imageAlt: "KickPulse Final graphic showing the four possible MLS Cup 2026 final matchups and the host stadium for each"
 ---
 
-# Who Will Host the 2026 MLS Cup Final? Every Possible Matchup and Stadium Explained
+# Who Will Host MLS Cup 2026? Every Final Scenario Explained
 
 ![KickPulse Final graphic showing the four possible MLS Cup 2026 final matchups and the host stadium for each](/images/mls-cup-host-matchups-en.jpg "Who Will Host the 2026 MLS Cup Final")
 
 **Vancouver Whitecaps will host MLS Cup 2026 at BC Place if they beat St. Louis on Saturday.** If St. Louis win instead, the Eastern Conference champion hosts: New England at Gillette Stadium or Charlotte at Bank of America Stadium. St. Louis cannot host the final in any scenario. The final is on Friday 18 December 2026.
 
 **Quick Answer:** The finalist with more regular-season points hosts MLS Cup. Vancouver (64) host against anyone. New England (58) host against St. Louis. Charlotte (54) host against St. Louis on goal difference, because the two clubs are level on points and wins.
+
+
+> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
 
 ## How Is the MLS Cup Final Host Determined?
 
@@ -88,6 +91,11 @@ For the Saturday semi-finals in your time zone, see our [Conference Finals kicko
 *This page will be updated once both finalists are confirmed.*
 
 ![KickPulse Final graphic showing the three possible MLS Cup 2026 venues and the 18 December date](/images/mls-cup-host-venue-date-en.jpg "Who Will Host the 2026 MLS Cup Final: venues and date")
+
+
+## Related MLS Cup Playoffs coverage
+
+[Carles Gil vs Pep Biel stats](/articles/carles-gil-vs-pep-biel-eastern-conference-final/) · [Matt Turner vs Kahlina save stats](/articles/matt-turner-vs-kristijan-kahlina-eastern-conference-final/) · [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/) · [St. Louis's record at BC Place](/articles/st-louis-city-beat-vancouver-again-bc-place/) · [MLS live scores](https://kickpulse-football.vercel.app/mls-live-scores/)
 
 ## Frequently Asked Questions
 

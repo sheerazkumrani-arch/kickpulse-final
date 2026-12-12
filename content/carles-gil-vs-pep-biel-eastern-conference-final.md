@@ -1,10 +1,10 @@
 ---
-title: "Carles Gil vs Pep Biel: The Spanish Playmakers Who Could Decide the MLS Eastern Conference Final"
-seo_title: "Carles Gil vs Pep Biel: MLS Eastern Final's Creative Duel"
-description: "Carles Gil vs Pep Biel: 26 vs 31 regular-season goal contributions, two playoff goals each and late winners. Who decides New England vs Charlotte?"
+title: "Carles Gil vs Pep Biel: Who Decides the Eastern Conference Final?"
+seo_title: "Carles Gil vs Pep Biel: MLS Stats Compared"
+description: "Carles Gil vs Pep Biel stats: 26 vs 31 goal contributions, two playoff goals each and late winners before New England vs Charlotte."
 date: "2026-12-11"
 time: "03:00"
-updated: "2026-12-11"
+updated: "2026-12-13"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -17,16 +17,18 @@ players: ["Carles Gil", "Pep Biel", "Jack Harrison", "Allan Saint-Maximin", "Ida
 managers: ["Marko Mitrović", "Dean Smith"]
 season: "2026"
 
-tags: ["Carles Gil vs Pep Biel", "Carles Gil 2026 MLS stats", "Pep Biel 2026 MLS stats", "Carles Gil playoff goals", "Pep Biel Charlotte FC assists", "MLS Eastern Conference Final key players", "Spanish playmakers in MLS"]
+tags: ["Carles Gil vs Pep Biel stats", "Carles Gil vs Pep Biel", "Carles Gil 2026 MLS stats", "Pep Biel 2026 MLS stats", "Carles Gil playoff goals", "Pep Biel Charlotte FC assists", "MLS Eastern Conference Final key players", "Spanish playmakers in MLS"]
 featured_image: "/images/gil-vs-biel-hero-en.jpg"
 imageAlt: "KickPulse Final graphic splitting New England navy and red with Charlotte blue: Carles Gil vs Pep Biel, Eastern Conference Final"
 ---
 
-# Carles Gil vs Pep Biel: The Spanish Playmakers Who Could Decide the MLS Eastern Conference Final
+# Carles Gil vs Pep Biel: Who Decides the Eastern Conference Final?
 
 ![KickPulse Final graphic splitting New England navy and red with Charlotte blue: Carles Gil vs Pep Biel, Eastern Conference Final](/images/gil-vs-biel-hero-en.jpg "Carles Gil vs Pep Biel")
 
 Carles Gil and Pep Biel finished the 2026 regular season with 57 goal contributions between them. Both have also scored a late playoff winner. On Saturday, New England host Charlotte at Gillette Stadium for a place in MLS Cup, and both teams' attacks are built around these two Spanish No. 10s.
+
+**Carles Gil vs Pep Biel stats in one line:** Biel had more regular-season goal contributions (31 to 26), but Gil has the late playoff winners.
 
 **Quick Answer:** Biel had the bigger regular season, with 13 goals and a league-leading 18 assists against Gil's 13 goals and 13 assists. Gil has been more decisive in the playoffs, scoring 89th-minute winners in New England's last two games. Each has two playoff goals. Whichever midfield denies the other playmaker time on the ball is likely to control the game.
 
@@ -42,6 +44,9 @@ Carles Gil and Pep Biel finished the 2026 regular season with 57 goal contributi
 *CET and PKT kickoff times fall on the next day, Sunday 13 December.*
 
 For team news and the wider tactical picture, read our [New England vs Charlotte Eastern Conference Final preview](https://kickpulse-final.vercel.app/articles/new-england-vs-charlotte-eastern-conference-final-preview/).
+
+
+> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
 
 ## Why the Eastern Final Could Be Decided by Two Spanish Playmakers
 
@@ -108,6 +113,11 @@ Charlotte describe Biel as the central midfielder in their 4-3-3, orchestrating 
 ## KickPulse Final's Tactical Verdict
 
 *Opinion, not a statistical projection.* Biel was the better player across the full season. Gil is the one who has decided knockout games. At home, with Charlotte's centre-back Henry Kessler struggling with a hamstring issue and captain Tim Ream out, we give Gil's late-game threat a slight edge. If the final is tight going into the last ten minutes, the player more likely to settle it is Gil.
+
+
+## Related MLS Cup Playoffs coverage
+
+[Matt Turner vs Kahlina save stats](/articles/matt-turner-vs-kristijan-kahlina-eastern-conference-final/) · [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/) · [St. Louis's record at BC Place](/articles/st-louis-city-beat-vancouver-again-bc-place/) · [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) · [MLS live scores](https://kickpulse-football.vercel.app/mls-live-scores/)
 
 ## Frequently Asked Questions
 
