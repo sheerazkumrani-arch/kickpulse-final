@@ -72,6 +72,8 @@ There is a personal edge for the visiting coach as well: Digard, a former Nice h
 
 ## Head to head
 
+![head-to-head graphic: nice vs lens](/images/nice-vs-lens-preview-2026-h2h.jpg)
+
 The history favours the hosts. Nice are unbeaten in their last 10 home Ligue 1 meetings with Lens (six wins, four draws), their longest such run in the top flight. Lens did win the most recent major meeting, beating Nice 3-1 in last May's Coupe de France final, with Thauvin scoring once and setting up another.
 
 ## Prediction

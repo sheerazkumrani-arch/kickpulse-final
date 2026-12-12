@@ -36,6 +36,8 @@ translation: nice-vs-lens-preview-2026
 
 ## Dos versiones del Lens
 
+![Gráfico de forma: nice vs lens](/images/nice-vs-lens-preview-2026-form-es.jpg)
+
 El miércoles, el Lens goleó 4-0 al Bodø/Glimt y Florian Thauvin participó en los cuatro goles (dos goles y dos asistencias), uno de los resultados que se suman a [las mayores sorpresas de la Champions League 2026-27](/articles/champions-league-giant-killers-2026-27-es/).
 
 En liga, la situación es muy distinta. Fue solo su segunda victoria en ocho partidos oficiales. En la Ligue 1 ha ganado una vez en sus últimas cinco jornadas, y sus 17 puntos son el peor registro del club a estas alturas desde la 2014-15, temporada que terminó en descenso. Una caída enorme para el equipo que fue el mejor del resto tras el PSG el curso pasado.
@@ -63,6 +65,8 @@ El Niza no deja la portería a cero en casa desde hace seis partidos, y en siete
 Son bajas publicadas y alineaciones probables, no los onces oficiales, que se conocen una hora antes del inicio. Digard, exentrenador del Niza, vuelve al Allianz Riviera.
 
 ## Historial
+
+![Gráfico del historial: nice vs lens](/images/nice-vs-lens-preview-2026-h2h-es.jpg)
 
 El Niza suma diez partidos sin perder en casa ante el Lens en la Ligue 1 (seis victorias y cuatro empates). Sin embargo, el Lens ganó la final de la Copa de Francia 2026 por 3-1, con gol y asistencia de Thauvin.
 

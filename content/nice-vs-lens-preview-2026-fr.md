@@ -44,6 +44,8 @@ Il s'agit d'absences rapportées et de compositions probables, pas des onze offi
 
 ## Deux visages pour Lens
 
+![Graphique de forme: nice vs lens](/images/nice-vs-lens-preview-2026-form-fr.jpg)
+
 Mercredi, Lens a battu Bodø/Glimt 4-0 et Florian Thauvin a été impliqué dans les quatre buts (deux buts, deux passes décisives). Un résultat qui s'inscrit parmi les [grandes surprises de cette Ligue des champions 2026-27](/articles/champions-league-giant-killers-2026-27-fr/).
 
 En championnat, le tableau est bien plus sombre. Cette victoire n'était que la deuxième de Lens en huit matchs toutes compétitions confondues. En Ligue 1, les Sang et Or n'ont gagné qu'une fois lors de leurs cinq dernières journées, et leurs 17 points constituent le plus faible total du club à ce stade depuis 2014-2015, saison conclue par une relégation. Une chute brutale pour l'équipe qui avait terminé meilleure du reste derrière le PSG la saison dernière.
@@ -65,6 +67,8 @@ Nice marque beaucoup à domicile mais n'y a plus gardé sa cage inviolée depuis
 La première demi-heure sera donc décisive. Si Nice ouvre le score tôt, Lens devra courir après le résultat à l'extérieur. Si Lens résiste, les espaces pour Thauvin en contre pourraient s'ouvrir. Côté niçois, Elye Wahi est à surveiller : ses six derniers buts pour Nice ont tous été inscrits à l'Allianz Riviera. Battus 1-0 à Marseille dans le temps additionnel, les Aiglons sont à deux points du top 6.
 
 ## Face-à-face
+
+![Graphique du face-à-face: nice vs lens](/images/nice-vs-lens-preview-2026-h2h-fr.jpg)
 
 Nice reste invaincu lors de ses dix dernières réceptions de Lens en Ligue 1 (six victoires, quatre nuls). Mais Lens a remporté la dernière grande confrontation, la finale de la Coupe de France 2026 (3-1), avec un but et une passe décisive de Thauvin.
 
