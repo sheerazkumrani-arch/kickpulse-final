@@ -78,3 +78,5 @@ New England kept a clean sheet against Charlotte with Matt Turner in goal, and T
 Follow MLS Cup on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/). See also [Carles Gil vs Pep Biel stats](/articles/carles-gil-vs-pep-biel-eastern-conference-final/).
 
 *Sources: Canadian Soccer Daily, Daily Hive, ESPN, Vavel, Whitecaps FC. By Sheeraz Khan.*
+
+*Player focus: [Brian White's 2026 playoffs, round by round](/articles/brian-white-whitecaps-2026-playoffs-goals/).*

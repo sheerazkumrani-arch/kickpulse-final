@@ -69,3 +69,5 @@ Vancouver a perdu la finale l'an dernier face à l'Inter Miami de Messi ; New En
 Suivez la finale sur [KickPulse Live MLS](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 *Sources : Canadian Soccer Daily, Daily Hive, ESPN, Vavel, Whitecaps FC. Par Sheeraz Khan.*
+
+*Portrait : [les play-offs 2026 de Brian White](/articles/brian-white-whitecaps-2026-playoffs-goals-fr/).*
