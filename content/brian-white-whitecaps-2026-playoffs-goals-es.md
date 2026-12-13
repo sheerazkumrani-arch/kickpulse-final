@@ -58,10 +58,12 @@ White juega con **Estados Unidos**. Nacido el 3 de febrero de 1996 en Flemington
 
 ## Lo que viene: la final de la MLS Cup
 
-Vancouver recibe a New England en el BC Place el **viernes 18 de diciembre a las 19:00 PT** (22:00 ET; sábado 19 a las 04:00 en España y 08:00 PKT), la primera MLS Cup en Vancouver. Enfrente tendrá a la defensa de New England, imbatida ante Charlotte (lee nuestra [crónica del New England 2-0 Charlotte](/articles/new-england-2-0-charlotte-harrison-mls-cup-final-es/)).
+Vancouver recibe a New England en el BC Place el **viernes 18 de diciembre a las 18:00 PT** (21:00 ET; sábado 19 a las 03:00 en España y 07:00 PKT), la primera MLS Cup en Vancouver. Enfrente tendrá a la defensa de New England, imbatida ante Charlotte (lee nuestra [crónica del New England 2-0 Charlotte](/articles/new-england-2-0-charlotte-harrison-mls-cup-final-es/)).
 
 **Opinión KickPulse:** White no es el jugador más creativo de Vancouver, pero sí el más decisivo. Si Vancouver marca primero el viernes, es probable que sea él.
 
 Más análisis en nuestra [sección de jugadores](/topics/players/). Sigue la final en [KickPulse Live MLS](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 *Fuentes: MLSsoccer.com, Whitecaps FC, Canadian Soccer Daily, Daily Hive, Fox Sports, Transfermarkt. Por Sheeraz Khan.*
+
+*Perfil: [Jack Harrison, el arte de hacer marcar a los demás](/articles/jack-harrison-mls-playoff-revival-2026-es/).*

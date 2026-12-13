@@ -47,7 +47,9 @@ For the wider picture, start with our [Vancouver vs St. Louis Western Conference
 ![KickPulse Final results card: Vancouver 1-3 St. Louis on 5 September and St. Louis 0-0 Vancouver on 14 October 2026](/images/stl-van-bc-place-results-en.jpg "Can St. Louis CITY Repeat Their Vancouver Upset: head-to-head results")
 
 
-> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
+
+
+> **Result (12 December 2026):** Vancouver beat St. Louis 2-0 at BC Place, with two goals from Brian White. [Read the match report](/articles/vancouver-2-0-st-louis-brian-white-mls-cup-final/).
 
 ## Why Vancouver Should Be Concerned About St. Louis
 
@@ -145,3 +147,5 @@ To repeat the upset, St. Louis need three things. They have to keep Vancouver's 
 **Sources:** St. Louis CITY SC match reports (5 Sep, 14 Oct 2026) and Western Conference Final preview; MLSsoccer.com; Vancouver Whitecaps FC; Canadian Soccer Daily; TSN. Records are as reported by the clubs and MLS and have not been independently checked.
 
 More football coverage: [KickPulse Final](https://kickpulse-final.vercel.app/)
+
+*Manager focus: [Jesper Sørensen, from Danish setbacks to MLS success](/articles/jesper-sorensen-vancouver-tactics-2026/).*

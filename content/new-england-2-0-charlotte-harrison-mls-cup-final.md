@@ -77,10 +77,9 @@ It was Charlotte's first conference final. Midfielder Ashley Westwood said watch
 
 ![MLS Cup 2026 on 18 December: BC Place if Vancouver win, Gillette Stadium if St. Louis win](/images/new-england-2-0-charlotte-harrison-mls-cup-final-whats-next.jpg)
 
-New England will play MLS Cup on **Friday 18 December**, against the winner of Vancouver Whitecaps vs St. Louis CITY. Where it is played depends on that result:
+New England will play MLS Cup on **Friday 18 December**, against Vancouver Whitecaps.
 
-- If **Vancouver** win, the final is at **BC Place**.
-- If **St. Louis** win, New England **host at Gillette Stadium**.
+**Confirmed:** Vancouver beat St. Louis 2-0, so New England travel to **BC Place** on 18 December (6 pm PT, 07:00 PKT Saturday). Read our [Vancouver 2-0 St. Louis report](/articles/vancouver-2-0-st-louis-brian-white-mls-cup-final/).
 
 Our guide [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) explains the rule.
 
@@ -93,3 +92,5 @@ The history is the weight New England carry. They have reached five previous fin
 Follow MLS Cup on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 *Sources: MLSsoccer.com match report and Jack Harrison feature, Charlotte FC full-time report, ESPN, bein Sports. By Sheeraz Khan.*
+
+*Player focus: [Jack Harrison: The Art of Making Others Score](/articles/jack-harrison-mls-playoff-revival-2026/).*

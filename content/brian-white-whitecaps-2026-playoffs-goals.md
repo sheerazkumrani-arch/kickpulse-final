@@ -53,7 +53,7 @@ The Whitecaps can win without him, as Real Salt Lake found out. But with White, 
 
 He is the finisher at the end of a creative front four with Gauld, Müller and Caicedo. Those three create; White occupies centre-backs and attacks the space in front of goal. Against St. Louis, both his goals came from that role: one from a cross, one from staying in the box when others would have dropped off.
 
-The numbers explain his value. Vancouver are 37 wins, one defeat and five draws in MLS when they score first under Jesper Sørensen, and White is the player most likely to provide that first goal.
+The numbers explain his value. Vancouver are 37 wins, five draws and one defeat in MLS when scoring first under Jesper Sørensen (club figures, as of 12 December 2026), and White is the player most likely to provide that first goal.
 
 ## His 2026 season in numbers
 
@@ -77,7 +77,7 @@ White plays for the **United States**. Born on 3 February 1996 in Flemington, Ne
 
 ## What comes next: MLS Cup 2026
 
-Vancouver host New England at BC Place on **Friday 18 December, 7 pm PT** (08:00 PKT, Saturday 19 December). It is the first MLS Cup ever held in Vancouver. The Whitecaps lost last year's final 3-1 to Inter Miami; New England have lost all five of their previous finals, as we explain in [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/). Our [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) guide explains why Vancouver are at home.
+Vancouver host New England at BC Place on **Friday 18 December, 6 pm PT** (07:00 PKT, Saturday 19 December). It is the first MLS Cup ever held in Vancouver. The Whitecaps lost last year's final 3-1 to Inter Miami; New England have lost all five of their previous finals, as we explain in [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/). Our [Who will host MLS Cup 2026?](/articles/who-will-host-mls-cup-2026/) guide explains why Vancouver are at home.
 
 White's direct opponent will be a New England defence that shut out Charlotte, with Matt Turner behind it. Read how they got there in our [New England 2-0 Charlotte report](/articles/new-england-2-0-charlotte-harrison-mls-cup-final/) and our [Matt Turner vs Kahlina save stats](/articles/matt-turner-vs-kristijan-kahlina-eastern-conference-final/).
 
@@ -88,3 +88,7 @@ White's direct opponent will be a New England defence that shut out Charlotte, w
 More player analysis in our [players section](/topics/players/), and earlier BC Place context in [how St. Louis beat Vancouver at BC Place](/articles/st-louis-city-beat-vancouver-again-bc-place/). Follow MLS Cup on [KickPulse Live MLS](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 *Sources: MLSsoccer.com, Whitecaps FC, Canadian Soccer Daily, Daily Hive, Sportsnet, ESPN, Fox Sports, Transfermarkt, Wikipedia (MLS Cup 2026). By Sheeraz Khan.*
+
+*Player focus: [Jack Harrison: The Art of Making Others Score](/articles/jack-harrison-mls-playoff-revival-2026/).*
+
+*Manager focus: [Jesper Sørensen, from Danish setbacks to MLS success](/articles/jesper-sorensen-vancouver-tactics-2026/).*

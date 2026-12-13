@@ -31,7 +31,9 @@ imageAlt: "KickPulse Final graphic showing the four possible MLS Cup 2026 final 
 **Quick Answer:** The finalist with more regular-season points hosts MLS Cup. Vancouver (64) host against anyone. New England (58) host against St. Louis. Charlotte (54) host against St. Louis on goal difference, because the two clubs are level on points and wins.
 
 
-> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
+
+
+> **Confirmed (13 December 2026):** Vancouver beat St. Louis 2-0 and will host New England in MLS Cup 2026 at BC Place on Friday 18 December (6 pm PT, 07:00 PKT Saturday). [Read the match report](/articles/vancouver-2-0-st-louis-brian-white-mls-cup-final/).
 
 ## How Is the MLS Cup Final Host Determined?
 
@@ -112,3 +114,5 @@ For the Saturday semi-finals in your time zone, see our [Conference Finals kicko
 **Sources:** MLSsoccer.com (hosting rules and scenarios); CBS Sports, Fox Sports and FBref (standings); NBC Sports Philadelphia and Applescoop (kickoff and broadcast reports). Records are as reported and have not been independently checked.
 
 More football coverage: [KickPulse Final](https://kickpulse-final.vercel.app/)
+
+*Manager focus: [Jesper Sørensen, from Danish setbacks to MLS success](/articles/jesper-sorensen-vancouver-tactics-2026/).*

@@ -20,7 +20,7 @@ image_alt: "White on top again: Vancouver 2-0 St. Louis, Western Conference cham
 
 ![White on top again: Vancouver 2-0 St. Louis, Western Conference champions](/images/vancouver-2-0-st-louis-brian-white-mls-cup-final-hero.jpg)
 
-**Quick Answer:** Vancouver Whitecaps beat St. Louis CITY 2-0 in the Western Conference Final at BC Place on 12 December 2026, with Brian White scoring in the 7th and 62nd minutes in front of 50,240 fans. Vancouver host New England Revolution in MLS Cup 2026 on Friday 18 December at 7 pm PT (08:00 PKT Saturday). Neither club has won MLS Cup.
+**Quick Answer:** Vancouver Whitecaps beat St. Louis CITY 2-0 in the Western Conference Final at BC Place on 12 December 2026, with Brian White scoring in the 7th and 62nd minutes in front of 50,240 fans. Vancouver host New England Revolution in MLS Cup 2026 on Friday 18 December at 6 pm PT (07:00 PKT Saturday). Neither club has won MLS Cup.
 
 ## A dream start, and a striker who always scores against St. Louis
 
@@ -60,9 +60,9 @@ That question, which we answered in [Who will host MLS Cup 2026?](/articles/who-
 | Match | Vancouver Whitecaps vs New England Revolution |
 | Venue | BC Place, Vancouver |
 | Date | Friday 18 December 2026 |
-| Kickoff | 7 pm PT · 10 pm ET |
-| UK | 03:00, Saturday 19 December |
-| Pakistan | 08:00 PKT, Saturday 19 December |
+| Kickoff | 6 pm PT · 9 pm ET |
+| UK | 02:00, Saturday 19 December |
+| Pakistan | 07:00 PKT, Saturday 19 December |
 | Watch | Apple TV |
 
 Both clubs are chasing a first title. Vancouver lost last year's final to Lionel Messi's Inter Miami; New England have lost all five of their previous finals, as we explained in [Has New England ever won MLS Cup?](/articles/new-england-revolution-mls-cup-final-history/). New England reached the final by beating Charlotte, in a game decided by Jack Harrison: read our [New England 2-0 Charlotte report](/articles/new-england-2-0-charlotte-harrison-mls-cup-final/).
@@ -80,3 +80,5 @@ Follow MLS Cup on [KickPulse Live MLS scores](https://kickpulse-football.vercel.
 *Sources: Canadian Soccer Daily, Daily Hive, ESPN, Vavel, Whitecaps FC. By Sheeraz Khan.*
 
 *Player focus: [Brian White's 2026 playoffs, round by round](/articles/brian-white-whitecaps-2026-playoffs-goals/).*
+
+*Manager focus: [Jesper Sørensen, from Danish setbacks to MLS success](/articles/jesper-sorensen-vancouver-tactics-2026/).*

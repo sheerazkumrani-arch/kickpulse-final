@@ -21,7 +21,7 @@ translation: vancouver-2-0-st-louis-brian-white-mls-cup-final
 
 ![White encore décisif : Vancouver 2-0 St. Louis](/images/vancouver-2-0-st-louis-brian-white-mls-cup-final-hero-fr.jpg)
 
-**Réponse rapide :** les Vancouver Whitecaps ont battu St. Louis CITY 2-0 en finale de la Conférence Ouest au BC Place, le 12 décembre 2026, grâce à un doublé de Brian White (7e, 62e) devant 50 240 spectateurs. Vancouver recevra New England en finale de MLS Cup le vendredi 18 décembre à 19h PT (samedi 19 à 04h00 à Paris, 08h00 PKT). Aucun des deux clubs n'a jamais remporté la MLS Cup.
+**Réponse rapide :** les Vancouver Whitecaps ont battu St. Louis CITY 2-0 en finale de la Conférence Ouest au BC Place, le 12 décembre 2026, grâce à un doublé de Brian White (7e, 62e) devant 50 240 spectateurs. Vancouver recevra New England en finale de MLS Cup le vendredi 18 décembre à 18h PT (samedi 19 à 03h00 à Paris, 07h00 PKT). Aucun des deux clubs n'a jamais remporté la MLS Cup.
 
 ## Un départ rêvé et un buteur qui marque toujours contre St. Louis
 
@@ -56,9 +56,9 @@ Avec plus de points en saison régulière, Vancouver reçoit New England au BC P
 |---|---|
 | Affiche | Vancouver Whitecaps – New England Revolution |
 | Stade | BC Place, Vancouver |
-| Date | Vendredi 18 décembre 2026, 19h PT |
-| France | Samedi 19 décembre, 04h00 |
-| Pakistan | Samedi 19 décembre, 08h00 PKT |
+| Date | Vendredi 18 décembre 2026, 18h PT |
+| France | Samedi 19 décembre, 03h00 |
+| Pakistan | Samedi 19 décembre, 07h00 PKT |
 
 Vancouver a perdu la finale l'an dernier face à l'Inter Miami de Messi ; New England a perdu ses cinq finales précédentes. Les Revolution se sont qualifiés grâce à Jack Harrison : lisez notre [compte rendu New England 2-0 Charlotte](/articles/new-england-2-0-charlotte-harrison-mls-cup-final-fr/).
 
