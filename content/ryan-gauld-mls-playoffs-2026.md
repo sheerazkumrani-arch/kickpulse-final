@@ -10,6 +10,12 @@ keywords: "Ryan Gauld playoff assists 2026"
 tags: ["Ryan Gauld", "Vancouver Whitecaps", "MLS Playoffs 2026", "Western Conference Final"]
 image: "/images/ryan-gauld-playoffs-hero.jpg"
 lang: "en"
+profile_nat: "SC"
+profile_nationality: "Scottish"
+profile_club: "Vancouver Whitecaps"
+profile_stats: "2026 MLS Cup Playoffs: 1 goal, 3 assists (per article)"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 # Ryan Gauld's Remarkable MLS Playoff Performances

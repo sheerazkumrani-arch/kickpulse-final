@@ -3,9 +3,9 @@
 const fs = require("fs"), path = require("path"), { execSync } = require("child_process");
 const ROOT = path.join(__dirname, ".."), C = path.join(ROOT, "content"), D = path.join(ROOT, "dist");
 const fx = {
-  "zz-test-manager-alpha-bravo-profile.md": "---\ntitle: Alpha Bravo profile\ndescription: Temporary manager classification fixture for automated regression testing.\ndate: 2026-12-13\ntime: \"12:00\"\nlang: en\ncontent_type: profile\nmanagers: [\"Alpha Bravo\", \"Mauricio Pochettino\"]\n---\nTest fixture.\n",
-  "zz-test-explicit-subject-report.md": "---\ntitle: Test match report\ndescription: Temporary explicit subject fixture for automated regression testing.\ndate: 2026-12-13\ntime: \"12:01\"\nlang: en\nprimary_subject: Zéta Ñoño\nplayers: [\"Zéta Ñoño\", \"Lamine Yamal\"]\n---\nTest fixture.\n",
-  "zz-test-samu-word-in-url.md": "---\ntitle: Samu word only\ndescription: Temporary incidental subject fixture for automated regression testing.\ndate: 2026-12-13\ntime: \"12:02\"\nlang: en\nplayers: [\"Lamine Yamal\"]\n---\nTest fixture.\n",
+  "zz-test-manager-alpha-bravo-profile.md": "---\ntitle: Alpha Bravo profile\ndate: 2026-12-13\ntime: \"12:00\"\nlang: en\ncontent_type: profile\nmanagers: [\"Alpha Bravo\", \"Mauricio Pochettino\"]\n---\nTest fixture.\n",
+  "zz-test-explicit-subject-report.md": "---\ntitle: Test match report\ndate: 2026-12-13\ntime: \"12:01\"\nlang: en\nprimary_subject: Zéta Ñoño\nplayers: [\"Zéta Ñoño\", \"Lamine Yamal\"]\n---\nTest fixture.\n",
+  "zz-test-samu-word-in-url.md": "---\ntitle: Samu word only\ndate: 2026-12-13\ntime: \"12:02\"\nlang: en\nplayers: [\"Lamine Yamal\"]\n---\nTest fixture.\n",
 };
 const run = () => execSync("node build.js", { cwd: ROOT, env: { ...process.env, PN_REPORT: "1" }, stdio: "pipe" });
 const fail = []; const ok = (c, m) => { if (!c) fail.push(m); };

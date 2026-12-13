@@ -19,6 +19,12 @@ teams: "Barcelona"
 players: "Lamine Yamal"
 season: "2026-27"
 seo_title: "Lamine Yamal Injury: How Long Is He Out?"
+profile_nat: "ES"
+profile_nationality: "Spanish"
+profile_club: "Barcelona"
+profile_honours: "Kopa Trophy 2024, 2025 and 2026 (first three-time winner)"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 > **Quick answer:** Lamine Yamal will miss Barcelona's remaining fixtures in 2026 with a minor right hamstring injury, confirmed by the club on 3 December. He is expected back in training only after the Christmas break. The next matches he misses are Celta Vigo (5 Dec, 1:00 AM PKT) and Manchester City in the Champions League (8 Dec, 1:00 AM PKT).

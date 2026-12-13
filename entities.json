@@ -1,5 +1,5 @@
 {
- "_README": "Names that build.js recognises in an article's title, file name, description and tags (English articles; translations inherit from their English version). Explicit top-block lines (teams:, players:, managers:) always win. Add a name when you start covering it. 'about' is a short neutral label shown on the Players / Managers pages - keep it factual. 'league' is used ONLY as a last-resort guess when an article names no competition at all.",
+ "_README": "Names that build.js recognises in an article's title, file name, description and tags (English articles; translations inherit from their English version). Explicit top-block lines (teams:, players:, managers:) always win. Add a name when you start covering it. 'about' is a short neutral label shown on the Players / Managers pages - keep it factual. 'league' is used ONLY as a last-resort guess when an article names no competition at all. V2: profiles may also come from article front matter (profile_*, kit_* fields; see METADATA_EXAMPLE). Kits render only with kit_source. optional 'profile' per player/manager: nat (ISO-2), nationality, club, role/position, since (YYYY-MM), born, start, career[], honours[], highlights[], stats, kit{primary,secondary,pattern: plain|stripes|halves|hoop|sash,note}, sources, asof. Only listed facts are shown.",
  "teams": {
   "Barcelona": {
    "league": "La Liga",
@@ -528,6 +528,84 @@
     "evander"
    ],
    "about": "FC Cincinnati midfielder."
+  },
+  "Brian White": {
+   "aliases": [],
+   "profile": {
+    "nat": "US",
+    "nationality": "American",
+    "position": "Striker",
+    "club": "Vancouver Whitecaps",
+    "born": "3 February 1996, Flemington, New Jersey",
+    "stats": "2026: 20 MLS regular-season goals; 2 goals in the West final",
+    "highlights": [
+     "First player of Vancouver's MLS era to 100 goals in all competitions"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
+  },
+  "Jack Harrison": {
+   "aliases": [],
+   "profile": {
+    "nat": "ENG",
+    "nationality": "English",
+    "position": "Winger",
+    "club": "New England Revolution",
+    "since": "2026-07",
+    "born": "Stoke-on-Trent",
+    "career": [
+     "New York City FC (14 goals in 55 league games, 2016-17)",
+     "Manchester City (2018, no appearances)",
+     "Middlesbrough and Leeds United (loans)",
+     "Leeds United, permanent 2021",
+     "Everton (loan, two seasons)",
+     "Fiorentina (loan, 2026)",
+     "New England Revolution, from 25 Jul 2026"
+    ],
+    "highlights": [
+     "2 assists and man of the match, 2026 East final"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
+  },
+  "David Jurásek": {
+   "aliases": [],
+   "profile": {
+    "nat": "CZ",
+    "nationality": "Czech",
+    "position": "Left-back",
+    "club": "Slavia Prague",
+    "born": "7 August 2000",
+    "career": [
+     "Mladá Boleslav",
+     "Slavia Prague, from Feb 2022",
+     "Benfica, July 2023",
+     "Slavia Prague (return)"
+    ],
+    "highlights": [
+     "2 goals and an assist, Bayern 3-5 Slavia, 8 Dec 2026",
+     "UEFA Player of the Match"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
+  },
+  "Raphinha": {
+   "aliases": [],
+   "profile": {
+    "nat": "BR",
+    "nationality": "Brazilian",
+    "position": "Forward",
+    "club": "Barcelona",
+    "stats": "2026-27 La Liga: 21 goals (StatMuse, 8 Dec 2026)",
+    "highlights": [
+     "Winner vs Manchester City, 2-1, 8 Dec 2026"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
   }
  },
  "managers": {
@@ -602,6 +680,78 @@
     "jorge jesus"
    ],
    "about": "Portugal head coach in our Nations League coverage."
+  },
+  "Jesper Sørensen": {
+   "aliases": [],
+   "profile": {
+    "nat": "DK",
+    "nationality": "Danish",
+    "club": "Vancouver Whitecaps",
+    "role": "head coach",
+    "since": "2025-01",
+    "start": "2009 (AGF assistant)",
+    "career": [
+     "AGF, assistant, 2009-2013",
+     "Silkeborg, head coach, until Dec 2014",
+     "Brøndby, until Dec 2024",
+     "Vancouver Whitecaps, from 14 Jan 2025"
+    ],
+    "highlights": [
+     "Club-record 63 points (2025) then 64 (2026)",
+     "2026 MLS Cup final"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
+  },
+  "Marko Mitrović": {
+   "aliases": [],
+   "profile": {
+    "nat": "RS",
+    "nationality": "Serbian",
+    "club": "New England Revolution",
+    "role": "head coach",
+    "since": "2025-11",
+    "born": "8 July 1978, Belgrade",
+    "start": "Serbia youth teams (assistant)",
+    "career": [
+     "Serbia U-19/U-20, assistant (2015 U-20 World Cup winners)",
+     "Chicago Fire, assistant, 2016-2019",
+     "USA U-19 (2022), U-23 (2023-24), U-20 (2025)",
+     "New England Revolution, from 7 Nov 2025"
+    ],
+    "highlights": [
+     "New England: 36 points (2025) to 58 (2026)",
+     "2026 MLS Cup final"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
+  },
+  "Rúben Amorim": {
+   "aliases": [],
+   "profile": {
+    "nat": "PT",
+    "nationality": "Portuguese",
+    "club": "AC Milan",
+    "role": "head coach",
+    "since": "2026-06",
+    "career": [
+     "Sporting CP",
+     "Manchester United, dismissed Jan 2026",
+     "AC Milan, from June 2026"
+    ],
+    "honours": [
+     "Portuguese titles with Sporting CP"
+    ],
+    "highlights": [
+     "Sporting 4-1 Manchester City",
+     "2025 Europa League final (Man United)",
+     "10 wins in 14 Serie A games at Milan"
+    ],
+    "sources": "KickPulse profile article and sources cited in it",
+    "asof": "13 December 2026"
+   }
   }
  }
 }

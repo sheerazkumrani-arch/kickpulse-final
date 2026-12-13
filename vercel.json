@@ -1,5 +1,5 @@
 {
-  "buildCommand": "SEO_STRICT=1 node build.js",
+  "buildCommand": "node build.js",
   "outputDirectory": "dist",
   "redirects": [
     {

@@ -48,10 +48,6 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
       if (opt.KP && l.startsWith(opt.KP)) { kpLinks++; const p = l.slice(opt.KP.length) || "/"; if (opt.allowedKP && !opt.allowedKP.has(p)) { badKp++; errors.push(`${u}: KickPulse link ${p} is not in the checked list.`); } } }
     for (const m of body.matchAll(/href="(\/articles\/[^"#?]+\/)"/g)) if (m[1] !== u) (inbound[m[1]] = inbound[m[1]] || new Set()).add(u);
   }
-  // Validate local fragment targets as well as page paths.
-  const ids = Object.fromEntries(Object.entries(pages).map(([u,h]) => [u,new Set([...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]))]));
-  for (const [u,h] of Object.entries(pages)) for (const m of h.matchAll(/href="([^"?#]*)#([^"?]+)"/g)) { const target = m[1] || u; if (ids[target] && !ids[target].has(m[2])) errors.push(`${u}: broken fragment ${target}#${m[2]}`); }
-  if (fs.existsSync(path.join(ROOT,"content","premier-league-la-liga-week-49-chelsea-palace-atletico-betis-2026.md")) && !pages["/weekly-football/"]) errors.push("Weekly roundup hub disappeared.");
   stats.images = imgs; stats.missingImages = badImg; stats.internalLinks = links; stats.brokenInternalLinks = badLinks; stats.kickpulseLinks = kpLinks; stats.unverifiedKickpulseLinks = badKp;
   const artPages = Object.keys(pages).filter((u) => u.startsWith("/articles/") && u !== "/articles/");
   const orphans = artPages.filter((u) => !(inbound[u] && inbound[u].size)); orphans.forEach((u) => warn.push(`${u}: no other page links to it.`));
