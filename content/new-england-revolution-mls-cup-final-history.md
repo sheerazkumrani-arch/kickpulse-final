@@ -30,6 +30,9 @@ New England Revolution have played in five MLS Cup finals and lost all five. No 
 
 **Quick Answer:** No, New England Revolution have never won MLS Cup. They lost the finals of 2002, 2005, 2006, 2007 and 2014: three to the LA Galaxy and two to the Houston Dynamo. Each defeat was by a single goal or on penalties. Their last final was in 2014.
 
+
+> **Update (12 December 2026):** New England beat Charlotte 2-0 to reach their sixth MLS Cup final, on 18 December. [Read the match report](/articles/new-england-2-0-charlotte-harrison-mls-cup-final/).
+
 ## Have New England Revolution Ever Won MLS Cup?
 
 No. MLS records list New England with five appearances and no wins, the most final appearances of any club still waiting for the title. The club's major trophies are the 2007 US Open Cup and the 2008 SuperLiga, both under Steve Nicol, plus the 2021 Supporters' Shield. *This is an evergreen page and will be updated after the Eastern Conference Final and MLS Cup.*

@@ -44,7 +44,9 @@ Matt Turner and Kristijan Kahlina both played all 3,060 regular-season minutes i
 *CET and PKT kickoff times fall on the next day.*
 
 
-> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
+
+
+> **Result (12 December 2026):** New England beat Charlotte 2-0 and Matt Turner kept a clean sheet. [Read the match report](/articles/new-england-2-0-charlotte-harrison-mls-cup-final/).
 
 ## Why Goalkeeping Could Decide the Eastern Final
 

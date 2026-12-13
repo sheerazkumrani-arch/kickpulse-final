@@ -46,7 +46,9 @@ Carles Gil and Pep Biel finished the 2026 regular season with 57 goal contributi
 For team news and the wider tactical picture, read our [New England vs Charlotte Eastern Conference Final preview](https://kickpulse-final.vercel.app/articles/new-england-vs-charlotte-eastern-conference-final-preview/).
 
 
-> **Status (13 December 2026, 02:30 PKT):** both conference finals are still to be played. New England vs Charlotte kicks off at 04:30 PKT (18:30 ET, 12 Dec) and Vancouver vs St. Louis at 07:00 PKT (21:00 ET). This article will be updated with the result.
+
+
+> **Result (12 December 2026):** New England beat Charlotte 2-0. Jack Harrison, not Gil or Biel, made the difference with two assists. [Read the match report](/articles/new-england-2-0-charlotte-harrison-mls-cup-final/).
 
 ## Why the Eastern Final Could Be Decided by Two Spanish Playmakers
 
