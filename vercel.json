@@ -111,6 +111,21 @@
       "source": "/champions-league-matchday-6-preview-december-2026{/}?",
       "destination": "/articles/champions-league-matchday-6-preview-december-2026/",
       "permanent": true
+    },
+    {
+      "source": "/live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/soccer-live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/soccer-live-scores/",
+      "permanent": true
+    },
+    {
+      "source": "/real-madrid-live-score{/}?",
+      "destination": "https://kickpulse-football.vercel.app/real-madrid-live-score/",
+      "permanent": true
     }
   ],
   "trailingSlash": true

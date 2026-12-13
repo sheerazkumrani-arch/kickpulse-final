@@ -14,6 +14,8 @@ season: 2026-27
 keywords: [ruben amorim ac milan tactics, ac milan 3-4-2-1 formation, amorim milan record 2026, sporting 4-1 man city tactics]
 image: /images/ruben-amorim-ac-milan-tactics-record-2026-hero.jpg
 image_alt: "The Amorim Blueprint: from Sporting to AC Milan, 10 wins in 14 Serie A games"
+primary_subject: "Rúben Amorim"
+managers: ["Rúben Amorim"]
 ---
 
 # From Sporting to AC Milan: How Rúben Amorim Is Rebuilding His Reputation Through Tactical Intelligence

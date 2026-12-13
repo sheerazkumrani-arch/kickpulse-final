@@ -1,8 +1,8 @@
 ---
 title: Privacy policy
-description: How Pitchside Notes handles visitor data: Vercel Analytics without cookies, Google Fonts, the ESPN live score box, email, and no ads.
+description: Privacy information for Pitchside Notes, including hosting, analytics, fonts, live score feeds, external links and contact details.
 url: /privacy-policy/
-updated: 2026-11-24
+updated: 2026-12-13
 ---
 This page explains, in plain language, what happens to your data when you visit Pitchside Notes (kickpulse-final.vercel.app). The site is run by Sheeraz Khan. Contact: [s.khanu1988@gmail.com](mailto:s.khanu1988@gmail.com).
 
@@ -39,3 +39,7 @@ If you email me, I use your message and email address only to reply to you. I do
 ## Changes
 
 If I add advertising (for example Google AdSense) or anything that uses cookies, I will update this page before it starts. The date at the top shows the last update.
+
+## Sister website
+
+Links to [KickPulse Live](https://kickpulse-football.vercel.app/) take you to a separate website. This notice describes Pitchside Notes; consult the destination website for its own privacy information.

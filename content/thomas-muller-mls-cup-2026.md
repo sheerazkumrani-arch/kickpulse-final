@@ -10,6 +10,13 @@ keywords: "Thomas Müller MLS Cup 2026"
 tags: ["Thomas Müller", "Vancouver Whitecaps", "MLS Cup 2026", "Western Conference Final"]
 image: "/images/thomas-muller-mls-cup-hero.jpg"
 lang: "en"
+profile_nat: "DE"
+profile_nationality: "German"
+profile_club: "Vancouver Whitecaps"
+profile_since: "2025-08"
+profile_highlights: "Lost the 2025 MLS Cup final with Vancouver to Inter Miami|2026 MLS Cup final"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 # Thomas Müller's Unfinished MLS Cup Business

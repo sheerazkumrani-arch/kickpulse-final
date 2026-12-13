@@ -124,6 +124,10 @@ While Madrid dominated, smaller clubs caused shocks elsewhere: read our [Champio
 
 On the same night, Porto won at Anfield for the first time: read our [Liverpool 1-2 Porto report](https://kickpulse-final.vercel.app/articles/liverpool-vs-porto-match-report-2026/). Arsenal's next opponents, Real Betis, drew 0-0 with Como: see the [Real Betis 0-0 Como report](https://kickpulse-final.vercel.app/articles/real-betis-vs-como-match-report-2026/). 
 
+## Related reading
+
+- [Champions League Matchday 6 preview](/articles/champions-league-matchday-6-preview-december-2026/)
+
 ## Frequently Asked Questions
 
 **What was the score in Arsenal vs Real Madrid?**

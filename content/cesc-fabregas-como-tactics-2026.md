@@ -20,6 +20,14 @@ season: "2026-27"
 tags: ["Managers", "Tactical Analysis", "Como", "Cesc Fàbregas", "Champions League"]
 featured_image: "/images/fabregas-como-tactics-hero-en.jpg"
 imageAlt: "Cesc Fàbregas tactics graphic showing Como 4th in the Champions League, a 4-1 win over Manchester United and a record 9-1 win at Lens"
+profile_nat: "ES"
+profile_nationality: "Spanish"
+profile_club: "Como"
+profile_role: "head coach"
+profile_start: "Joined Como in 2022, initially as a player"
+profile_highlights: "Took Como from Serie B to the Champions League"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 # Cesc Fàbregas: How Como's Coach Built a Champions League Contender From Serie B

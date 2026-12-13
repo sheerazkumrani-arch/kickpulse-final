@@ -14,6 +14,12 @@ season: 2026
 keywords: [brian white 2026 playoffs, brian white goals 2026, brian white usmnt, brian white vs st louis record, brian white whitecaps stats]
 image: /images/brian-white-whitecaps-2026-playoffs-goals-hero.jpg
 image_alt: "Brian White, the striker who carried Vancouver to MLS Cup 2026"
+primary_subject: "Brian White"
+players: ["Brian White"]
+card_type: stats
+card_metrics: "West final goals=2|Result=2-0 W"
+card_source: "MLSsoccer.com; ESPN"
+card_asof: "12 December 2026"
 ---
 
 # Brian White's 2026 Playoffs: How Vancouver's Striker Turned an Injury Scare Into an MLS Cup Final

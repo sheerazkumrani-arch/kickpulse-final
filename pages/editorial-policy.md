@@ -1,50 +1,38 @@
 ---
-title: Editorial policy
-description: How Sheeraz Khan researches, writes and checks Pitchside Notes articles, how Claude is used as an assistant, and how mistakes are corrected.
+title: Editorial Standards and Corrections Policy
+seo_title: Editorial Standards & Corrections
+description: How Pitchside Notes researches football match reports, checks statistics and timelines, uses AI assistance and corrects published articles.
 url: /editorial-policy/
-updated: 2026-11-24
+updated: 2026-12-13
 ---
-Pitchside Notes is written by one person, [Sheeraz Khan](/author/sheeraz-khan/). This page explains honestly how articles are made. I started writing recently and I am still improving.
+I'm [Sheeraz Khan](/author/sheeraz-khan/), the independent publisher behind Pitchside Notes by KickPulse. Football is something I love, but that doesn't mean I always get everything right. Here is how I research, write and correct my articles.
 
-## Research
+## Before I Write
 
-Before writing, I research the teams myself. I look at:
+I look at recent form, team news, head-to-head records and how teams approach a match. I use official announcements, match reports and trusted football sources, including ESPN and BBC Sport. I also watch matches when I can. If I cannot confirm a statistic or a quote, I leave it out or explain what is uncertain.
 
-- each team's recent form,
-- how they play (attacking or defensive football) and their strategy,
-- the head-to-head history,
-- how they performed in big matches before, for example how a team handled similar pressure.
+## How I Use AI
 
-For facts like scores, lineups, dates, kick-off times and tables, I use ESPN, BBC Sport and other reliable sports websites. I also watch many of the big matches myself. If I use a quote, it comes from a named source.
+I use AI and digital tools to help with research, drafting, translations and graphics. They are not sources of evidence on their own. I am responsible for checking the facts and for what appears under my name.
 
-## How I use AI (Claude)
+## Facts and Opinions
 
-I use Claude only as an assistant. It helps me with ideas, with improving my draft, and with making Urdu versions of my articles and suggestions in Urdu. I explain what I want to write, Claude gives ideas or suggestions, and then I write the points in my own way.
+A score is a fact. My explanation of why a team won is analysis. I try to make that difference clear. I have my favourite players and clubs, but their performances deserve the same scrutiny as anyone else's. My predictions are opinions, not betting advice.
 
-AI is not the final editor. The analysis and the final decisions are mine.
+## Pictures and Translations
 
-## Checking before publishing
-
-After writing, I check the article again and again myself before I publish: whether the facts are correct, how it is written, and whether the analysis makes sense.
-
-## Pictures
-
-I make the analysis graphics myself with Canva. They show things like how many goals a team has conceded, how strong the attack and defence of both teams are, and how many goals might be scored.
-
-## Predictions
-
-Predictions are my own opinion based on the research above. They are not betting advice.
+I use original graphics to explain statistics, career journeys and tactics. Illustrative diagrams are not official tracking data. I aim to respect copyright when using third-party material. When I publish translations, I aim to keep the facts consistent across languages.
 
 ## Corrections
 
-If you find a mistake, please tell me by email ([s.khanu1988@gmail.com](mailto:s.khanu1988@gmail.com)) or [message me on WhatsApp](https://wa.me/923125353439). I will correct real mistakes.
-
-When I correct an article, I add a visible note at the top: **"Updated on [date] to correct: [what was wrong]"**, so readers can see what changed.
-
-## Updates
-
-When I add new information to an article (for example the result after a preview), the article shows an "Updated" date under the headline.
+If you spot a mistake, please send me the article link and tell me what needs correcting. A reliable source is helpful. I will review it and correct verified errors. For significant factual corrections, I aim to add a visible note explaining what changed and when. Minor spelling and formatting fixes do not need a separate notice. I keep the original publication date when updating an article.
 
 ## Independence
 
-Pitchside Notes is not connected to any league, club, federation or broadcaster. There are no ads or paid articles on the site at the moment.
+Pitchside Notes by KickPulse is not affiliated with any club, league, federation or broadcaster. Any future paid or sponsored content will be clearly identified.
+
+## Contact
+
+Email me at [s.khanu1988@gmail.com](mailto:s.khanu1988@gmail.com) or use the [contact page](/contact/).
+
+You can read more [about the publication](/about/), explore my [match reports](/category/match-reports/) or follow current scores on [KickPulse Live](https://kickpulse-football.vercel.app/).

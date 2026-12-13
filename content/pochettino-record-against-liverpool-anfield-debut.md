@@ -16,6 +16,14 @@ content_type: "preview"
 teams: "Liverpool, Manchester United"
 managers: "Mauricio Pochettino"
 season: "2026-27"
+profile_nat: "AR"
+profile_nationality: "Argentine"
+profile_club: "Manchester United"
+profile_role: "head coach"
+profile_career: "Southampton|Tottenham|Chelsea|Manchester United"
+profile_stats: "Before his United debut: W3 D5 L11 in 19 games against Liverpool"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 > **Quick answer:** Mauricio Pochettino's record against Liverpool is 3 wins, 5 draws and 11 defeats in 19 matches, and he is winless in his last eight against them. He makes his Manchester United debut at Anfield today, Sunday 22 November 2026, at 4:30pm UK time (9:30pm PKT). Opta's model makes Liverpool favourites, but their home form this season is poor.

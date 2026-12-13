@@ -79,6 +79,10 @@ Olympiacos stay on 10 points. Both sources had them seventh, still inside the to
 
 The format is simple. The top eight qualify for the last 16 directly, teams ninth to 24th go into knockout play-offs, and the bottom 12 are out. Three rounds remain. These positions were recorded on the night and may move once every matchday 5 game is complete, so check the official UEFA table.
 
+## Related reading
+
+- [Rúben Amorim's AC Milan tactics: the Sporting blueprint](/articles/ruben-amorim-ac-milan-tactics-record-2026/)
+
 ## FAQ
 
 ### What was the Olympiacos vs AC Milan score?

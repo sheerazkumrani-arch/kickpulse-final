@@ -20,6 +20,16 @@ season: "2026-27"
 tags: ["Managers", "Tactical Analysis", "Porto", "Francesco Farioli", "Champions League"]
 featured_image: "/images/farioli-porto-tactics-hero-en.jpg"
 imageAlt: "Francesco Farioli tactics graphic showing Porto's 2025-26 title, 18 league goals conceded and the 2-1 win at Liverpool"
+profile_nat: "IT"
+profile_nationality: "Italian"
+profile_club: "FC Porto"
+profile_role: "head coach"
+profile_born: "10 April 1989"
+profile_career: "Ajax, 2024-2025 (resigned)|FC Porto, from 2025"
+profile_honours: "Primeira Liga 2025-26"
+profile_highlights: "Porto conceded 18 league goals in 2025-26|Liverpool 1-2 Porto, Champions League, Dec 2026"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 # Francesco Farioli: How Porto's Coach Went From Ajax Collapse to Beating Liverpool

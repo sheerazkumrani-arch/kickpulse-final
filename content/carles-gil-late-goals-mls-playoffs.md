@@ -10,6 +10,13 @@ keywords: "Carles Gil late goals MLS playoffs"
 tags: ["Carles Gil", "New England Revolution", "MLS Playoffs 2026", "Eastern Conference Final"]
 image: "/images/carles-gil-late-goals-hero.jpg"
 lang: "en"
+profile_nat: "ES"
+profile_nationality: "Spanish"
+profile_position: "Playmaker"
+profile_club: "New England Revolution"
+profile_highlights: "89th-minute VAR penalty winner vs Columbus Crew, Conference Semifinal 2026"
+profile_sources: "KickPulse article and the sources it cites"
+profile_asof: "13 December 2026"
 ---
 
 # Carles Gil and His Extraordinary Late-Goal Performances

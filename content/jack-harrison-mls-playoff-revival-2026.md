@@ -13,13 +13,21 @@ season: 2026
 keywords: [jack harrison mls playoff stats, jack harrison two assists vs charlotte, jack harrison new england revolution stats, jack harrison after leeds united, jack harrison career revival]
 image: /images/jack-harrison-mls-playoff-revival-2026-hero.jpg
 image_alt: "Jack Harrison, the playoff difference-maker for New England Revolution"
+primary_subject: "Jack Harrison"
+players: ["Jack Harrison"]
+card_type: career
+card_metrics: "East final assists=2|Result=2-0 W"
+card_events: "NYCFC 2016-17|Leeds United, permanent 2021|New England, signed 25 July 2026|East final vs Charlotte: 2 assists, man of the match"
+card_color: "#CE0E2D"
+card_source: "MLSsoccer.com; ESPN"
+card_asof: "13 December 2026"
 ---
 
 # Jack Harrison: The Art of Making Others Score
 
 ![Jack Harrison, the playoff difference-maker for New England Revolution](/images/jack-harrison-mls-playoff-revival-2026-hero.jpg)
 
-**Quick Answer:** Jack Harrison has two goals and three assists in five games in the 2026 MLS Cup Playoffs. In the Eastern Conference Final he set up both goals in New England's 2-0 win over Charlotte and was named man of the match, sending the Revolution to their first MLS Cup final since 2014. They play Vancouver at BC Place on Friday 18 December.
+**Quick Answer:** Jack Harrison has been decisive in New England's 2026 MLS Cup Playoffs run, including a goal against Columbus Crew in the Conference Semifinal (full-playoff totals not independently confirmed). In the Eastern Conference Final he set up both goals in New England's 2-0 win over Charlotte and was named man of the match, sending the Revolution to their first MLS Cup final since 2014. They play Vancouver at BC Place on Friday 18 December.
 
 ## The night Harrison did not need to score
 
@@ -40,7 +48,7 @@ New England signed him from Leeds on 25 July 2026 as a Designated Player, on a c
 | Harrison in 2026 | Games | Goals | Assists |
 |---|---|---|---|
 | MLS regular season | 7 | 0 | 5 (ESPN) |
-| MLS Cup Playoffs | 5 | 2 | 3 |
+| MLS Cup Playoffs | not confirmed | 1 confirmed (vs Columbus) | 2 confirmed (East final) |
 
 *Regular-season assist totals vary by source: ESPN lists five, The Leeds Press reported six in his first seven games.*
 
@@ -56,7 +64,7 @@ The two assists show different parts of his game.
 
 The goals were also the third straight playoff game in which he had a goal or an assist, after his goals against Philadelphia in the Round One decider and against Columbus in the semifinal.
 
-![Jack Harrison 2026 MLS playoff stats: 5 games, 2 goals, 3 assists](/images/jack-harrison-mls-playoff-revival-2026-playoff-stats.jpg)
+![Jack Harrison in 2026: confirmed regular-season and playoff contributions](/images/jack-harrison-mls-playoff-revival-2026-playoff-stats.jpg)
 
 ## How Harrison complements Carles Gil
 

@@ -20,7 +20,7 @@ translation: jack-harrison-mls-playoff-revival-2026
 
 ![Jack Harrison, el jugador decisivo de New England en los playoffs](/images/jack-harrison-mls-playoff-revival-2026-hero.jpg)
 
-**Respuesta rápida:** Jack Harrison suma 2 goles y 3 asistencias en 5 partidos de los playoffs de la MLS 2026. En la final de la Conferencia Este dio las dos asistencias del 2-0 de New England ante Charlotte y fue elegido jugador del partido. Los Revolution juegan su primera final de la MLS Cup desde 2014, el viernes 18 de diciembre en el BC Place ante Vancouver.
+**Respuesta rápida:** Jack Harrison ha sido decisivo en los playoffs de la MLS 2026 con New England, incluido un gol ante Columbus Crew en la semifinal de conferencia (totales completos no confirmados de forma independiente). En la final de la Conferencia Este dio las dos asistencias del 2-0 de New England ante Charlotte y fue elegido jugador del partido. Los Revolution juegan su primera final de la MLS Cup desde 2014, el viernes 18 de diciembre en el BC Place ante Vancouver.
 
 ## La noche en que Harrison no necesitó marcar
 
@@ -37,7 +37,7 @@ New England lo fichó el 25 de julio de 2026 como jugador franquicia, con contra
 | Harrison en 2026 | Partidos | Goles | Asistencias |
 |---|---|---|---|
 | Temporada regular MLS | 7 | 0 | 5 (ESPN) |
-| Playoffs MLS | 5 | 2 | 3 |
+| Playoffs MLS | no confirmado | 1 confirmado (ante Columbus) | 2 confirmadas (final Este) |
 
 ## Dos asistencias, dos virtudes
 
@@ -45,7 +45,7 @@ New England lo fichó el 25 de julio de 2026 como jugador franquicia, con contra
 
 **El taconazo (13')** muestra su conducción y su visión: en lugar de disparar, encontró a Yusuf de espaldas, que controló y marcó. **El centro (35')** muestra la calidad de su golpeo: un balón al centro para el cabezazo de Miller. Fue su tercer partido seguido de playoffs con gol o asistencia, tras sus goles ante Philadelphia y Columbus.
 
-![Estadísticas de Jack Harrison en los playoffs 2026: 5 partidos, 2 goles, 3 asistencias](/images/jack-harrison-mls-playoff-revival-2026-playoff-stats.jpg)
+![Jack Harrison en 2026: aportaciones confirmadas](/images/jack-harrison-mls-playoff-revival-2026-playoff-stats.jpg)
 
 ## El complemento ideal de Carles Gil
 
