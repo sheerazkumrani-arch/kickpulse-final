@@ -15,7 +15,7 @@ small{font:500 13px var(--sans);color:var(--mut)}
    BUG FIXED: the menu used "justify-content:center" inside a box that scrolls sideways (overflow-x:auto).
    When the links were wider than the free space, centring pushed the FIRST link out to the left, under the logo,
    where it could not be scrolled back ("ICLES" instead of "ARTICLES"). Now the links start at the left edge, and the
-   auto margins below still centre them when there is room. Below 1300px the menu becomes a hamburger.
+   auto margins below still centre them when there is room. Below 2100px the menu becomes a hamburger.
    UPDATE (Dec 2026): the per-language nav links (Español / اردو) that used to sit at the end of the main nav row
    were removed and merged into one "Language" drop-down in the .tools area (next to search) — this frees enough
    width that "About" no longer gets crowded off-screen on medium desktop widths. */
@@ -53,7 +53,7 @@ small{font:500 13px var(--sans);color:var(--mut)}
 .fr-pop .list a,.frside .list a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .fr-all{display:inline-block;margin-top:10px;font:600 14px var(--sans);color:var(--acc-d);text-decoration:none}.fr-all:hover{text-decoration:underline}
 .fr-none{font-size:14px;color:var(--mut);margin-top:8px}
-@media(max-width:1300px){
+@media(max-width:2100px){
   .js .burger{display:grid}
   .js .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(6,40,28,.14);padding:6px 20px 14px;overflow:visible;max-height:calc(100vh - 72px);overflow-y:auto}
   .js .top.open .nav{display:flex}
@@ -232,7 +232,7 @@ footer .kpfoot a{margin-right:12px}
 [dir=rtl] .crumbs li+li::before{content:"\2039"}
 [dir=rtl] .lang-pop{right:auto;left:0}
 [dir=rtl] .nav>:first-child{margin-left:0;margin-right:auto}[dir=rtl] .nav>:last-child{margin-right:0;margin-left:auto}
-@media(max-width:1300px){html.js[dir=rtl] .tools{margin-left:0;margin-right:auto}}
+@media(max-width:2100px){html.js[dir=rtl] .tools{margin-left:0;margin-right:auto}}
 .c[dir=rtl] h3{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;text-transform:none;font-size:20px;line-height:1.8}
 
 /* ---------- SEO update (Nov 2026): only NEW elements below. Nothing above was changed. ---------- */
@@ -247,7 +247,7 @@ footer .kpfoot a{margin-right:12px}
 
 /* ---------- December 2026: navigation drop-downs (Leagues, Competitions, Live scores) ----------
    Uses <details>, so it works without JavaScript and with the keyboard (Enter/Space opens, Escape closes).
-   Desktop (>1300px): a small panel under the menu word. Mobile: the items open inside the burger menu. */
+   Desktop (>2100px): a small panel under the menu word. Mobile: the items open inside the burger menu. */
 :root{--link:#07734a}
 .body a,.dek a,.topic-links a,.crumbs a{color:var(--link)}
 .topicnav{position:relative;flex:0 0 auto}
@@ -260,8 +260,8 @@ footer .kpfoot a{margin-right:12px}
 .topicnav-pop{position:absolute;left:0;top:100%;min-width:230px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:0 0 14px 14px;box-shadow:0 16px 38px rgba(6,40,28,.16);padding:8px;z-index:60}
 .nav .topicnav-pop a{display:block;padding:11px 12px;font:500 15px/1.3 var(--sans);letter-spacing:0;text-transform:none;border:0;border-radius:8px;white-space:normal}
 .nav .topicnav-pop a:hover,.nav .topicnav-pop a:focus-visible{background:var(--soft);color:var(--link)}
-@media(min-width:1301px){.nav{overflow:visible}}
-@media(max-width:1300px){
+@media(min-width:2101px){.nav{overflow:visible}}
+@media(max-width:2100px){
   .js .topicnav{border-bottom:1px solid var(--line)}
   .js .topicnav summary{padding:15px 4px;font-size:21px;border-bottom:0;justify-content:space-between}
   .js .topicnav-pop{position:static;box-shadow:none;border:0;border-left:3px solid var(--acc);border-radius:0;padding:0 0 10px 12px;min-width:0}
@@ -286,3 +286,11 @@ ul.also small{display:block}
 
 /* Weekly editorial series: existing theme and typography */
 .weekly-feature{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:24px 0;box-shadow:0 4px 16px #06281c0d}.weekly-bar{background:var(--head);color:white;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:3px solid var(--acc)}.weekly-bar h2{font:400 30px/1.1 var(--disp);letter-spacing:.5px}.weekly-label{font:600 12px var(--sans);display:flex;align-items:center;gap:8px;white-space:nowrap}.weekly-label i{width:9px;height:9px;background:var(--acc);border-radius:50%;animation:weekly-pulse 1.5s ease-out 3}.weekly-body{display:grid;grid-template-columns:minmax(0, 2fr) minmax(0,3fr);gap:22px;padding:20px;align-items:center}.weekly-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.weekly-copy h3{font:400 32px/1.12 var(--disp);margin-bottom:8px}.weekly-copy h3 a{color:var(--ink);text-decoration:none}.weekly-copy p{color:var(--mut);font-size:14px;margin-bottom:10px}.weekly-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:14px;font-size:13px;font-weight:600}.weekly-nav{color:var(--acc-d)!important;font-weight:700}@keyframes weekly-pulse{0%{box-shadow:0 0 0 0 #10c37e88}100%{box-shadow:0 0 0 9px #10c37e00}}@media(prefers-reduced-motion:reduce){.weekly-label i{animation:none}}@media(max-width:650px){.weekly-body{grid-template-columns:1fr;padding:14px;gap:14px}.weekly-bar{padding:12px 14px}.weekly-bar h2{font-size:24px}.weekly-copy h3{font-size:27px}}
+
+/* Keep the existing full language selector accessible on narrow screens. */
+@media(max-width:600px){.top-in{flex-wrap:wrap;justify-content:space-between;padding-top:8px;padding-bottom:8px;gap:6px}.logo{max-width:100%;font-size:22px}.js .tools{margin-left:auto;max-width:100%}.langbox summary{padding:0 10px}}
+@media(min-width:601px) and (max-width:2100px){.top-in{gap:8px}.logo{font-size:24px}}
+
+.brand-stack{display:flex;flex-direction:column;gap:3px}.brand-stack small{font:600 10px/1.2 var(--body, sans-serif);letter-spacing:.04em;text-transform:none;color:var(--acc-d)}
+
+.author-profile{display:flex;align-items:center;gap:1.5rem;margin:0 0 1.5rem;flex-wrap:wrap}.author-profile img{width:160px;max-width:100%;height:auto;border-radius:12px}.author-profile strong{font-size:1.4rem}.author-avatar{width:32px;height:40px;object-fit:cover;border-radius:6px;vertical-align:middle;margin-inline-end:8px}

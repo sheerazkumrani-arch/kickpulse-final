@@ -112,6 +112,10 @@ For Barcelona, attention also turns to domestic cups, with [Barcelona's Copa del
 
 Earlier on Tuesday, Villarreal beat Sabah 4-2, with Ayoze Pérez scoring twice: read our [Villarreal 4-2 Sabah match report](https://kickpulse-final.vercel.app/articles/villarreal-vs-sabah-champions-league-match-report-2026/). Bayern Munich trailed Slavia Prague 3-1 at half-time, as covered in [how the first half unfolded in Munich](https://kickpulse-final.vercel.app/articles/bayern-munich-vs-slavia-prague-halftime-shock-2026/). On Wednesday, Real Madrid visit the Emirates: see our [Arsenal vs Real Madrid preview](https://kickpulse-final.vercel.app/articles/arsenal-vs-real-madrid-champions-league-preview-2026/).
 
+## Related reading
+
+- [Raphinha 2026-27: Barcelona's talisman in numbers](/articles/raphinha-2026-27-season-stats-barcelona/)
+
 ## Frequently Asked Questions
 
 **What was the score in Barcelona vs Manchester City?**

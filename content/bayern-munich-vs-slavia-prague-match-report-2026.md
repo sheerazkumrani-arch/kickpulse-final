@@ -111,6 +111,10 @@ Final positions after Matchday 6 will be clear only once Wednesday's games are p
 
 Earlier on Tuesday, Villarreal beat Sabah 4-2: read our [Villarreal 4-2 Sabah match report](https://kickpulse-final.vercel.app/articles/villarreal-vs-sabah-champions-league-match-report-2026/). At the same time, Barcelona beat Manchester City 2-1 at Camp Nou, a match we previewed in our [Barcelona vs Manchester City preview](https://kickpulse-final.vercel.app/articles/barcelona-vs-manchester-city-champions-league-preview-2026/). On Wednesday, Real Madrid visit the Emirates: see our [Arsenal vs Real Madrid preview](https://kickpulse-final.vercel.app/articles/arsenal-vs-real-madrid-champions-league-preview-2026/).
 
+## Related reading
+
+- [David Jurásek vs Bayern Munich: two goals and an assist](/articles/david-jurasek-bayern-munich-performance-analysis/)
+
 ## Frequently Asked Questions
 
 **What was the score in Bayern Munich vs Slavia Prague?**

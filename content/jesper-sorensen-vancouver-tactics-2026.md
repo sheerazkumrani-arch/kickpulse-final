@@ -14,6 +14,8 @@ season: 2026
 keywords: [jesper sorensen vancouver record, jesper sorensen coaching success, jesper sorensen brondby dismissal, vancouver whitecaps success before thomas muller, jesper sorensen first two mls seasons, vancouver whitecaps back-to-back mls cup finals]
 image: /images/jesper-sorensen-vancouver-tactics-2026-hero.jpg
 image_alt: "Jesper Sørensen: from setbacks at Silkeborg and Brøndby to success with Vancouver Whitecaps"
+primary_subject: "Jesper Sørensen"
+managers: ["Jesper Sørensen"]
 ---
 
 # Jesper Sørensen: From Danish Setbacks to MLS Success

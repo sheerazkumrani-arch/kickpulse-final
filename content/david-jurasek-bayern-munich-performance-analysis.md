@@ -1,6 +1,6 @@
 ---
-title: "David Jurásek vs Bayern Munich: 2 Goals, 2 Assists"
-description: "David Jurásek scored twice and assisted twice in Slavia Prague's 5-3 win at Bayern. How the left-back punished Bayern's possession game."
+title: "David Jurásek vs Bayern Munich: 2 Goals and an Assist"
+description: "David Jurásek scored twice and set up a goal in Slavia Prague's 5-3 win at Bayern. How the left-back punished Bayern's possession game."
 slug: david-jurasek-bayern-munich-performance-analysis
 lang: en
 date: 2026-12-13
@@ -11,16 +11,23 @@ category: Players
 competition: Champions League
 content_type: analysis
 season: 2026-27
-keywords: [david jurasek vs bayern munich, jurasek two goals two assists, slavia prague 5-3 bayern, jurasek kubiak]
+keywords: [david jurasek vs bayern munich, jurasek two goals assist, slavia prague 5-3 bayern, jurasek kubiak]
 image: /images/david-jurasek-bayern-munich-performance-analysis-hero.jpg
-image_alt: "The defender who shocked Bayern: David Jurásek, 2 goals and 2 assists"
+image_alt: "The defender who shocked Bayern: David Jurásek, two goals and an assist"
+primary_subject: "David Jurásek"
+players: ["David Jurásek"]
+card_type: timeline
+card_metrics: "Goals=2|Result=5-3 W (away)"
+card_events: "Bayern Munich 3-5 Slavia Prague, Champions League Matchday 6, 8 Dec 2026|Jurásek scores twice before half-time"
+card_source: "FC Bayern match report; ESPN"
+card_asof: "8 December 2026"
 ---
 
-# Two Goals, Two Assists: How David Jurásek Exploited Bayern Munich's Defensive Weaknesses
+# Two Goals and an Assist: How David Jurásek Exploited Bayern Munich's Defensive Weaknesses
 
-![The defender who shocked Bayern: David Jurásek, 2 goals and 2 assists](/images/david-jurasek-bayern-munich-performance-analysis-hero.jpg)
+![The defender who shocked Bayern: David Jurásek, two goals and an assist](/images/david-jurasek-bayern-munich-performance-analysis-hero.jpg)
 
-**Quick Answer:** David Jurásek scored twice and set up both of Oskar Kubiak's goals as Slavia Prague won 5-3 at Bayern Munich on 8 December, Matchday 6 of the Champions League. That is a direct hand in four of Slavia's five goals. UEFA named the Czech left-back Player of the Match, and it was Slavia's first away win in the Champions League.
+**Quick Answer:** David Jurásek scored twice and set up Oskar Kubiak's 40th-minute goal as Slavia Prague won 5-3 at Bayern Munich on 8 December, Matchday 6 of the Champions League. That is a direct hand in at least three of Slavia's five goals; his cross also led to Kubiak's second, but match reports do not confirm an official assist for it. UEFA named the Czech left-back Player of the Match, and it was Slavia's first away win in the Champions League.
 
 ## Who is David Jurásek?
 
@@ -30,16 +37,16 @@ That context matters. Tuesday night was not a young player arriving; it was a pl
 
 ## The performance in numbers
 
-![Jurásek against Bayern: 2 goals, 2 assists, 4 of 5 goals, 80% involvement](/images/david-jurasek-bayern-munich-performance-analysis-card.jpg)
+![Jurásek against Bayern: goals, assists and goal involvement](/images/david-jurasek-bayern-munich-performance-analysis-card.jpg)
 
 | Jurásek v Bayern | |
 |---|---|
 | Goals | 2 (19', 45+') |
-| Assists | 2 (40', 64', both for Kubiak) |
-| Direct goal involvements | 4 of Slavia's 5 (80%) |
+| Assists | 1 confirmed (40', Kubiak); 64' cross to Kubiak not confirmed as an assist |
+| Direct goal involvements | At least 3 of Slavia's 5 |
 | Awards | UEFA Player of the Match; UEFA Team of the Week, Matchday 6 |
 
-According to Soccernews, he is the first player to score twice and assist twice against Bayern in a Champions League game. He was not the only player to reach that total on Matchday 6: Florian Thauvin did the same in [Lens's 4-0 win over Bodø/Glimt](/articles/lens-vs-bodo-glimt-match-report-2026/).
+Another attacking full performance on Matchday 6 came from Florian Thauvin in [Lens's 4-0 win over Bodø/Glimt](/articles/lens-vs-bodo-glimt-match-report-2026/).
 
 ## Possession is not everything
 
@@ -68,7 +75,7 @@ Slavia made 45 clearances and 17 interceptions. At half-time Bayern had 70% of t
 
 **3. The second goal (45+').** In first-half stoppage time Jurásek scored again, with Michal Sadílek credited with the assist. Slavia went in 3-1 up from three shots on target.
 
-**4. The counter-attack (64').** Bayern had pulled it back to 3-2 through Lennart Karl. Tomáš Vlček intercepted, Emmanuel Ayaosi sent Jurásek forward, and his cross was finished by Kubiak at close range. It was the only big chance of the second half, and it restored the two-goal lead.
+**4. The counter-attack (64').** Bayern had pulled it back to 3-2 through Lennart Karl. Tomáš Vlček intercepted, Emmanuel Ayaosi sent Jurásek forward, and his cross was finished by Kubiak at close range (sources we checked do not confirm whether this is credited as his assist). It was the only big chance of the second half, and it restored the two-goal lead.
 
 ## How Slavia punished Bayern's transitions
 
@@ -106,11 +113,11 @@ Jurásek's night sits alongside other decisive individual seasons and performanc
 Left-back, for Slavia Prague and the Czech Republic.
 
 **How many goals and assists did Jurásek have against Bayern?**
-Two goals and two assists in Slavia's 5-3 win on 8 December 2026.
+Two goals and at least one assist (Kubiak, 40') in Slavia's 5-3 win on 8 December 2026.
 
 **Which clubs has Jurásek played for?**
 Mladá Boleslav, Slavia Prague, Benfica and, on loan, Beşiktaş, before returning to Slavia in January 2026.
 
 More player analysis is in our [players section](/topics/players/).
 
-*Sources: UEFA, FC Bayern, Sofascore, ESPN, bein Sports, Soccernews, SL Benfica, Wikipedia. By Sheeraz Khan.*
+*Sources: UEFA, FC Bayern, Sofascore, ESPN, bein Sports, SL Benfica, Wikipedia. By Sheeraz Khan.*

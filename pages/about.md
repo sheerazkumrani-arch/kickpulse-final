@@ -1,11 +1,11 @@
 ---
 title: About Pitchside Notes
-description: Pitchside Notes is a football site by Sheeraz Khan, a school teacher from Sindh, Pakistan, writing researched previews and match analysis.
+description: Meet Sheeraz Khan and discover independent football match reports, tactical analysis, player profiles and weekly coverage on Pitchside Notes.
 url: /about/
-updated: 2026-11-24
+updated: 2026-12-13
 sameAs: https://facebook.com/your.Skhanu
 ---
-Pitchside Notes is a football website written by [Sheeraz Khan](/author/sheeraz-khan/). It publishes match previews, match reports and analysis about the Premier League, MLS, La Liga, international football and other big matches.
+Pitchside Notes by KickPulse is a football website written by [Sheeraz Khan](/author/sheeraz-khan/). It publishes match previews, match reports and analysis about the Premier League, MLS, La Liga, international football and other big matches.
 
 ## Who writes this site
 
@@ -39,3 +39,7 @@ Pitchside Notes is an independent fan site. It is not connected to any league, c
 ## Contact
 
 Email: [s.khanu1988@gmail.com](mailto:s.khanu1988@gmail.com) · Facebook: [facebook.com/your.Skhanu](https://facebook.com/your.Skhanu) · [Contact page](/contact/)
+
+## Explore our football coverage
+
+Read our [weekly football roundup](/weekly-football/), [match reports](/category/match-reports/), [player profiles](/topics/players/) and [manager profiles](/topics/managers/). For current fixtures and MLS live scores, visit our sister website [KickPulse Live](https://kickpulse-football.vercel.app/).

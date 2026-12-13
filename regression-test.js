@@ -20,6 +20,12 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
   try { const sm = fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8"); [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, "")).filter(redirected).forEach((u) => errors.push(`sitemap lists ${u}, which vercel.json redirects.`)); } catch (e) { warn.push("sitemap.xml could not be read."); }
   rdefs.forEach((r) => { const d = r.destination || ""; if (d.startsWith("/") && !/[:$]/.test(d) && !pages[d] && !redirected(d)) errors.push(`redirect ${r.source} points to ${d}, which does not exist.`); });
   if (pages["/"]) { const nc = (pages["/"].match(/<article class="c[" ]/g) || []).length; stats.homepageCards = nc; if (!nc) errors.push("homepage has no article cards."); }
+  // 1c. (V3 Stage 01) every English article ABOUT a player/manager (name in its URL) needs a full hub section whose first card is a dedicated article.
+  const P = (opt && opt.primary) || [];
+  for (const [h, f] of [["/topics/players/", "players"], ["/topics/managers/", "managers"]]) { const pg = pages[h]; if (!pg || !P.length) continue;
+    P.filter((a) => a.lang === "en").forEach((a) => (a.primary[f] || []).forEach((n) => { const i = pg.indexOf(`<section class="sec" id="${opt.slug(n)}">`);
+      if (i < 0) { errors.push(`${h}: ${n} has a dedicated article (${a.slug}) but no section.`); return; }
+      const first = (pg.slice(i).match(/href="\/articles\/([^/"]+)\//) || [])[1]; if (first && !P.some((x) => x.slug === first && (x.primary[f] || []).includes(n))) errors.push(`${h}: first card for ${n} is not a dedicated article.`); })); }
   // 2. canonical, hreflang, lang, dir
   const can = {}, hl = {}; let hlPairs = 0, consolidated = [];
   for (const [u, h] of Object.entries(pages)) {
@@ -42,6 +48,10 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
       if (opt.KP && l.startsWith(opt.KP)) { kpLinks++; const p = l.slice(opt.KP.length) || "/"; if (opt.allowedKP && !opt.allowedKP.has(p)) { badKp++; errors.push(`${u}: KickPulse link ${p} is not in the checked list.`); } } }
     for (const m of body.matchAll(/href="(\/articles\/[^"#?]+\/)"/g)) if (m[1] !== u) (inbound[m[1]] = inbound[m[1]] || new Set()).add(u);
   }
+  // Validate local fragment targets as well as page paths.
+  const ids = Object.fromEntries(Object.entries(pages).map(([u,h]) => [u,new Set([...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]))]));
+  for (const [u,h] of Object.entries(pages)) for (const m of h.matchAll(/href="([^"?#]*)#([^"?]+)"/g)) { const target = m[1] || u; if (ids[target] && !ids[target].has(m[2])) errors.push(`${u}: broken fragment ${target}#${m[2]}`); }
+  if (fs.existsSync(path.join(ROOT,"content","premier-league-la-liga-week-49-chelsea-palace-atletico-betis-2026.md")) && !pages["/weekly-football/"]) errors.push("Weekly roundup hub disappeared.");
   stats.images = imgs; stats.missingImages = badImg; stats.internalLinks = links; stats.brokenInternalLinks = badLinks; stats.kickpulseLinks = kpLinks; stats.unverifiedKickpulseLinks = badKp;
   const artPages = Object.keys(pages).filter((u) => u.startsWith("/articles/") && u !== "/articles/");
   const orphans = artPages.filter((u) => !(inbound[u] && inbound[u].size)); orphans.forEach((u) => warn.push(`${u}: no other page links to it.`));

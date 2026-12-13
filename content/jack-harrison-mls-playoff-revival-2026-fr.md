@@ -20,7 +20,7 @@ translation: jack-harrison-mls-playoff-revival-2026
 
 ![Jack Harrison, l'homme décisif de New England en play-offs](/images/jack-harrison-mls-playoff-revival-2026-hero.jpg)
 
-**Réponse rapide :** Jack Harrison compte 2 buts et 3 passes décisives en 5 matchs de play-offs MLS 2026. En finale de la Conférence Est, il a délivré les deux passes décisives de la victoire 2-0 de New England contre Charlotte et a été élu homme du match. Les Revolution disputent leur première finale de MLS Cup depuis 2014, le vendredi 18 décembre au BC Place face à Vancouver.
+**Réponse rapide :** Jack Harrison est décisif dans le parcours de New England en play-offs MLS 2026, avec notamment un but contre Columbus Crew en demi-finale de conférence (totaux complets non confirmés de manière indépendante). En finale de la Conférence Est, il a délivré les deux passes décisives de la victoire 2-0 de New England contre Charlotte et a été élu homme du match. Les Revolution disputent leur première finale de MLS Cup depuis 2014, le vendredi 18 décembre au BC Place face à Vancouver.
 
 ## Le soir où Harrison n'a pas eu besoin de marquer
 
@@ -37,7 +37,7 @@ New England l'a recruté le 25 juillet 2026 comme joueur désigné, sous contrat
 | Harrison en 2026 | Matchs | Buts | Passes déc. |
 |---|---|---|---|
 | Saison régulière MLS | 7 | 0 | 5 (ESPN) |
-| Play-offs MLS | 5 | 2 | 3 |
+| Play-offs MLS | non confirmé | 1 confirmé (contre Columbus) | 2 confirmées (finale Est) |
 
 ## Deux passes décisives, deux qualités
 
@@ -45,7 +45,7 @@ New England l'a recruté le 25 juillet 2026 comme joueur désigné, sous contrat
 
 **La talonnade (13e)** montre sa conduite de balle et sa vision : au lieu de frapper, il a trouvé Yusuf, dos au but, qui a contrôlé puis marqué. **Le centre (35e)** montre la qualité de son pied : un ballon levé au centre pour la tête de Miller. C'était son troisième match de play-offs de suite avec un but ou une passe décisive, après ses buts contre Philadelphie et Columbus.
 
-![Statistiques de Jack Harrison en play-offs 2026 : 5 matchs, 2 buts, 3 passes](/images/jack-harrison-mls-playoff-revival-2026-playoff-stats.jpg)
+![Jack Harrison en 2026 : contributions confirmées](/images/jack-harrison-mls-playoff-revival-2026-playoff-stats.jpg)
 
 ## Le complément idéal de Carles Gil
 

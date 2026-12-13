@@ -79,6 +79,11 @@ Inter Miami were the defending MLS Cup champions before Columbus eliminated them
 
 For Columbus Crew, the season ends as a story that will be remembered regardless of the final scoreline: a team that sat last in the East in late August, then produced an MLS-record points haul, eliminated the reigning champions, and pushed the Conference's form team to the 89th minute before falling.
 
+## Related reading
+
+- [Jack Harrison's MLS playoff revival](/articles/jack-harrison-mls-playoff-revival-2026/)
+- [Marko Mitrović: from youth football to MLS Cup](/articles/marko-mitrovic-coaching-journey-2026/)
+
 ## FAQ
 
 **What was the final score between Columbus Crew and New England Revolution?**

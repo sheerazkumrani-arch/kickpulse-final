@@ -20,6 +20,11 @@ season: "2026-27"
 tags: ["Players", "Player Analysis", "Barcelona", "Raphinha", "La Liga", "Champions League"]
 featured_image: "/images/raphinha-2026-27-hero-en.jpg"
 imageAlt: "Raphinha 2026-27 season graphic showing 21 La Liga goals in 15 games, 26 goals in all competitions and three hat-tricks for Barcelona"
+primary_subject: "Raphinha"
+card_type: stats
+card_metrics: "La Liga goals=21|La Liga goals + assists=24"
+card_source: "StatMuse"
+card_asof: "8 December 2026"
 ---
 
 # Raphinha 2026-27: How Barcelona's Talisman Became Europe's Most In-Form Player
@@ -108,6 +113,10 @@ It's too early to say. The 2027 award depends on the whole season, the Champions
 ## What's Next for Raphinha and Barcelona?
 
 Barcelona are second in the Champions League on 15 points, three behind Real Madrid, and finish the league phase against Como at home, according to the AP. In La Liga they lead, having scored 62 goals in 16 games, according to ESPN.
+
+## Related reading
+
+- [Lamine Yamal injury: how long is he out, and what does Barcelona lose?](/articles/lamine-yamal-hamstring-injury-barcelona-2026/)
 
 ## Frequently Asked Questions
 

@@ -14,6 +14,8 @@ season: 2026
 keywords: [marko mitrovic coaching career, marko mitrovic coaching achievements, marko mitrovic serbia u20 world cup 2015, marko mitrovic first season mls cup final, marko mitrovic peyton miller, new england revolution first mls cup final since 2014]
 image: /images/marko-mitrovic-coaching-journey-2026-hero.jpg
 image_alt: "Marko Mitrović, New England Revolution head coach: from youth football to the MLS Cup final"
+primary_subject: "Marko Mitrović"
+managers: ["Marko Mitrović"]
 ---
 
 # Marko Mitrović: From Youth Football to the MLS Cup Final

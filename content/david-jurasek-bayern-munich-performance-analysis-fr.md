@@ -1,6 +1,6 @@
 ---
-title: "Jurásek contre le Bayern : 2 buts, 2 passes décisives"
-description: "David Jurásek a marqué deux fois et délivré deux passes décisives lors de la victoire 5-3 du Slavia Prague au Bayern. Analyse de son match."
+title: "Jurásek contre le Bayern : 2 buts et une passe décisive"
+description: "David Jurásek a marqué deux fois et délivré une passe décisive lors de la victoire 5-3 du Slavia Prague au Bayern. Analyse de son match."
 slug: david-jurasek-bayern-munich-performance-analysis-fr
 lang: fr
 date: 2026-12-13
@@ -11,17 +11,17 @@ category: Players
 competition: Champions League
 content_type: analysis
 season: 2026-27
-keywords: [david jurásek contre le bayern munich, jurásek doublé deux passes, slavia prague bayern 5-3, jurásek kubiak]
+keywords: [david jurásek contre le bayern munich, jurásek doublé passe décisive, slavia prague bayern 5-3, jurásek kubiak]
 image: /images/david-jurasek-bayern-munich-performance-analysis-hero-fr.jpg
-image_alt: "Le défenseur qui a fait tomber le Bayern : David Jurásek, 2 buts et 2 passes décisives"
+image_alt: "Le défenseur qui a fait tomber le Bayern : David Jurásek, 2 buts et une passe décisive"
 translation: david-jurasek-bayern-munich-performance-analysis
 ---
 
-# Deux buts, deux passes décisives : comment David Jurásek a exploité les failles du Bayern Munich
+# Deux buts et une passe décisive : comment David Jurásek a exploité les failles du Bayern Munich
 
-![Le défenseur qui a fait tomber le Bayern : David Jurásek, 2 buts et 2 passes décisives](/images/david-jurasek-bayern-munich-performance-analysis-hero-fr.jpg)
+![Le défenseur qui a fait tomber le Bayern : David Jurásek, 2 buts et une passe décisive](/images/david-jurasek-bayern-munich-performance-analysis-hero-fr.jpg)
 
-**Réponse rapide :** David Jurásek a marqué deux fois et offert les deux buts d'Oskar Kubiak lors de la victoire 5-3 du Slavia Prague à Munich, le 8 décembre, pour la 6e journée de la Ligue des champions. Il a donc été directement impliqué dans quatre des cinq buts slaves. L'UEFA a désigné le latéral gauche tchèque homme du match, et il s'agit de la première victoire à l'extérieur du Slavia en Ligue des champions.
+**Réponse rapide :** David Jurásek a marqué deux fois et offert le but d'Oskar Kubiak à la 40e lors de la victoire 5-3 du Slavia Prague à Munich, le 8 décembre, pour la 6e journée de la Ligue des champions. Il a été directement impliqué dans au moins trois des cinq buts slaves ; son centre a aussi amené le second but de Kubiak, sans passe décisive officielle confirmée. L'UEFA a désigné le latéral gauche tchèque homme du match, et il s'agit de la première victoire à l'extérieur du Slavia en Ligue des champions.
 
 ## Qui est David Jurásek ?
 
@@ -31,16 +31,16 @@ Ce contexte compte. Mardi soir, ce n'était pas l'éclosion d'un jeune joueur, m
 
 ## Son match en chiffres
 
-![Jurásek contre le Bayern : 2 buts, 2 passes décisives, 4 buts sur 5, 80 % d'implication](/images/david-jurasek-bayern-munich-performance-analysis-card-fr.jpg)
+![Jurásek contre le Bayern : buts, passes décisives et implication](/images/david-jurasek-bayern-munich-performance-analysis-card-fr.jpg)
 
 | Jurásek contre le Bayern | |
 |---|---|
 | Buts | 2 (19e, 45e+) |
-| Passes décisives | 2 (40e, 64e, toutes deux pour Kubiak) |
-| Implications directes | 4 des 5 buts du Slavia (80 %) |
+| Passes décisives | 1 confirmée (40e, Kubiak) ; centre de la 64e non confirmé comme passe |
+| Implications directes | Au moins 3 des 5 buts du Slavia |
 | Distinctions | Homme du match UEFA ; équipe de la semaine UEFA (6e journée) |
 
-Selon Soccernews, il est le premier joueur à marquer deux fois et à délivrer deux passes décisives contre le Bayern en Ligue des champions. Il n'est pas le seul à avoir atteint ce total lors de la 6e journée : Florian Thauvin a fait de même lors de la victoire 4-0 de Lens contre Bodø/Glimt.
+Autre grande performance offensive de la 6e journée : Florian Thauvin lors de la victoire 4-0 de Lens contre Bodø/Glimt.
 
 ## La possession ne fait pas tout
 
@@ -67,7 +67,7 @@ Le Slavia a réalisé 45 dégagements et 17 interceptions. À la pause, le Bayer
 
 **3. Le deuxième but (45e+).** Dans le temps additionnel de la première période, Jurásek a marqué de nouveau, sur une passe de Michal Sadílek. Le Slavia rentrait au vestiaire avec un avantage de 3-1, sur trois tirs cadrés.
 
-**4. Le contre (64e).** Le Bayern était revenu à 3-2 par Lennart Karl. Tomáš Vlček a intercepté, Emmanuel Ayaosi a lancé Jurásek, et son centre a été repris à bout portant par Kubiak. C'était la seule grosse occasion de la seconde période, et elle a rétabli les deux buts d'écart.
+**4. Le contre (64e).** Le Bayern était revenu à 3-2 par Lennart Karl. Tomáš Vlček a intercepté, Emmanuel Ayaosi a lancé Jurásek, et son centre a été repris à bout portant par Kubiak (passe décisive non confirmée par les sources consultées). C'était la seule grosse occasion de la seconde période, et elle a rétabli les deux buts d'écart.
 
 ## Comment le Slavia a puni les transitions bavaroises
 
@@ -105,11 +105,11 @@ Le match de Jurásek rejoint d'autres performances individuelles décisives anal
 Latéral gauche, au Slavia Prague et en équipe de Tchéquie.
 
 **Combien de buts et de passes décisives contre le Bayern ?**
-Deux buts et deux passes décisives lors de la victoire 5-3 du Slavia, le 8 décembre 2026.
+Deux buts et au moins une passe décisive (Kubiak, 40e) lors de la victoire 5-3 du Slavia, le 8 décembre 2026.
 
 **Pour quels clubs Jurásek a-t-il joué ?**
 Mladá Boleslav, le Slavia Prague, Benfica et, en prêt, le Beşiktaş, avant son retour au Slavia en janvier 2026.
 
 Plus d'analyses de joueurs dans notre [rubrique joueurs](/topics/players/).
 
-*Sources : UEFA, FC Bayern, Sofascore, ESPN, beIN Sports, Soccernews, SL Benfica. Par Sheeraz Khan.*
+*Sources : UEFA, FC Bayern, Sofascore, ESPN, beIN Sports, SL Benfica. Par Sheeraz Khan.*
