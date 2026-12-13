@@ -112,3 +112,5 @@ For comparison with other coaches we have profiled: [Cesc Fàbregas at Como](/ar
 More in our [managers hub](/topics/managers/) and [MLS hub](/competition/mls/).
 
 *Sources: whitecapsfc.com, MLSsoccer.com, Concacaf, ESPN, CBC, The Canadian Press (via Yahoo), FBref, Wikipedia, Backheeled, MSN. By Sheeraz Khan.*
+
+*Manager focus: [Marko Mitrović, from youth football to the MLS Cup final](/articles/marko-mitrovic-coaching-journey-2026/).*

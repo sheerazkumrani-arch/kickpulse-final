@@ -83,3 +83,5 @@ Vancouver reçoit New England au BC Place le vendredi 18 décembre à 21h ET sel
 À lire aussi : [Rúben Amorim à Milan](/articles/ruben-amorim-ac-milan-tactics-record-2026-fr/). Plus dans notre [rubrique entraîneurs](/topics/managers/) et notre [page MLS](/competition/mls/).
 
 *Sources : whitecapsfc.com, MLSsoccer.com, Concacaf, ESPN, CBC, The Canadian Press, FBref, Wikipédia. Par Sheeraz Khan.*
+
+*Portrait : [Marko Mitrović, des sélections de jeunes à la finale de MLS Cup](/articles/marko-mitrovic-coaching-journey-2026-fr/).*

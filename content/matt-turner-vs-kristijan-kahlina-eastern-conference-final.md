@@ -126,3 +126,5 @@ A draw after 120 minutes means a shootout. Neither goalkeeper's 2026 shootout or
 **Sources:** New England Revolution; Charlotte FC; ESPN; MLSsoccer.com; AP. Records are as reported and have not been independently checked. Also read: [Columbus 1-2 New England report](https://kickpulse-final.vercel.app/articles/columbus-crew-new-england-revolution-conference-semifinal/) and [Charlotte 3-1 Cincinnati report](https://kickpulse-final.vercel.app/articles/charlotte-fc-fc-cincinnati-conference-semifinal/).
 
 More football coverage: [KickPulse Final](https://kickpulse-final.vercel.app/)
+
+*Manager focus: [Marko Mitrović, from youth football to the MLS Cup final](/articles/marko-mitrovic-coaching-journey-2026/).*

@@ -58,7 +58,7 @@ Charlotte n'était jamais allé aussi loin. Pour sa cinquième saison en MLS, le
 
 ![MLS Cup 2026 le 18 décembre : BC Place si Vancouver gagne, Gillette si St. Louis gagne](/images/new-england-2-0-charlotte-harrison-mls-cup-final-whats-next-fr.jpg)
 
-New England jouera la MLS Cup le **vendredi 18 décembre** contre le vainqueur de Vancouver – St. Louis. Si Vancouver s'impose, la finale aura lieu au **BC Place** ; si St. Louis gagne, New England **recevra à Gillette Stadium**.
+New England jouera la MLS Cup le **vendredi 18 décembre** contre Vancouver. **Confirmé :** Vancouver a battu St. Louis 2-0, New England se déplacera donc au **BC Place** le 18 décembre. Lisez notre [compte rendu Vancouver 2-0 St. Louis](/articles/vancouver-2-0-st-louis-brian-white-mls-cup-final-fr/).
 
 Le poids de l'histoire est immense : cinq finales, cinq défaites, et aucune depuis 2014. Marko Mitrović, entraîneur pour sa première saison, reste prudent : il reste « encore une étape ».
 
@@ -67,3 +67,7 @@ Le poids de l'histoire est immense : cinq finales, cinq défaites, et aucune dep
 Suivez la finale sur [KickPulse Live MLS](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 *Sources : MLSsoccer.com, Charlotte FC, ESPN, beIN Sports. Par Sheeraz Khan.*
+
+*Portrait : [Jack Harrison, l'art de faire marquer les autres](/articles/jack-harrison-mls-playoff-revival-2026-fr/).*
+
+*Portrait : [Marko Mitrović, des sélections de jeunes à la finale de MLS Cup](/articles/marko-mitrovic-coaching-journey-2026-fr/).*

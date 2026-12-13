@@ -138,3 +138,5 @@ More on the two players: [how Gil keeps deciding games in the 89th minute](https
 **Sources:** MLSsoccer.com; Charlotte FC; New England Revolution; Boston Globe; AP. Records are as reported by the clubs and MLS and have not been independently checked.
 
 More football coverage: [KickPulse Final](https://kickpulse-final.vercel.app/)
+
+*Manager focus: [Marko Mitrović, from youth football to the MLS Cup final](/articles/marko-mitrovic-coaching-journey-2026/).*

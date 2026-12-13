@@ -94,3 +94,5 @@ Follow MLS Cup on [KickPulse Live MLS scores](https://kickpulse-football.vercel.
 *Sources: MLSsoccer.com match report and Jack Harrison feature, Charlotte FC full-time report, ESPN, bein Sports. By Sheeraz Khan.*
 
 *Player focus: [Jack Harrison: The Art of Making Others Score](/articles/jack-harrison-mls-playoff-revival-2026/).*
+
+*Manager focus: [Marko Mitrović, from youth football to the MLS Cup final](/articles/marko-mitrovic-coaching-journey-2026/).*
