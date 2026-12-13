@@ -71,3 +71,5 @@ Suivez la finale sur [KickPulse Live MLS](https://kickpulse-football.vercel.app/
 *Sources : Canadian Soccer Daily, Daily Hive, ESPN, Vavel, Whitecaps FC. Par Sheeraz Khan.*
 
 *Portrait : [les play-offs 2026 de Brian White](/articles/brian-white-whitecaps-2026-playoffs-goals-fr/).*
+
+*Portrait : [Jesper Sørensen, des échecs au Danemark au succès en MLS](/articles/jesper-sorensen-vancouver-tactics-2026-fr/).*

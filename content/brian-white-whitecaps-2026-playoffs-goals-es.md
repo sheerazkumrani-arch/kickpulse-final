@@ -67,3 +67,5 @@ Más análisis en nuestra [sección de jugadores](/topics/players/). Sigue la fi
 *Fuentes: MLSsoccer.com, Whitecaps FC, Canadian Soccer Daily, Daily Hive, Fox Sports, Transfermarkt. Por Sheeraz Khan.*
 
 *Perfil: [Jack Harrison, el arte de hacer marcar a los demás](/articles/jack-harrison-mls-playoff-revival-2026-es/).*
+
+*Perfil: [Jesper Sørensen, de los fracasos en Dinamarca al éxito en la MLS](/articles/jesper-sorensen-vancouver-tactics-2026-es/).*
