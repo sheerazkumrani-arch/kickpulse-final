@@ -60,10 +60,10 @@ Both Conference Finals are single matches. If they are level after 90 minutes, t
 
 ## Before You Watch
 
-- [New England vs Charlotte tactical preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/)
-- [Vancouver vs St. Louis tactical preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/)
-- [Combined Conference Finals analysis and predictions](https://kickpulse-final.vercel.app/mls-conference-finals-2026-analysis-predictions/)
-- [Why MLS Cup 2026 will crown a first-time champion](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/)
+- [New England vs Charlotte tactical preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/)
+- [Vancouver vs St. Louis tactical preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/)
+- [Combined Conference Finals analysis and predictions](/articles/mls-conference-finals-2026-analysis-predictions/)
+- [Why MLS Cup 2026 will crown a first-time champion](/articles/mls-cup-2026-first-time-champion/)
 
 Follow both matches minute by minute on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
 
@@ -86,7 +86,7 @@ Both matches stream on Apple TV.
 **When is MLS Cup 2026?**
 Friday 18 December 2026; Vancouver list a 6 pm or 7 pm PT kickoff, depending on the venue.
 
-More MLS coverage: [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/)
+More MLS coverage: [KickPulse MLS hub](/competition/mls/)
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

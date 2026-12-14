@@ -57,11 +57,11 @@ Vancouver's 2025 season was historic and painful: three cup finals, two of them 
 
 St. Louis are an awkward opponent for a player who thrives on space. Yoann Damet's side defend in a tight block, and they beat Vancouver 3-1 at BC Place in September before a goalless draw in St. Louis in October. If Müller is to decide the Western Conference Final, it may be through timing rather than volume — one run into the box, one second ball.
 
-Our [full Western Conference Final tactical preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/) breaks down that matchup.
+Our [full Western Conference Final tactical preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/) breaks down that matchup.
 
 ## What Comes Next
 
-If Vancouver win, they host MLS Cup for the first time in club history on Friday 18 December. Their opponent would be New England or Charlotte — previewed in our [Eastern Conference Final preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/). For more on the trio around Müller, read [Ryan Gauld's remarkable playoff performances](https://kickpulse-final.vercel.app/ryan-gauld-mls-playoffs-2026/), and see [why MLS Cup 2026 will crown a first-time champion](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/).
+If Vancouver win, they host MLS Cup for the first time in club history on Friday 18 December. Their opponent would be New England or Charlotte — previewed in our [Eastern Conference Final preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/). For more on the trio around Müller, read [Ryan Gauld's remarkable playoff performances](/articles/ryan-gauld-mls-playoffs-2026/), and see [why MLS Cup 2026 will crown a first-time champion](/articles/mls-cup-2026-first-time-champion/).
 
 ## Related reading
 
@@ -81,7 +81,7 @@ No. Vancouver lost the 2025 MLS Cup final to Inter Miami.
 **When is Vancouver's next match?**
 Vancouver host St. Louis in the Western Conference Final on 12 December at 6 pm PT (07:00 Sunday PKT).
 
-Live scores: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/) · More MLS: [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/)
+Live scores: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/) · More MLS: [KickPulse MLS hub](/competition/mls/)
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

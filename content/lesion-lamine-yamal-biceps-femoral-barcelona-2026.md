@@ -59,7 +59,7 @@ La temporada pasada terminó con 16 goles y 11-12 asistencias en Liga, camino a 
 
 ![Barcelona sin Yamal: hechos confirmados frente a nuestro propio análisis](/images/yamal-injury-impact-es.jpg)
 
-**Hechos confirmados:** el Barça lidera la Liga con 42 puntos en 15 partidos (14 victorias, 1 derrota) — seis puntos por delante del Real Madrid, ocho del Atlético, tercero. Consulta la [clasificación actual de Liga](https://kickpulse-final.vercel.app/live-scores) para ver las últimas posiciones. Karim Adeyemi, quien lo sustituyó ante el Atlético, es la opción más mencionada para el costado derecho, con Anthony Gordon también en la conversación.
+**Hechos confirmados:** el Barça lidera la Liga con 42 puntos en 15 partidos (14 victorias, 1 derrota) — seis puntos por delante del Real Madrid, ocho del Atlético, tercero. Consulta la [clasificación actual de Liga](https://kickpulse-football.vercel.app/) para ver las últimas posiciones. Karim Adeyemi, quien lo sustituyó ante el Atlético, es la opción más mencionada para el costado derecho, con Anthony Gordon también en la conversación.
 
 **Nuestra lectura:** perder a un jugador responsable de 30 contribuciones de gol en cuatro partidos de diciembre, incluida la visita del Manchester City, es una prueba real para la profundidad de esta plantilla. El colchón de puntos les da más margen para absorber una baja de forma — el partido de Champions será donde más se note su ausencia.
 

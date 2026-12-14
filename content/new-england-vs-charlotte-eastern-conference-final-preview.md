@@ -41,7 +41,7 @@ Five of these two teams' playoff goals have come in the 89th minute or later, an
 | 2026 meetings | Won 1-0 at Gillette (late Gil penalty) | Won 1-0 at home |
 | All-time series | 6 wins, 4 losses | 4 wins, 6 losses |
 
-New England's run has been tense. Their semifinal with Columbus finished 1.8 xG apiece, and Matt Turner's six saves were the most by any goalkeeper that weekend. Charlotte's run has looked more comfortable: three wins, seven goals, three conceded. Recaps: [Charlotte's road to MLS Cup](https://kickpulse-final.vercel.app/charlotte-fc-road-to-mls-cup-2026/) and the Round One story behind Toklomati's stoppage-time winner on our [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/).
+New England's run has been tense. Their semifinal with Columbus finished 1.8 xG apiece, and Matt Turner's six saves were the most by any goalkeeper that weekend. Charlotte's run has looked more comfortable: three wins, seven goals, three conceded. Recaps: [Charlotte's road to MLS Cup](/articles/charlotte-fc-road-to-mls-cup-2026/) and the Round One story behind Toklomati's stoppage-time winner on our [KickPulse MLS hub](/competition/mls/).
 
 ## Tactical Analysis
 
@@ -90,7 +90,7 @@ New England lead the all-time series 6-4, and each team won 1-0 at home in 2026.
 **What happens if it is a draw?**
 Two 15-minute periods of extra time are played, followed by penalties if still level.
 
-Also read the [Western Conference Final preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/) and our [full viewing guide](https://kickpulse-final.vercel.app/mls-conference-finals-2026-kickoff-times-tv/). Live updates: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
+Also read the [Western Conference Final preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/) and our [full viewing guide](/articles/mls-conference-finals-2026-kickoff-times-tv/). Live updates: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

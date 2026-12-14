@@ -56,9 +56,9 @@ Gil does not do this alone. In the semifinal, Matt Turner made six saves — the
 
 ## Gil vs Biel
 
-The Eastern Conference Final puts Gil against Charlotte's Pep Biel, another Spanish playmaker with a taste for late goals — Biel won Round One Game 1 at Chicago in the 102nd minute of play. Our [New England vs Charlotte tactical preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/) breaks down that duel, and [Charlotte FC's road to MLS Cup](https://kickpulse-final.vercel.app/charlotte-fc-road-to-mls-cup-2026/) explains Biel's role.
+The Eastern Conference Final puts Gil against Charlotte's Pep Biel, another Spanish playmaker with a taste for late goals — Biel won Round One Game 1 at Chicago in the 102nd minute of play. Our [New England vs Charlotte tactical preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/) breaks down that duel, and [Charlotte FC's road to MLS Cup](/articles/charlotte-fc-road-to-mls-cup-2026/) explains Biel's role.
 
-New England have not reached MLS Cup since 2014 and have lost all five of their previous finals. The context is in [why MLS Cup 2026 will crown a first-time champion](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/).
+New England have not reached MLS Cup since 2014 and have lost all five of their previous finals. The context is in [why MLS Cup 2026 will crown a first-time champion](/articles/mls-cup-2026-first-time-champion/).
 
 ## Related reading
 
@@ -78,7 +78,7 @@ New England host Charlotte at Gillette Stadium on 12 December at 6:30 pm ET (04:
 **When did New England last reach MLS Cup?**
 In 2014.
 
-More: [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/) · Live: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/)
+More: [KickPulse MLS hub](/competition/mls/) · Live: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/)
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

@@ -46,7 +46,7 @@ Source: Vancouver Whitecaps FC.
 
 ## How They Got Here
 
-Vancouver swept Real Salt Lake 2-0 and 1-0 (recap on our [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/): "Sabbi Sends 'Caps Through"), then came from 2-1 down at half-time to beat San Jose 4-2. Müller scored twice, Gauld added a goal and three assists, and Brian White sealed it.
+Vancouver swept Real Salt Lake 2-0 and 1-0 (recap on our [KickPulse MLS hub](/competition/mls/): "Sabbi Sends 'Caps Through"), then came from 2-1 down at half-time to beat San Jose 4-2. Müller scored twice, Gauld added a goal and three assists, and Brian White sealed it.
 
 St. Louis needed three games to beat LAFC — the decider settled by Alex Măţan's header, which we reported on in "St. Louis CITY SC 1-0 LAFC" — before winning 2-0 at Dallas with second-half goals from Dante Polvara and Simon Becher after Osaze Urhoghide's red card.
 
@@ -93,7 +93,7 @@ St. Louis won 3-1 in Vancouver on 5 September 2026.
 **Would Vancouver host MLS Cup?**
 Yes. As the remaining team with the most regular-season points, Vancouver would host MLS Cup on 18 December if they win.
 
-Related: [Thomas Müller's unfinished MLS Cup business](https://kickpulse-final.vercel.app/thomas-muller-mls-cup-2026/), [Ryan Gauld's playoff performances](https://kickpulse-final.vercel.app/ryan-gauld-mls-playoffs-2026/), [St. Louis CITY's double bid](https://kickpulse-final.vercel.app/st-louis-city-open-cup-mls-cup-double/) and the [Eastern Conference Final preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/). Live: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
+Related: [Thomas Müller's unfinished MLS Cup business](/articles/thomas-muller-mls-cup-2026/), [Ryan Gauld's playoff performances](/articles/ryan-gauld-mls-playoffs-2026/), [St. Louis CITY's double bid](/articles/st-louis-city-open-cup-mls-cup-double/) and the [Eastern Conference Final preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/). Live: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)
