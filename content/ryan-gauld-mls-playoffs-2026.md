@@ -57,13 +57,13 @@ With four Vancouver goals and four Gauld contributions, the arithmetic is simple
 | Round One, Game 2 | Real Salt Lake 0-1 Vancouver (Sabbi) |
 | Conference Semifinal | Vancouver 4-2 San Jose |
 
-We covered the Round One sweep in our earlier RSL vs Vancouver recap on the [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/).
+We covered the Round One sweep in our earlier RSL vs Vancouver recap on the [KickPulse MLS hub](/competition/mls/).
 
 ## The St. Louis Test
 
-St. Louis will try to deny Gauld the space he used against San Jose. Yoann Damet's side defend compactly and won 3-1 at BC Place in September. **Interpretation:** If St. Louis's midfield screen stays tight, Gauld may need to drop deeper or drift wide, which would take him further from goal. That is the key tactical question in our [Vancouver vs St. Louis tactical preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/).
+St. Louis will try to deny Gauld the space he used against San Jose. Yoann Damet's side defend compactly and won 3-1 at BC Place in September. **Interpretation:** If St. Louis's midfield screen stays tight, Gauld may need to drop deeper or drift wide, which would take him further from goal. That is the key tactical question in our [Vancouver vs St. Louis tactical preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/).
 
-Gauld's chemistry with Müller is the other half of the story; read [Thomas Müller's unfinished MLS Cup business](https://kickpulse-final.vercel.app/thomas-muller-mls-cup-2026/). A win would send Vancouver to MLS Cup for a second straight year, this time at home. Context: [why the 2026 champion will be a first-time winner](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/).
+Gauld's chemistry with Müller is the other half of the story; read [Thomas Müller's unfinished MLS Cup business](/articles/thomas-muller-mls-cup-2026/). A win would send Vancouver to MLS Cup for a second straight year, this time at home. Context: [why the 2026 champion will be a first-time winner](/articles/mls-cup-2026-first-time-champion/).
 
 ## Frequently Asked Questions
 

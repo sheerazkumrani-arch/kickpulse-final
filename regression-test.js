@@ -43,7 +43,7 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
   for (const [u, h] of Object.entries(pages)) {
     for (const m of h.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)) { const s = m[1]; if (/^https?:/.test(s)) continue; imgs++; if (!fileSet.has(decodeURI(s))) { badImg++; errors.push(`${u}: picture ${s} is missing.`); } }
     const body = h.split("<main>")[1] || "";
-    for (const m of h.matchAll(/href="([^"#?]*)(?:[#?][^"]*)?"/g)) { const l = m[1];
+    for (const m of h.matchAll(/href="([^"#?]*)(?:[#?][^"]*)?"/g)) { const raw = m[1]; const l = raw.startsWith(SITE + "/") ? raw.slice(SITE.length) : raw === SITE ? "/" : raw;
       if (l.startsWith("/") && !l.startsWith("//") && !l.startsWith("/_vercel/")) { links++; const ok = /\.[a-z0-9]{2,5}$/i.test(l) ? fileSet.has(decodeURI(l)) : !!pages[l] || redirected(l); if (!ok) { badLinks++; errors.push(`${u}: internal link ${l} is broken.`); } }
       if (opt.KP && l.startsWith(opt.KP)) { kpLinks++; const p = l.slice(opt.KP.length) || "/"; if (opt.allowedKP && !opt.allowedKP.has(p)) { badKp++; errors.push(`${u}: KickPulse link ${p} is not in the checked list.`); } } }
     for (const m of body.matchAll(/href="(\/articles\/[^"#?]+\/)"/g)) if (m[1] !== u) (inbound[m[1]] = inbound[m[1]] || new Set()).add(u);

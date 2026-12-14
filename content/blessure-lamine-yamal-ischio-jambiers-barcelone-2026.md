@@ -59,7 +59,7 @@ La saison dernière, il avait terminé avec 16 buts et 11-12 passes décisives e
 
 ![Barcelone sans Yamal : faits confirmés contre notre propre analyse](/images/yamal-injury-impact-fr.jpg)
 
-**Faits confirmés :** Barcelone est en tête de Liga avec 42 points en 15 matchs (14 victoires, 1 défaite) — six points d'avance sur le Real Madrid, huit sur l'Atlético, troisième. Consultez le [classement actuel de Liga](https://kickpulse-final.vercel.app/live-scores) pour les dernières positions. Karim Adeyemi, qui l'a remplacé contre l'Atlético, est cité comme l'option la plus probable à droite, Anthony Gordon étant aussi dans la discussion.
+**Faits confirmés :** Barcelone est en tête de Liga avec 42 points en 15 matchs (14 victoires, 1 défaite) — six points d'avance sur le Real Madrid, huit sur l'Atlético, troisième. Consultez le [classement actuel de Liga](https://kickpulse-football.vercel.app/) pour les dernières positions. Karim Adeyemi, qui l'a remplacé contre l'Atlético, est cité comme l'option la plus probable à droite, Anthony Gordon étant aussi dans la discussion.
 
 **Notre analyse :** Perdre un joueur responsable de 30 contributions offensives sur quatre matchs de décembre, dont la réception de Manchester City, est un vrai test pour la profondeur de cet effectif. Le coussin de points leur donne plus de marge pour absorber un creux de forme — le match de Ligue des champions restant celui où son absence se fera le plus sentir.
 

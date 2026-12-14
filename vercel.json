@@ -126,6 +126,56 @@
       "source": "/real-madrid-live-score{/}?",
       "destination": "https://kickpulse-football.vercel.app/real-madrid-live-score/",
       "permanent": true
+    },
+    {
+      "source": "/carles-gil-late-goals-mls-playoffs{/}?",
+      "destination": "/articles/carles-gil-late-goals-mls-playoffs/",
+      "permanent": true
+    },
+    {
+      "source": "/charlotte-fc-road-to-mls-cup-2026{/}?",
+      "destination": "/articles/charlotte-fc-road-to-mls-cup-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/mls-conference-finals-2026-analysis-predictions{/}?",
+      "destination": "/articles/mls-conference-finals-2026-analysis-predictions/",
+      "permanent": true
+    },
+    {
+      "source": "/mls-conference-finals-2026-kickoff-times-tv{/}?",
+      "destination": "/articles/mls-conference-finals-2026-kickoff-times-tv/",
+      "permanent": true
+    },
+    {
+      "source": "/mls-cup-2026-first-time-champion{/}?",
+      "destination": "/articles/mls-cup-2026-first-time-champion/",
+      "permanent": true
+    },
+    {
+      "source": "/new-england-vs-charlotte-eastern-conference-final-preview{/}?",
+      "destination": "/articles/new-england-vs-charlotte-eastern-conference-final-preview/",
+      "permanent": true
+    },
+    {
+      "source": "/ryan-gauld-mls-playoffs-2026{/}?",
+      "destination": "/articles/ryan-gauld-mls-playoffs-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/st-louis-city-open-cup-mls-cup-double{/}?",
+      "destination": "/articles/st-louis-city-open-cup-mls-cup-double/",
+      "permanent": true
+    },
+    {
+      "source": "/thomas-muller-mls-cup-2026{/}?",
+      "destination": "/articles/thomas-muller-mls-cup-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/vancouver-vs-st-louis-western-conference-final-preview{/}?",
+      "destination": "/articles/vancouver-vs-st-louis-western-conference-final-preview/",
+      "permanent": true
     }
   ],
   "trailingSlash": true

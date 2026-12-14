@@ -53,7 +53,7 @@ Watch the Gil–Biel duel in the half-spaces and Saint-Maximin's fitness after a
 **Why New England could win:** home advantage, Turner's form and a captain who keeps delivering late.
 **Why Charlotte could win:** the best form of any team left and more goal sources.
 
-Full preview: [New England vs Charlotte tactical preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/).
+Full preview: [New England vs Charlotte tactical preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/).
 
 ## Western Conference Final: Vancouver vs St. Louis
 
@@ -68,14 +68,14 @@ The question is fatigue. St. Louis have played through a tight rotation and a mi
 **Why Vancouver could win:** quality in the final third and home support.
 **Why St. Louis could win:** they have already won in this stadium and suit knockout football.
 
-Full preview: [Vancouver vs St. Louis tactical preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/).
+Full preview: [Vancouver vs St. Louis tactical preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/).
 
 ## Players Who Could Decide It
 
-- **Carles Gil (NE):** back-to-back 89th-minute winners — [the story](https://kickpulse-final.vercel.app/carles-gil-late-goals-mls-playoffs/).
+- **Carles Gil (NE):** back-to-back 89th-minute winners — [the story](/articles/carles-gil-late-goals-mls-playoffs/).
 - **Pep Biel (CLT):** two playoff goals, including a 102nd-minute winner.
-- **Ryan Gauld (VAN):** one goal and three assists against San Jose — [his playoff run](https://kickpulse-final.vercel.app/ryan-gauld-mls-playoffs-2026/).
-- **Thomas Müller (VAN):** two semifinal goals after a saved penalty — [unfinished business](https://kickpulse-final.vercel.app/thomas-muller-mls-cup-2026/).
+- **Ryan Gauld (VAN):** one goal and three assists against San Jose — [his playoff run](/articles/ryan-gauld-mls-playoffs-2026/).
+- **Thomas Müller (VAN):** two semifinal goals after a saved penalty — [unfinished business](/articles/thomas-muller-mls-cup-2026/).
 - **Simon Becher (STL):** two playoff goals and the focal point of St. Louis's attack.
 
 ## Predictions
@@ -91,7 +91,7 @@ These are editorial opinions, not model-based probabilities.
 
 ## What Comes Next
 
-The winners meet on Friday 18 December. Vancouver would host if they advance; otherwise the Eastern champion hosts. Whatever happens, it will be a first-time champion — [here is why](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/). St. Louis are also chasing a rare [Open Cup–MLS Cup double](https://kickpulse-final.vercel.app/st-louis-city-open-cup-mls-cup-double/), and Charlotte a first-ever final ([their road](https://kickpulse-final.vercel.app/charlotte-fc-road-to-mls-cup-2026/)).
+The winners meet on Friday 18 December. Vancouver would host if they advance; otherwise the Eastern champion hosts. Whatever happens, it will be a first-time champion — [here is why](/articles/mls-cup-2026-first-time-champion/). St. Louis are also chasing a rare [Open Cup–MLS Cup double](/articles/st-louis-city-open-cup-mls-cup-double/), and Charlotte a first-ever final ([their road](/articles/charlotte-fc-road-to-mls-cup-2026/)).
 
 ## Related reading
 
@@ -110,9 +110,9 @@ Vancouver are favoured in the West as the top seed; the Eastern final is evenly 
 Yes. Two 15-minute periods are played, followed by penalties if needed.
 
 **Where can I watch the Conference Finals?**
-Both matches stream on Apple TV. See our [international viewing guide](https://kickpulse-final.vercel.app/mls-conference-finals-2026-kickoff-times-tv/).
+Both matches stream on Apple TV. See our [international viewing guide](/articles/mls-conference-finals-2026-kickoff-times-tv/).
 
-Live scores: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/) · [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/)
+Live scores: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/) · [KickPulse MLS hub](/competition/mls/)
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

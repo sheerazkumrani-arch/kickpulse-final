@@ -23,7 +23,7 @@ Somewhere between Foxborough and Vancouver, a trophy cabinet is about to receive
 
 ## How the Old Order Fell
 
-This was supposed to be a postseason of stars. Instead, Inter Miami — the defending champions — were swept by Columbus in Round One, and Supporters' Shield winners Nashville, who set a league-record 77 points, went out to ninth seed FC Cincinnati. We covered that collapse in our earlier piece "Messi Is Gone. Here's Who Could Win MLS Cup 2026" on our [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/).
+This was supposed to be a postseason of stars. Instead, Inter Miami — the defending champions — were swept by Columbus in Round One, and Supporters' Shield winners Nashville, who set a league-record 77 points, went out to ninth seed FC Cincinnati. We covered that collapse in our earlier piece "Messi Is Gone. Here's Who Could Win MLS Cup 2026" on our [KickPulse MLS hub](/competition/mls/).
 
 What remains is a final four with a combined total of zero MLS Cup titles — a fact MLSsoccer.com highlighted after the Conference Semifinals.
 
@@ -39,16 +39,16 @@ What remains is a final four with a combined total of zero MLS Cup titles — a 
 ![Graphic summarising the MLS Cup history of the four remaining teams](/images/mls-cup-2026-first-time-champion-history.jpg)
 
 ### Vancouver: the wound from 2025
-Vancouver reached three cup finals in 2025 and lost both MLS Cup and the Concacaf Champions Cup. Jesper Sørensen's side are the highest seed left and would host MLS Cup at BC Place for the first time if they beat St. Louis. Read our [Vancouver vs St. Louis Western Conference Final preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/).
+Vancouver reached three cup finals in 2025 and lost both MLS Cup and the Concacaf Champions Cup. Jesper Sørensen's side are the highest seed left and would host MLS Cup at BC Place for the first time if they beat St. Louis. Read our [Vancouver vs St. Louis Western Conference Final preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/).
 
 ### New England: the original nearly-men
-The Revolution are chasing a sixth MLS Cup appearance and their first since 2014. Five previous finals ended in defeat. Captain Carles Gil has decided their last two playoff matches in the 89th minute — the story behind [Gil's extraordinary late goals](https://kickpulse-final.vercel.app/carles-gil-late-goals-mls-playoffs/).
+The Revolution are chasing a sixth MLS Cup appearance and their first since 2014. Five previous finals ended in defeat. Captain Carles Gil has decided their last two playoff matches in the 89th minute — the story behind [Gil's extraordinary late goals](/articles/carles-gil-late-goals-mls-playoffs/).
 
 ### Charlotte: the newcomers
-Charlotte joined MLS in 2022 and have won all three playoff matches this year under Dean Smith. Their journey is unpacked in [Charlotte FC's road to MLS Cup](https://kickpulse-final.vercel.app/charlotte-fc-road-to-mls-cup-2026/).
+Charlotte joined MLS in 2022 and have won all three playoff matches this year under Dean Smith. Their journey is unpacked in [Charlotte FC's road to MLS Cup](/articles/charlotte-fc-road-to-mls-cup-2026/).
 
 ### St. Louis: chasing a double
-St. Louis won the 2026 US Open Cup in October — the first trophy in club history. One more title would give them the first Open Cup–MLS Cup double since the 2005 LA Galaxy. See [St. Louis CITY's potential historic double](https://kickpulse-final.vercel.app/st-louis-city-open-cup-mls-cup-double/).
+St. Louis won the 2026 US Open Cup in October — the first trophy in club history. One more title would give them the first Open Cup–MLS Cup double since the 2005 LA Galaxy. See [St. Louis CITY's potential historic double](/articles/st-louis-city-open-cup-mls-cup-double/).
 
 ## Why This Matters Beyond Trivia
 
@@ -65,7 +65,7 @@ That variety is the point. There is no single blueprint left in this bracket, wh
 | New England Revolution vs Charlotte FC | Gillette Stadium, Foxborough | 6:30 pm | 23:30 Sat | 04:30 Sun 13 Dec |
 | Vancouver Whitecaps vs St. Louis CITY SC | BC Place, Vancouver | 9:00 pm | 02:00 Sun | 07:00 Sun 13 Dec |
 
-The higher seed hosts both Conference Finals. MLS Cup is hosted by the finalist with more regular-season points, so Vancouver would host if they advance; if they lose, the East winner would host. For kickoff times in your country, use our [Conference Finals viewing guide](https://kickpulse-final.vercel.app/mls-conference-finals-2026-kickoff-times-tv/), and follow scores on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
+The higher seed hosts both Conference Finals. MLS Cup is hosted by the finalist with more regular-season points, so Vancouver would host if they advance; if they lose, the East winner would host. For kickoff times in your country, use our [Conference Finals viewing guide](/articles/mls-conference-finals-2026-kickoff-times-tv/), and follow scores on [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 ## Related reading
 
@@ -86,7 +86,7 @@ The finalist with more regular-season points hosts. Vancouver (64 points) would 
 **Who were the defending champions?**
 Inter Miami, who beat Vancouver in the 2025 final, were eliminated by Columbus in Round One.
 
-For the full tactical breakdown, read our [combined Conference Finals analysis and predictions](https://kickpulse-final.vercel.app/mls-conference-finals-2026-analysis-predictions/).
+For the full tactical breakdown, read our [combined Conference Finals analysis and predictions](/articles/mls-conference-finals-2026-analysis-predictions/).
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

@@ -71,7 +71,7 @@ Last season he finished with 16 goals and 11-12 assists in La Liga on the way to
 
 ![Barcelona without Yamal: confirmed facts versus our own analysis](/images/yamal-injury-impact-en.jpg)
 
-**Confirmed facts:** Barcelona lead La Liga with 42 points from 15 games (14 wins, 1 loss) — six clear of Real Madrid, eight clear of third-placed Atlético. Check the [latest La Liga table](https://kickpulse-final.vercel.app/live-scores) for the current standings. Karim Adeyemi, who replaced Yamal against Atlético, is widely reported as the likeliest option on the right, with Anthony Gordon also in the mix on the flanks.
+**Confirmed facts:** Barcelona lead La Liga with 42 points from 15 games (14 wins, 1 loss) — six clear of Real Madrid, eight clear of third-placed Atlético. Check the [latest La Liga table](https://kickpulse-football.vercel.app/) for the current standings. Karim Adeyemi, who replaced Yamal against Atlético, is widely reported as the likeliest option on the right, with Anthony Gordon also in the mix on the flanks.
 
 **Our own reading:** Losing a player good for 30 goal contributions across four fixtures in a congested December, including the visit of Manchester City, is a real test of this squad's depth. The points cushion gives Barcelona more room to absorb a dip than a team fighting for position would have — though the Champions League game is where his absence will be most visible.
 

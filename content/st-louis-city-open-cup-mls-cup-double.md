@@ -57,9 +57,9 @@ They were the only away team to win in the Conference Semifinals, and they did i
 
 ## The Hardest Step Next
 
-BC Place is the toughest assignment left, but St. Louis won 3-1 there in September. Read our [Vancouver vs St. Louis Western Conference Final preview](https://kickpulse-final.vercel.app/vancouver-vs-st-louis-western-conference-final-preview/) for the full tactical picture. If they get through, the opponent would be New England or Charlotte ([Eastern Conference Final preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/)).
+BC Place is the toughest assignment left, but St. Louis won 3-1 there in September. Read our [Vancouver vs St. Louis Western Conference Final preview](/articles/vancouver-vs-st-louis-western-conference-final-preview/) for the full tactical picture. If they get through, the opponent would be New England or Charlotte ([Eastern Conference Final preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/)).
 
-Whatever happens, 2026 has already changed what St. Louis CITY is. And as we explain in [MLS Cup 2026: Four Teams, No Champions](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/), the league is guaranteed a first-time winner either way.
+Whatever happens, 2026 has already changed what St. Louis CITY is. And as we explain in [MLS Cup 2026: Four Teams, No Champions](/articles/mls-cup-2026-first-time-champion/), the league is guaranteed a first-time winner either way.
 
 ## Related reading
 
@@ -79,7 +79,7 @@ No. A win at Vancouver on 12 December would give them their first MLS Cup appear
 **Who saved the decisive penalty in the Open Cup final?**
 Backup goalkeeper Ben Lundt, who stopped Santi Rodríguez's attempt.
 
-Follow the match: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/) · [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/)
+Follow the match: [KickPulse Live MLS scores](https://kickpulse-football.vercel.app/mls-live-scores/) · [KickPulse MLS hub](/competition/mls/)
 
 ## Sources
 - [MLSsoccer.com: Vancouver's MLS Cup path, Charlotte's hero & more from Conference Semifinals](https://www.mlssoccer.com/playoffs/2026/news/vancouver-mls-cup-path-charlotte-hero-more-from-conference-semifinals)

@@ -28,7 +28,7 @@ In 2022, Charlotte FC played their first MLS match. In 2026 they have yet to los
 | Round One, Game 2 | Charlotte 2-1 Chicago | Saint-Maximin 8', Toklomati 90+5' |
 | Conference Semifinal | Charlotte 3-1 Cincinnati | Saint-Maximin 64', Aloko 74', Biel 89' |
 
-Charlotte have scored seven playoff goals and conceded three. Two of their three wins came from stoppage-time goals. We reported on Toklomati's stoppage-time winner in our earlier Charlotte FC 2-1 Chicago Fire recap on the [KickPulse MLS hub](https://kickpulse-final.vercel.app/category/mls/).
+Charlotte have scored seven playoff goals and conceded three. Two of their three wins came from stoppage-time goals. We reported on Toklomati's stoppage-time winner in our earlier Charlotte FC 2-1 Chicago Fire recap on the [KickPulse MLS hub](/competition/mls/).
 
 ![Charlotte FC playoff record under Dean Smith](/images/charlotte-fc-road-smith.jpg)
 
@@ -53,11 +53,11 @@ Abada, Toklomati and Aloko have each scored once, which shows the goals are comi
 
 ## Why History Is Possible
 
-Charlotte have never reached MLS Cup. As we explain in [MLS Cup 2026: Four Teams, No Champions](https://kickpulse-final.vercel.app/mls-cup-2026-first-time-champion/), none of the four remaining clubs has won the title. Charlotte's case is that their form is the best of any team left: three wins from three.
+Charlotte have never reached MLS Cup. As we explain in [MLS Cup 2026: Four Teams, No Champions](/articles/mls-cup-2026-first-time-champion/), none of the four remaining clubs has won the title. Charlotte's case is that their form is the best of any team left: three wins from three.
 
-Their obstacle is New England and their captain Carles Gil, who has scored late winners in back-to-back playoff matches ([read the Gil story](https://kickpulse-final.vercel.app/carles-gil-late-goals-mls-playoffs/)). The all-time series favours the Revs 6-4, and each side won 1-0 at home in 2026.
+Their obstacle is New England and their captain Carles Gil, who has scored late winners in back-to-back playoff matches ([read the Gil story](/articles/carles-gil-late-goals-mls-playoffs/)). The all-time series favours the Revs 6-4, and each side won 1-0 at home in 2026.
 
-Full tactical breakdown: [New England vs Charlotte Eastern Conference Final preview](https://kickpulse-final.vercel.app/new-england-vs-charlotte-eastern-conference-final-preview/).
+Full tactical breakdown: [New England vs Charlotte Eastern Conference Final preview](/articles/new-england-vs-charlotte-eastern-conference-final-preview/).
 
 ## Frequently Asked Questions
 
