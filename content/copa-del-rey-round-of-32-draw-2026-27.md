@@ -76,7 +76,7 @@ Reus FC Reddis host Real Sociedad, who are not just one of the four Spanish Supe
 
 ## Other Ties to Watch
 
-Several of the weekend's less-discussed ties carry real upset history already built into this season's competition. Reus beat Racing de Santander to reach this round. CE Europa knocked out Rayo Vallecano on penalties. Antequera CF eliminated Levante. FC Cartagena beat Elche. Each of those results already removed a higher-division club from the bracket before the Round of 32 draw was even made, which is part of why this year's field features three fourth-tier survivors rather than the usual one or two.
+Several of the weekend's less-discussed ties carry real upset history already built into this season's competition. Reus beat Racing de Santander to reach this round. CE Europa knocked out Rayo Vallecano on penalties. Antequera CF eliminated Levante. FC Cartagena beat Elche. [Each of those results](/articles/copa-del-rey-second-round-results-1-december-2026/) already removed a higher-division club from the bracket before the Round of 32 draw was even made, which is part of why this year's field features three fourth-tier survivors rather than the usual one or two.
 
 Real Madrid's own cup history adds useful context for why no result here should be assumed: last season, Real Madrid were knocked out of the Round of 16 by Albacete, a Segunda División side. If a team two divisions below Real Madrid could eliminate them from a later round last season, the ingredients for another shock at this stage are clearly there again.
 
@@ -112,6 +112,9 @@ Five pots are built by league level, so last season's four Spanish Super Cup tea
 ## Conclusion
 
 Three fourth-tier clubs, a leader from the third tier, and the reigning Copa del Rey champions on the road already — the Round of 32 draw has set up a mid-December weekend with real upset potential built in. The giants are favourites on paper in every one of their ties, but recent Copa history, including Real Madrid's own exit to Albacete last season, is exactly why none of these results can be assumed.
+
+
+[Real Zaragoza vs Barcelona: kick-off time, TV channel and match preview](/articles/real-zaragoza-vs-barcelona-tv-channel-kick-off-time/)
 
 **Sources:** RFEF, Real Madrid CF, FC Barcelona, ESPN, Marca, Yahoo Sports, Wikipedia (2026-27 Copa del Rey). Graphics are KickPulse editorial data graphics, not match photos.
 

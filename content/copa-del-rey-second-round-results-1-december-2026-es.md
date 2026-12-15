@@ -96,4 +96,7 @@ El jueves 3 de diciembre se completa la segunda ronda con seis partidos más, in
 
 Para nuestro resumen completo de estos mismos diez partidos, consulta [Copa del Rey segunda ronda: partidos del 1 de diciembre](/articles/copa-del-rey-second-round-fixtures-today-1-december-2026-es/). Lee nuestra [previa dedicada de Extremadura vs Real Betis](/articles/extremadura-vs-real-betis-copa-del-rey-preview/) para el contexto previo a ese partido. Explora todos nuestros artículos sobre la Copa del Rey en [nuestra página de competición](/competition/copa-del-rey/), y sigue los resultados del fútbol español en directo en [KickPulse](https://kickpulse-football.vercel.app/).
 
+
+[Zaragoza – Barcelona: horario, canal y previa](/articles/real-zaragoza-vs-barcelona-tv-channel-kick-off-time-es/)
+
 **Fuentes:** ESPN, Xinhua, Yahoo Sports, athletic-club.eus, gironafc.cat, cdnumancia.com, elchecf.es, the42.ie.

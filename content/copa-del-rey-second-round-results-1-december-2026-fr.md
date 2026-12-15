@@ -96,4 +96,7 @@ Le jeudi 3 décembre achève le deuxième tour avec six affiches supplémentaire
 
 Pour notre aperçu complet de ces dix mêmes affiches, consultez [Coupe du Roi deuxième tour : les matchs du 1er décembre](/articles/copa-del-rey-second-round-fixtures-today-1-december-2026-fr/). Lisez notre [aperçu dédié Extremadura - Real Betis](/articles/extremadura-vs-real-betis-copa-del-rey-preview/) pour les coulisses de cette rencontre. Parcourez tous nos articles sur la Coupe du Roi sur [notre page compétition](/competition/copa-del-rey/), et suivez les scores du football espagnol en direct sur [KickPulse](https://kickpulse-football.vercel.app/).
 
+
+[Saragosse – Barcelone : heure, chaîne TV et avant-match](/articles/real-zaragoza-vs-barcelona-tv-channel-kick-off-time-fr/)
+
 **Sources :** ESPN, Xinhua, Yahoo Sports, athletic-club.eus, gironafc.cat, cdnumancia.com, elchecf.es, the42.ie.

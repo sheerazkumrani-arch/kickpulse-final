@@ -95,4 +95,7 @@ canonical: https://kickpulse-final.vercel.app/articles/copa-del-rey-second-round
 
 ان ہی دس مقابلوں کے مکمل پیشگی جائزے کے لیے دیکھیں [کوپا ڈیل ری دوسرا راؤنڈ: پہلے دن کے مقابلے](/articles/copa-del-rey-second-round-fixtures-today-1-december-2026-ur/)۔ ایکسٹریمادورا بمقابلہ ریال بیٹس کے پس منظر کے لیے ہمارا [مخصوص پیشگی جائزہ](/articles/extremadura-vs-real-betis-copa-del-rey-preview/) پڑھیں۔ کوپا ڈیل ری کے تمام مضامین [ہمارے مقابلہ ہب](/competition/copa-del-rey/) پر دیکھیں، اور ہسپانوی فٹبال کے لائیو اسکورز کے لیے [کک پلس](https://kickpulse-football.vercel.app/) فالو کریں۔
 
+
+[زاراگوزا بمقابلہ بارسلونا: وقت، ٹی وی چینل اور پیشگی جائزہ (انگریزی)](/articles/real-zaragoza-vs-barcelona-tv-channel-kick-off-time/)
+
 **ذرائع:** ای ایس پی این، شنہوا، یاہو اسپورٹس، ایتھلیٹک-کلب.ایوس، جیرونافسی.کیٹ، سی ڈی نومانسیا.کوم، ایلچے سی ایف.ایس، دی42.آئی ای۔
