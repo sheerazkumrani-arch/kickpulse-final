@@ -1,9 +1,10 @@
 ---
-title: "Próximos 5 partidos del Manchester United: pronóstico y descenso"
-description: "El Manchester United es 19.º con 11 puntos. Próximos 5 partidos, horarios, pronóstico de puntos y lo que necesita Pochettino para evitar el descenso."
+title: "Próximos 5 partidos del Man United: ¿puede Pochettino salvarlo?"
+description: "Próximos 5 partidos del Manchester United: calendario, lesiones, horarios en UK, EE. UU. y PKT, y tres escenarios de puntos para evitar el descenso."
 slug: "manchester-united-next-five-games-points-prediction-2026-27-es"
 date: "2026-12-15"
 time: "02:47"
+updated: "2026-12-17"
 author: "Sheeraz Khan"
 category: "Analysis"
 competition: "Premier League"
@@ -14,179 +15,111 @@ lang: "es"
 translation: "manchester-united-next-five-games-points-prediction-2026-27"
 ---
 
-# Próximos 5 partidos del Manchester United: ¿puede Pochettino salvarlo?
+# Próximos 5 partidos del Manchester United: ¿puede Pochettino salvar su temporada?
 
-El Manchester United dominó en Selhurst Park y aun así perdió 2-1 ante el colista. Igualado a 11 puntos con el Crystal Palace, solo lo supera por diferencia de goles. Los próximos cinco partidos serán decisivos.
+El Manchester United no ha vuelto a jugar en la Premier League desde perder 2-1 ante el colista, y la presión no ha dejado de crecer. Esta semana es la primera semana completa de trabajo que Mauricio Pochettino tiene desde su llegada, y termina en el campo del líder, el Arsenal. Los próximos cinco partidos dirán si el United se recupera o sigue hundiéndose.
 
-> **Respuesta rápida:** El Manchester United es 19.º con 11 puntos en 15 partidos, a dos puntos de la salvación. Sus próximos cinco partidos de liga son Arsenal (fuera), Nottingham Forest (casa), Sunderland (casa), Brighton (fuera) y Newcastle (casa). Nuestra estimación editorial es de cinco puntos, lo que lo dejaría con 16 tras 20 jornadas.
+> **Respuesta rápida:** los próximos 5 partidos del Manchester United son Arsenal (fuera, 20 de diciembre), Nottingham Forest (en casa), Sunderland (en casa), Brighton (fuera) y Newcastle (en casa). El United es 19.º con 11 puntos, igualado con el colista Crystal Palace. Nuestro pronóstico realista es de cinco puntos, es decir, 16 tras 20 jornadas.
 
-*Clasificación y estadísticas a 14 de diciembre de 2026.*
+*Última actualización (PKT): 17 de diciembre de 2026, 09:45. Las cifras de la tabla son las de Sky Sports del 14 de diciembre; el próximo partido liguero del United es el 20 de diciembre.*
 
-![Próximos 5 partidos del Manchester United: 19.º con 11 puntos, a dos de la salvación, ante Arsenal, Forest, Sunderland, Brighton y Newcastle](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-hero-es.jpg)
-*Gráfico de datos KickPulse. Colores de los clubes aproximados.*
+![Los próximos 5 partidos del Manchester United: 19.º puesto, 11 puntos en 15 partidos, 2 puntos de la salvación y 5 puntos previstos, con los cinco encuentros](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-hero-es.jpg)
 
-**Claves**
-- El United es 19.º con 11 puntos (G2 E5 P8), igualado con el colista Crystal Palace.
-- Pochettino solo ha sumado tres puntos en sus cinco primeros partidos de liga.
-- Solo cuatro clubes de la Premier League se han salvado tras ser colistas en Navidad.
-- Forest y Sunderland en Old Trafford son los partidos más asequibles de la serie.
-- Nuestro pronóstico realista es de cinco puntos, en un rango de uno a ocho.
+## Dónde está el United
 
-## Calendario de los próximos 5 partidos del Manchester United
+![Los cuatro últimos de la Premier League tras 15 jornadas: Sunderland 13 puntos, Ipswich 12, Manchester United 11 (diferencia de goles -13) y Crystal Palace 11 (-16), con el United a dos puntos de la salvación](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-standings-es.jpg)
 
-| Fecha | Partido | Reino Unido | Este de EE. UU. | Pakistán (PKT) |
-|---|---|---|---|---|
-| dom. 20 dic. | Arsenal (V) | 16:30 | 11:30 | 21:30 |
-| dom. 27 dic. | Nottingham Forest (L) | 16:30 | 11:30 | 21:30 |
-| mié. 30 dic. | Sunderland (L) | 19:30 | 14:30 | 00:30 (jue. 31 dic.) |
-| sáb. 2 ene. | Brighton (V) | 12:30 | 07:30 | 17:30 |
-| jue. 7 ene. | Newcastle (L) | 20:00 | 15:00 | 01:00 (vie. 8 ene.) |
+El United es 19.º con 11 puntos en 15 partidos (2 victorias, 5 empates, 8 derrotas, 19 goles a favor y 32 en contra). Está igualado a puntos con el Crystal Palace, 20.º, y solo lo supera por diferencia de goles: -13 frente a -16. El Sunderland, 17.º, tiene 13 puntos, así que la salvación está a dos puntos. Según Sky Sports, es uno de los peores arranques ligueros del club en generaciones, y el United sigue sin portería a cero en liga esta temporada.
 
-![Los cinco próximos partidos del Manchester United con horarios de Reino Unido y Pakistán y puntos previstos por KickPulse](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-fixtures-es.jpg)
-*Los pronósticos son estimaciones editoriales de KickPulse.*
+Pochettino ha sumado tres puntos en sus primeros cinco partidos de liga. El análisis de Sky muestra que el United crea más ocasiones con él, pero las convierte menos: tiene la peor tasa de conversión de la liga, que empeora, y concede más disparos. Un análisis de LiveScore sitúa sus goles esperados en unos 2,03 por partido, frente a 1,27 goles reales.
 
-## Dónde está el United: los hechos
+## Qué ha cambiado esta semana
 
-El United suma dos victorias, cinco empates y ocho derrotas en 15 partidos de liga, con 19 goles a favor y 32 en contra. Según Sky Sports, es el peor arranque del club tras 15 jornadas en 86 años. Sus dos triunfos llegaron ante recién ascendidos, el Ipswich y el Coventry.
+La mejor noticia es el tiempo. Tras siete partidos en 22 días, el United tiene una semana libre, y Pochettino estudia doble sesión de entrenamiento sin hacer «locuras» que provoquen lesiones, según ESPN. Tras el Palace dijo que cree que la plantilla es suficientemente buena para salvarse.
 
-La zona baja está muy apretada. Sunderland y Fulham tienen 13 puntos, el Ipswich 12, y United y Palace 11. El Palace es 20.º solo porque su diferencia de goles es tres peor.
+Matheus Cunha aportó el miércoles una visión más humana. Dijo que la duda pesa en el grupo y que el ruido exterior llega al vestuario, pero que el United es «completamente capaz» de ganar en el Arsenal. Añadió que Pochettino insiste en que los jugadores se ganen la suerte.
 
-![Los cuatro últimos de la Premier League: Sunderland 13, Ipswich 12, Manchester United 11, Crystal Palace 11](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-standings-es.jpg)
-*Zona baja a 14 de diciembre de 2026. Fuente: Sky Sports.*
-
-Con Pochettino: una victoria y cuatro derrotas en cinco partidos de liga. Según Sky, el United genera más goles esperados pero marca menos, y recibe más tiros.
-
-## Lo que dijo Pochettino tras el Palace
-
-Tras la derrota del 13 de diciembre, Pochettino transmitió frustración más que pánico. Su equipo «creó más» y «dominó el partido», dijo, pero el fútbol exige marcar cuando llegan las ocasiones. Preguntado por si la plantilla es suficiente para salvarse, respondió: «¿Para mí? Sí».
-
-Admitió que algo «tiene que cambiar». «Si no creemos, deberíamos rendirnos», añadió.
-
-Sobre enero, confirmó conversaciones sin dar nombres, y respaldó a Ayden Heaven, cuyo error propició el segundo gol. Antes del Arsenal estudia dobles sesiones, pero sin «locuras».
-
-## Novedades de la plantilla antes del Arsenal
-
-Matheus Cunha y Matthijs de Ligt se perdieron el Palace por «pequeños problemas» y podrían volver en el Emirates, igual que Lisandro Martínez. Benjamin Šeško (tibia), Leny Yoro y Carlos Baleba (isquiotibiales) vuelven en enero; Manuel Ugarte (ligamentos de rodilla) no tiene fecha. La buena noticia: Marcus Rashford volvió con una asistencia ante el Palace.
-
-## Arsenal a domicilio: la prueba más dura
-
-El Arsenal lidera la liga con 34 puntos. El United ganó 3-2 en el Emirates el pasado enero, pero era otro equipo.
-
-**Análisis KickPulse:** la mejor vía del United es un bloque compacto y contragolpes rápidos con Bryan Mbeumo y Rashford. Un partido abierto favorece al Arsenal. **Pronóstico: derrota.**
-
-## ¿Colista en Navidad? Por qué importa este fin de semana
-
-Es la última jornada antes de Navidad, y el Palace juega antes en Sunderland.
-
-Solo cuatro clubes de la Premier League se han salvado tras ser colistas en Navidad: West Brom en 2004-05, Sunderland en 2013-14, Leicester en 2014-15 y Wolves en 2022-23. Los otros 30 descendieron (Press Association).
-
-| Sunderland-Palace | Arsenal-United | United en Navidad |
-|---|---|---|
-| Gana el Palace | Cualquier resultado salvo victoria del United | Colista |
-| Empate | Pierde el United | Colista |
-| Empate | Empata el United | 19.º (mejor diferencia de goles) |
-| Pierde el Palace | Pierde el United | 19.º, salvo que el United pierda por cuatro goles más que el Palace |
-| Cualquier resultado | Gana el United | No colista |
-
-## Forest y Sunderland: los partidos en casa que hay que ganar
-
-El Forest es 14.º con 15 puntos, invicto en cuatro partidos con Oliver Glasner, aunque empata demasiado. **Pronóstico: empate.**
-
-El Sunderland, 17.º, tiene dos puntos más y genera poco en juego, aunque sus saques de banda largos castigan a una defensa sin porterías a cero en liga. Es la mejor oportunidad del United. **Pronóstico: victoria.**
-
-## Del Sunderland al Brighton: 65 horas de recuperación
-
-Sunderland (30 dic., 19:30) y Brighton (2 ene., 12:30): unas 65 horas de diferencia, con viaje incluido.
-
-El Brighton es 3.º con 27 puntos y la mejor diferencia de goles de la liga (+17). **Pronóstico: derrota.**
-
-Después, cinco días separan el Brighton del Newcastle. El Newcastle, 10.º con 22 puntos, ganó 2-1 al United el 2 de diciembre con un doblete de Harvey Barnes. **Pronóstico: empate.**
-
-## Pronóstico de puntos y contador de la salvación
-
-Son estimaciones editoriales de KickPulse, no resultados de un modelo.
-
-| Partido | Fecha | L/V | Pronóstico | Resultado | Puntos previstos | Puntos reales | Total |
-|---|---|---|---|---|---:|---:|---:|
-| Arsenal | 20 dic. | V | Derrota | Por jugar | 0 | – | 11 |
-| Nottingham Forest | 27 dic. | L | Empate | Por jugar | 1 | – | 12 |
-| Sunderland | 30 dic. | L | Victoria | Por jugar | 3 | – | 15 |
-| Brighton | 2 ene. | V | Derrota | Por jugar | 0 | – | 15 |
-| Newcastle | 7 ene. | L | Empate | Por jugar | 1 | – | 16 |
-
-| Escenario | Puntos en 5 partidos | Total tras 20 | Necesita en 18 para 36 | Necesita para 40 |
-|---|---:|---:|---:|---:|
-| Pesimista | 1 | 12 | 24 (1,33 por partido) | 28 (1,56) |
-| Realista | 5 | 16 | 20 (1,11) | 24 (1,33) |
-| Optimista | 8 | 19 | 17 (0,94) | 21 (1,17) |
-
-![Contador de puntos para la salvación del Manchester United: 12, 16 o 19 puntos tras 20 partidos](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-survival-tracker-es.jpg)
-*36 y 40 puntos son referencias, no garantías.*
-
-El United suma 0,73 puntos por partido. 36 y 40 son referencias, no garantías: el West Brom se salvó con 34 en 2004-05. Según Sports Illustrated, el modelo de Opta da un 38,35 % de probabilidad de descenso.
+Las lesiones siguen siendo un problema. Cunha y Matthijs de Ligt se perdieron el partido del Palace por «pequeños problemas» y son opciones para el Arsenal. Lisandro Martínez, Leny Yoro, Carlos Baleba, Manuel Ugarte y Benjamin Šeško también faltaron, y Šeško no volverá hasta finales de enero. Kobbie Mainoo y Marcus Rashford regresaron desde el banquillo en Selhurst Park.
 
 ## Las preguntas que KickPulse ya planteó
 
-Cuando llegó Pochettino, [nos preguntamos si un entrenador sin un gran título en Inglaterra podía arreglar un club de este tamaño](/articles/pochettino-manchester-united-trophyless-record/) (en inglés), y defendimos que el verdadero reto era la permanencia, no los trofeos. También advertimos que su presión alta exigía un estado físico que el United no tenía: estaba entre los últimos en distancia recorrida e intensidad de sprints.
+Cuando llegó Pochettino, [nos preguntamos si un entrenador sin un gran título en Inglaterra podía arreglar un club de este tamaño](/articles/pochettino-manchester-united-trophyless-record/) (en inglés), y defendimos que la prueba era la permanencia, no los trofeos. También advertimos de que un estilo de presión exige una forma física que al United le faltaba. [La derrota 4-0 en Liverpool](/articles/liverpool-4-0-man-united-pochettino-debut/) (en inglés) mostró el coste de preparar poco: Yoro fue expulsado a los ocho minutos y Pochettino solo había tenido tres entrenamientos.
 
-Antes de su debut, [nuestra guía de Anfield](/articles/pochettino-record-against-liverpool-anfield-debut/) (en inglés) recordaba su balance de tres victorias en 19 partidos contra el Liverpool y veía improbable una presión completa en la primera semana. [La derrota 4-0](/articles/liverpool-4-0-man-united-pochettino-debut/) (en inglés) lo confirmó: Leny Yoro fue expulsado a los ocho minutos, tras solo tres entrenamientos.
+**Análisis KickPulse:** ambas dudas siguen vigentes. La diferencia es que una semana libre le da por fin tiempo para organizar la defensa antes de que vuelva el calendario apretado.
 
-**Análisis KickPulse:** esas dudas siguen ahí. El United aún no tiene ninguna portería a cero en liga, la presión sigue sin funcionar y esta primera semana libre le da el tiempo de trabajo que le faltó desde el principio.
+## Los cinco partidos
 
-## De 1974 a 2026
+![Los cinco partidos (Arsenal fuera, Nottingham Forest en casa, Sunderland en casa, Brighton fuera, Newcastle en casa) con horarios del Reino Unido y PKT y el resultado y los puntos previstos por KickPulse](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-fixtures-es.jpg)
 
-El último descenso del United fue en 1973-74, con regreso inmediato. La salvación sigue siendo más probable, pero el descenso ya no es remoto.
+| Fecha | Partido | Reino Unido | Este de EE. UU. | PKT |
+|---|---|---|---|---|
+| Dom. 20 dic. | Arsenal (fuera) | 16:30 | 11:30 | 21:30 |
+| Dom. 27 dic. | Nottingham Forest (casa) | 16:30 | 11:30 | 21:30 |
+| Mié. 30 dic. | Sunderland (casa) | 19:30 | 14:30 | 00:30 (31 dic.) |
+| Sáb. 2 ene. | Brighton (fuera) | 12:30 | 07:30 | 17:30 |
+| Jue. 7 ene. | Newcastle (casa) | 20:00 | 15:00 | 01:00 (8 ene.) |
 
-![Cronología desde el descenso del Manchester United en 1974 hasta 2026, con los cuatro clubes que se salvaron siendo colistas en Navidad](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-timeline-es.jpg)
-*Fuente: Press Association, Sky Sports.*
+**Arsenal (fuera).** El líder tiene seis puntos de ventaja y acaba de ganar 4-1 al Bournemouth. Solo se espera la baja de Bukayo Saka. El United ganó allí 3-2 el pasado enero, pero la distancia entre ambos es hoy mucho mayor. Pronóstico: derrota.
 
-## Enero: lo que necesita el United
+**Nottingham Forest (casa).** El Forest es 14.º con 15 puntos y ha empatado demasiados partidos que pudo ganar. El United debe verlo como una oportunidad de sumar en Old Trafford, aunque el empate es lo realista. Pronóstico: empate.
 
-**Análisis KickPulse:** con Šeško de baja hasta finales de enero, un delantero es la carencia más evidente, y las lesiones en el centro de la defensa convierten a un central con experiencia en la segunda necesidad.
+**Sunderland (casa).** El partido clave. El Sunderland es 17.º con 13 puntos, y una victoria colocaría al United por encima del club que está del lado seguro de la línea. Su juego directo y sus saques de banda largos pondrán a prueba a una defensa sin portería a cero. Pronóstico: victoria.
 
-## Análisis KickPulse: lo que debe cambiar
+**Brighton (fuera).** Unas 65 horas separan al Sunderland del Brighton, tercero con +17 de diferencia de goles: es el recorte de descanso más duro de la serie. Pronóstico: derrota.
 
-La presión de Pochettino exige un tiempo de entrenamiento que falta. A corto plazo: bloque compacto tras pérdida, un lateral atrás, una pareja de centrales estable y más calma al definir.
+**Newcastle (casa).** El United tendrá cinco días para preparar la revancha de una derrota 2-1 a principios de diciembre. Pronóstico: empate.
 
-![Los problemas del Manchester United en las dos áreas: 32 goles encajados en liga y ninguna portería a cero, con soluciones tácticas ilustrativas](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-tactics-es.jpg)
-*El diagrama táctico es ilustrativo, no se basa en datos de seguimiento.*
+## ¿Colista en Navidad?
+
+![Cronología de 1974 a 2026: descenso del United en 1973-74, ascenso en 1974-75, los cuatro clubes que se salvaron siendo colistas en Navidad (2004-05, 2013-14, 2014-15, 2022-23) y la posición actual del United](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-timeline-es.jpg)
+
+El último partido de liga del United antes de Navidad es el del Arsenal. El Crystal Palace visita al Sunderland antes ese mismo día, así que una victoria del Palace seguida de un partido sin victoria del United dejaría al United colista el 25 de diciembre. Según un estudio de la Press Association, de 34 clubes de la Premier League colistas en Navidad, solo cuatro se salvaron: West Brom (2004-05), Sunderland (2013-14), Leicester (2014-15) y Wolves (2022-23).
+
+## Tres escenarios tras 20 jornadas
+
+![Contador de puntos para salvarse: el United con 12, 16 o 19 puntos tras 20 partidos en los escenarios pesimista, realista y optimista, con los puntos por partido necesarios para llegar a 36 o 40](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-survival-tracker-es.jpg)
+
+Son estimaciones editoriales de KickPulse, no resultados de un modelo.
+
+| Partido | Pesimista | Realista | Optimista |
+|---|---:|---:|---:|
+| Arsenal (fuera) | 0 | 0 | 0 |
+| Forest (casa) | 1 | 1 | 3 |
+| Sunderland (casa) | 0 | 3 | 3 |
+| Brighton (fuera) | 0 | 0 | 1 |
+| Newcastle (casa) | 0 | 1 | 1 |
+| **Puntos en 5 partidos** | **1** | **5** | **8** |
+| **Total tras 20 jornadas** | **12** | **16** | **19** |
+
+Quedarán 18 partidos después de esta serie. Llegar a 36 puntos exigiría 24, 20 o 17 más según el escenario (1,33, 1,11 y 0,94 por partido); 40 puntos exigirían 28, 24 o 21 (1,56, 1,33 y 1,17). Son cifras ilustrativas, no garantías: el West Brom se salvó con 34 puntos en 2004-05. Sports Illustrated informó de que el modelo de Opta daba al United un 38,35 % de riesgo de descenso tras la derrota en el Palace.
+
+## Qué podría cambiarlo todo
+
+![Los hechos y las soluciones tras 15 jornadas: 32 goles encajados, ninguna portería a cero, 3 puntos en los 5 primeros partidos de Pochettino, la peor tasa de conversión de tiros de la liga y cuatro soluciones ilustrativas a corto plazo](/images/manchester-united-next-five-games-points-prediction-2026-27/manchester-united-next-five-games-points-prediction-2026-27-tactics-es.jpg)
+
+**Análisis KickPulse:** el United no necesita más disparos, sino mejores y una definición más serena. En defensa, un bloque compacto al perder el balón, un lateral que se quede como cobertura y una pareja de centrales estable reducirían el daño hasta los refuerzos de enero. Pochettino dice que el club lo está hablando, sin dar nombres. Mientras Šeško esté fuera, un delantero es la necesidad evidente.
 
 ## Veredicto
 
-Cinco puntos mantendrían vivo al United; siete o más cambiarían el ánimo; uno solo sería una emergencia. Forest y Sunderland en Old Trafford lo decidirán.
+Cinco puntos mantienen viva la temporada. Siete o más cambiarían el ánimo. Un solo punto convertiría la tabla de Navidad en una emergencia. El partido contra el Sunderland en Old Trafford pesa más que cualquier otro.
 
 ## Preguntas frecuentes
 
-**¿Contra quién juega ahora el Manchester United?**
-Contra el Arsenal a domicilio, el domingo 20 de diciembre a las 16:30 hora británica (21:30 en Pakistán).
+**¿Contra quién juega el Manchester United ahora?** Contra el Arsenal fuera, el domingo 20 de diciembre a las 16:30 en Reino Unido (21:30 PKT).
 
-**¿En qué puesto está el Manchester United?**
-19.º, con 11 puntos en 15 partidos, igualado con el colista Crystal Palace a 14 de diciembre de 2026.
+**¿Dónde está el Manchester United en la tabla?** 19.º, con 11 puntos en 15 partidos, igualado a puntos con el Crystal Palace.
 
-**¿Cuántos puntos necesita el Manchester United para salvarse?**
-No hay cifra fija: depende de los rivales, aunque de 36 a 40 puntos suele servir de referencia.
+**¿Puede Pochettino salvar al Manchester United?** Puede. La distancia con la salvación es de dos puntos con 23 partidos por jugar, pero la defensa y la definición deben mejorar pronto.
 
-**¿Puede Pochettino salvar al Manchester United del descenso?**
-Sí: está a dos puntos con 23 jornadas por delante, pero ataque y defensa deben mejorar rápido.
-
-**¿Cuándo descendió por última vez el Manchester United?**
-Al final de la temporada 1973-74. El club ascendió de nuevo a la primera.
-
-## Lecturas relacionadas
-- [El resumen semanal del fútbol europeo](/articles/weekly-football-roundup-week-50-bayern-real-madrid-2026-es/)
-- [Pochettino y su larga espera por un título (en inglés)](/articles/pochettino-manchester-united-trophyless-record/)
-- [Su debut con derrota 4-0 en Anfield (en inglés)](/articles/liverpool-4-0-man-united-pochettino-debut/)
-- [El historial de Pochettino ante el Liverpool (en inglés)](/articles/pochettino-record-against-liverpool-anfield-debut/)
-- [Más análisis de la Premier League](/competition/premier-league/)
-- [Resultados en directo y clasificación de la Premier League en KickPulse Live](https://kickpulse-football.vercel.app/premier-league-live-scores/)
+**¿Puede el United ser colista en Navidad?** Sí. Una victoria del Palace en Sunderland y ninguna del United en el Arsenal lo dejarían colista.
 
 ## Fuentes
-- Manchester United, rueda de prensa de Pochettino tras el Crystal Palace (13 dic. 2026): https://www.manutd.com/en/news/mauricio-pochettino-press-conference-after-crystal-palace-13-dec-2026
-- Sky Sports, Pochettino ve la plantilla «suficiente» (14 dic. 2026): https://www.skysports.com/football/news/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat
-- Sky Sports, estadísticas con Pochettino (14 dic. 2026): https://www.skysports.com/football/news/13623661/manchester-united-worse-under-mauricio-pochettino-key-stats-declining-as-problems-ramp-up-after-crystal-palace-defeat
+
 - Sky Sports, clasificación de la Premier League (14 dic. 2026): https://www.skysports.com/premier-league-table
-- ESPN, dobles sesiones de entrenamiento (15 dic. 2026): https://www.espn.com.au/football/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united
-- Manchester Evening News, parte médico (14 dic. 2026): https://www.manchestereveningnews.co.uk/sport/football/cunha-de-ligt-sesko-yoro-35053757
-- Press Association vía The Herald, colistas en Navidad (14 dic. 2026): https://www.heraldscotland.com/sport/uk-sport/26816445.man-utd-may-bottom-christmas---12-teams-position-survive/
-- FotMob, Manchester United-Sunderland: https://www.fotmob.com/matches/sunderland-vs-manchester-united/2wgr5i
-- SI vía LiveScore, proyección de Opta (13-14 dic. 2026): https://www.livescore.com/en/news/football/premier-league/supercomputer-predicts-man-utd-final-premier-league-standings-after-crystal-palace-defeat-si/
+- Sky Sports, entrevista a Cunha (16 dic. 2026): https://www.skysports.com/football/news/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal
+- Sky Sports, estadísticas con Pochettino (14 dic. 2026): https://www.skysports.com/football/news/13623661/manchester-united-worse-under-mauricio-pochettino-key-stats-declining-as-problems-ramp-up-after-crystal-palace-defeat
+- ESPN, doble sesión de entrenamiento (15 dic. 2026): https://www.espn.com.au/football/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united
+- Manchester United, previa del Arsenal (15 dic. 2026): https://www.manutd.com/en/news/how-to-watch-and-follow-arsenal-v-manchester-united-20-dec-2026
+- Press Association vía The Herald, colistas en Navidad: https://www.heraldscotland.com/sport/uk-sport/26816445.man-utd-may-bottom-christmas---12-teams-position-survive/
+- Manchester Evening News, parte de lesiones (14 dic. 2026): https://www.manchestereveningnews.co.uk/sport/football/cunha-de-ligt-sesko-yoro-35053757
+- SI vía LiveScore, proyección de Opta: https://www.livescore.com/en/news/football/premier-league/supercomputer-predicts-man-utd-final-premier-league-standings-after-crystal-palace-defeat-si/
