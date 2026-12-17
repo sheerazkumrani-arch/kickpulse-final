@@ -1,14 +1,14 @@
 ---
-title: "Zaragoza-Barça: 17 sin perder ante 10 victorias seguidas"
-seo_title: "Zaragoza - Barcelona: horario, TV y dónde ver la Copa"
-description: "Zaragoza - Barcelona de Copa del Rey: horario (21:00), TV en abierto en La 1, bajas y cómo puede hacer daño al Barça un Zaragoza con 17 partidos invicto."
+title: "Real Zaragoza – Barcelona: cronología en la Copa del Rey, 1963-2026"
+seo_title: "Zaragoza – Barcelona: cronología e historial en la Copa del Rey"
+description: "Cronología Real Zaragoza – Barcelona en la Copa del Rey, de las finales de 1963 y 1986 al 0-3 del 15 de diciembre de 2026, y qué pasó con las rachas."
 slug: real-zaragoza-vs-barcelona-tv-channel-kick-off-time-es
 lang: es
 translation_of: "real-zaragoza-vs-barcelona-tv-channel-kick-off-time"
 translation: "real-zaragoza-vs-barcelona-tv-channel-kick-off-time"
 date: 2026-12-15
 time: "10:34"
-updated: 2026-12-15
+updated: 2026-12-17
 author: Sheeraz Khan
 category: Match previews
 competition: Copa del Rey
@@ -17,183 +17,95 @@ season: 2026-27
 teams: ["Real Zaragoza", "Barcelona"]
 players: ["Pau Sans", "Ander Herrera", "Diego González", "Raphinha", "Gabriel Jesus", "Pau Cubarsí", "Lamine Yamal"]
 managers: ["Ibai Gómez", "Hansi Flick"]
-keywords: [zaragoza barcelona, horario zaragoza barcelona, dónde ver zaragoza barcelona, zaragoza barcelona tv, dieciseisavos copa del rey, racha zaragoza invicto]
+keywords: [cronología zaragoza barcelona, historial zaragoza barcelona copa del rey, final copa del rey 1986 zaragoza barcelona, racha invicta zaragoza]
 image: /images/real-zaragoza-vs-barcelona-hero-es.jpg
-image_alt: "Gráfico previo del Zaragoza - Barcelona de dieciseisavos de la Copa del Rey con el blanco y azul del Zaragoza y el azulgrana del Barça, que muestra los 17 partidos invicto, las 10 victorias seguidas y el inicio a las 21:00"
+image_alt: "Real Zaragoza 0-3 Barcelona el 15 de diciembre de 2026: goles de Gabriel Jesus (minutos 7 y 42) y Karim Adeyemi (12), fin de los 17 partidos invicto del Zaragoza y racha de 11 victorias del Barcelona"
 ---
 
-> **Respuesta rápida:** El Real Zaragoza - Barcelona arranca a las **21:00 (hora peninsular) del martes 15 de diciembre de 2026** (20:00 en Reino Unido, 15:00 ET, **01:00 PKT del miércoles**) en el Ibercaja Estadio, en los dieciseisavos de final de la Copa del Rey. Se emite en abierto en **La 1 y RTVE Play** en España, y en **Premier Sports 1** en Reino Unido. El Zaragoza, de tercera categoría, encadena 17 partidos invicto; el Barcelona suma 10 victorias seguidas.
+# Cronología Real Zaragoza – Barcelona: de las finales de 1963 y 1986 al 0-3 de 2026
 
-![Gráfico previo del Zaragoza - Barcelona de dieciseisavos de la Copa del Rey: Zaragoza, 17 partidos invicto; Barcelona, 10 victorias seguidas; inicio a las 21:00](/images/real-zaragoza-vs-barcelona-hero-es.jpg)
+Real Zaragoza y Barcelona se enfrentan en la Copa del Rey desde hace más de 60 años, y hasta esta semana el Zaragoza tenía mejor balance en los cruces eliminatorios. El 15 de diciembre de 2026, el Barcelona ganó 0-3 en el Ibercaja Estadio y se metió en los octavos de final. Estos son los cruces clave de cómo ha llegado este duelo hasta aquí.
 
-Uno no pierde desde agosto. El otro no se deja un punto desde octubre. El Real Zaragoza, que juega en la tercera categoría del fútbol español por primera vez en décadas, recibe a un Barcelona que ha ganado sus últimos 10 partidos y ha marcado 88 goles en 23 encuentros esta temporada. Sobre el papel, no hay color. En la Copa del Rey, y ante este rival, la historia dice otra cosa: el Zaragoza ha eliminado al Barcelona en siete de las 12 eliminatorias coperas entre ambos clubes, según el FC Barcelona.
+> **Respuesta rápida:** Real Zaragoza – Barcelona es uno de los cruces más históricos de la Copa del Rey. El Zaragoza pasó en siete de los primeros 12 cruces, incluida la final de 1986, pero el Barcelona lo goleó 0-3 el 15 de diciembre de 2026, acabó con sus 17 partidos invicto y alargó su propia racha a 11 victorias seguidas.
 
-Además, es el primer partido del Barça contra el Zaragoza en más de 13 años. El último precedente fue un 0-3 azulgrana en La Romareda el 14 de abril de 2013.
+*Última actualización (PKT): 17 de diciembre de 2026, 09:45. Para el partido en sí, lee nuestra [crónica completa del Zaragoza 0-3 Barcelona](/articles/real-zaragoza-vs-barcelona-copa-del-rey-match-report-2026-es/).*
 
-## Zaragoza - Barcelona: horario y canal de TV
+![Real Zaragoza 0-3 Barcelona el 15 de diciembre de 2026: goles de Gabriel Jesus (minutos 7 y 42) y Karim Adeyemi (12), fin de los 17 partidos invicto del Zaragoza y racha de 11 victorias del Barcelona](/images/real-zaragoza-vs-barcelona-hero-es.jpg)
 
-| Dato | Información |
-|---|---|
-| Competición | Copa del Rey 2026-27, dieciseisavos de final (partido único) |
-| Fecha | Martes 15 de diciembre de 2026 |
-| Estadio | Ibercaja Estadio, Zaragoza (casa provisional mientras se construye la nueva Romareda) |
-| Hora (España) | 21:00 CET |
-| Hora (Reino Unido) | 20:00 GMT |
-| Hora (EE. UU.) | 15:00 ET / 12:00 PT |
-| Hora (Pakistán) | **01:00 PKT, miércoles 16 de diciembre** |
-| TV en España | La 1 y RTVE Play (en abierto), TV3 / 3Cat en Cataluña |
-| Reino Unido e Irlanda | Premier Sports 1 / Premier Sports Player |
-| EE. UU. | ESPN Deportes, ESPN+ |
+## Cruces seleccionados Real Zaragoza – Barcelona en la Copa del Rey
 
-*Horario y televisiones en España: FC Barcelona, Mundo Deportivo y Heraldo de Aragón. Reino Unido y EE. UU.: Goal y Everything Barca. Consulta la programación local antes del partido.*
+La tabla recoge nueve de los 12 cruces anteriores que nuestras fuentes nombran uno a uno, más el de esta temporada. Los otros tres, en los que pasó el Barcelona, no se detallan en nuestras fuentes y no aparecen aquí.
 
-## Dónde ver el Zaragoza - Barcelona en todo el mundo
-
-![Horarios y canales de TV del Zaragoza - Barcelona en España, Reino Unido, EE. UU., Pakistán, India, el Golfo y Latinoamérica](/images/real-zaragoza-vs-barcelona-kickoff-tv-es.jpg)
-
-| País / región | Hora local | Dónde verlo |
+| Temporada | Ronda | Qué ocurrió |
 |---|---|---|
-| España | 21:00, mar. | La 1, RTVE Play; TV3, 3Cat (Cataluña) |
-| Reino Unido e Irlanda | 20:00, mar. | Premier Sports 1, Premier Sports Player |
-| EE. UU. | 15:00 ET / 12:00 PT, mar. | ESPN Deportes, ESPN+ |
-| México | 14:00, mar. | Consulta la programación local |
-| Argentina | 17:00, mar. | Disney+ (según informaciones) |
-| Francia, Alemania, Italia | 21:00, mar. | DAZN (según informaciones) |
-| Nigeria | 21:00, mar. | Consulta la programación local |
-| Arabia Saudí / MENA | 23:00, mar. | MBC Shahid (según informaciones) |
-| EAU | 00:00, miér. | MBC Shahid (según informaciones) |
-| Pakistán | 01:00, miér. | No se ha encontrado televisión confirmada |
-| India | 01:30, miér. | No se ha encontrado televisión confirmada |
+| 1962-63 | Final | Barcelona 3-1 Zaragoza, en el Camp Nou |
+| 1963-64 | Semifinal | El Zaragoza elimina al Barcelona |
+| 1964-65 | Cuartos | El Zaragoza elimina al Barcelona |
+| 1965-66 | Semifinal | El Zaragoza elimina al Barcelona |
+| 1974-75 | Cuartos | El Zaragoza elimina al Barcelona |
+| 1985-86 | Final | Zaragoza 1-0 Barcelona, gol de Rubén Sosa en el Vicente Calderón |
+| 2003-04 | Eliminatoria | El Zaragoza elimina al Barcelona |
+| 2005-06 | Eliminatoria | El Zaragoza elimina al Barcelona |
+| 2006-07 | Ida y vuelta | Zaragoza gana 1-0, Barcelona 2-1; 2-2 global, el Barcelona pasa por goles fuera |
+| 15 dic. 2026 | Dieciseisavos | Real Zaragoza 0-3 Barcelona |
 
-*«Según informaciones» significa que la televisión aparece en una sola fuente (Everything Barca) que no hemos podido confirmar en otro lugar. Los derechos cambian a menudo, así que consulta la televisión oficial de tu país.*
+![Tabla de cruces seleccionados entre Real Zaragoza y Barcelona en la Copa del Rey de 1962-63 a 2026-27, con las finales de 1963 y 1986 y el 0-3 del 15 de diciembre de 2026](/images/real-zaragoza-vs-barcelona-kickoff-tv-es.jpg)
 
-## La racha de 17 partidos invicto del Zaragoza
+Fuentes: AS (eliminatorias), Heraldo (finales). La eliminatoria de 2006-07 fue la última en Copa antes de esta temporada; el último enfrentamiento entre ambos, en cualquier competición, fue una victoria del Barcelona por 3-0 en Liga en La Romareda en abril de 2013.
 
-La temporada del Zaragoza empezó mal: derrota por 2-0 en el campo del Nàstic de Tarragona el 30 de agosto, en su primer partido en Primera Federación. Desde entonces no ha vuelto a perder. El equipo de Ibai Gómez lidera el Grupo 2 con 37 puntos en 16 jornadas, seis más que el FC Cartagena, con 31 goles a favor y 13 en contra, el mejor balance del grupo. Según Goal, 37 puntos es un récord del club a estas alturas de temporada.
+## Por qué destaca el balance del Zaragoza ante el Barcelona
 
-![Gráfico de la racha de 17 partidos invicto del Real Zaragoza: 13 victorias y 4 empates desde el 5 de septiembre de 2026](/images/real-zaragoza-vs-barcelona-unbeaten-run-es.jpg)
+Las fuentes cuentan de forma distinta los partidos de Copa entre ambos clubes, así que usamos solo la cifra que podemos rastrear: AS recoge 28 (15 victorias del Barcelona, nueve del Zaragoza y cuatro empates). Una cifra menor, 22 partidos, vista en otros medios, no pudo vincularse a ninguna fuente primaria y no se usa. Las 68 victorias, 27 empates y 23 derrotas de la web oficial del Barça son el balance global del duelo, no solo de Copa. El dato de las eliminatorias es más claro y lo respaldan AS y la web oficial del Barça: antes de esta temporada, el Zaragoza había pasado en siete de los 12 cruces de Copa y el Barcelona en cinco. Según el cálculo de KickPulse, la victoria del Barcelona el 15 de diciembre deja al Zaragoza en siete de 13 y al Barcelona en seis de 13.
 
-| # | Fecha | Rival | Campo | Resultado (Zaragoza primero) | Res. | Competición |
-|---|---|---|---|---|---|---|
-| 1 | 5 sep. | Antequera | Local | 1-0 | V | Liga |
-| 2 | 13 sep. | Juventud Torremolinos | Visitante | 4-3 | V | Liga |
-| 3 | 20 sep. | FC Cartagena | Local | 1-0 | V | Liga |
-| 4 | 25 sep. | UD Ibiza | Visitante | 2-0 | V | Liga |
-| 5 | 4 oct. | CD Teruel | Local | 4-1 | V | Liga |
-| 6 | 11 oct. | Atlético Madrileño | Visitante | 4-4 | E | Liga |
-| 7 | 18 oct. | Real Murcia | Visitante | 0-0 | E | Liga |
-| 8 | 23 oct. | CE Europa | Visitante | 1-0 | V | Liga |
-| 9 | 27 oct. | CD Tudelano | Visitante | 4-0 | V | Copa del Rey 1.ª ronda |
-| 10 | 31 oct. | Villarreal B | Local | 2-2 | E | Liga |
-| 11 | 7 nov. | SD Huesca | Local | 2-0 | V | Liga |
-| 12 | 14 nov. | Real Jaén | Visitante | 4-0 | V | Liga |
-| 13 | 21 nov. | Rayo Majadahonda | Local | 2-0 | V | Liga |
-| 14 | 28 nov. | AD Alcorcón | Visitante | 1-1 | E | Liga |
-| 15 | 3 dic. | Burgos CF | Local | 5-0 | V | Copa del Rey 2.ª ronda |
-| 16 | 7 dic. | Águilas FC | Local | 1-0 | V | Liga |
-| 17 | 12 dic. | Real Madrid Castilla | Visitante | 2-0 | V | Liga |
+![Comparación en barras Real Zaragoza – Barcelona en la Copa del Rey: cruces ganados 7 a 6, partidos ganados 9 a 15, una final cada uno y victorias en todas las competiciones 23 a 68](/images/real-zaragoza-vs-barcelona-copa-history-es.jpg)
 
-**Balance de la racha: 17 partidos, 13 victorias, 4 empates, 40 goles a favor y 11 en contra.** La racha incluye dos victorias coperas sin encajar: 4-0 en Tudela y 5-0 en casa ante el Burgos, de Segunda.
+Entre 1963 y 1986, el Zaragoza eliminó al Barcelona en cinco eliminatorias seguidas, incluida la final de 1986, que le dio su tercera Copa del Rey. En total ha ganado el torneo seis veces y ha jugado 11 finales, según ADN Zaragocista. También ganó la Copa de Ferias 1963-64 y la Recopa 1994-95.
 
-*Fuentes: resultados de VAVEL, AS y Transfermarkt; El Periódico de Aragón para la derrota de la primera jornada. Los marcadores muestran primero los goles del Zaragoza.*
+## Las dos finales
 
-## La racha de 10 victorias seguidas del Barcelona
+Las dos finales muestran lo distintas que eran las épocas. La final de 1963 fue llevada por el Gobierno al estadio del Barcelona, el Camp Nou, y ganó el Barcelona por 3-1. En 1986, en Madrid, el gol de Rubén Sosa dio al Zaragoza un 1-0 en el Vicente Calderón y su tercera Copa del Rey, según Heraldo.
 
-La última derrota del Barcelona fue ante el Real Madrid el 25 de octubre. Desde entonces, el equipo de Hansi Flick ha ganado 10 partidos seguidos entre LaLiga y la Champions League, con 37 goles a favor y nueve en contra. Lidera LaLiga con ocho puntos de ventaja y Raphinha suma 22 goles en liga, según Goal.
+## El Zaragoza de hoy
 
-![Gráfico de la racha de 10 victorias seguidas del Barcelona, del Alavés el 31 de octubre al Málaga el 12 de diciembre de 2026](/images/real-zaragoza-vs-barcelona-barca-streak-es.jpg)
+Esa historia explica por qué este cruce parecía más grande que un simple sorteo de dieciseisavos. El Zaragoza descendió de Primera por última vez en 2013 y hoy juega en la tercera categoría, según AS. El formato de la Copa, en el que los clubes de divisiones inferiores juegan en casa las primeras rondas, trajo a un club con esta historia a recibir al Barcelona. Con Ibai Gómez en el banquillo, llegó con 17 partidos invicto: 13 victorias y cuatro empates.
 
-| # | Fecha | Rival | Campo | Resultado (Barça primero) | Competición |
-|---|---|---|---|---|---|
-| 1 | 31 oct. | Alavés | Local | 6-1 | LaLiga |
-| 2 | 3 nov. | Aston Villa | Local | 3-0 | Champions League |
-| 3 | 8 nov. | Atlético de Madrid | Visitante | 2-1 | LaLiga |
-| 4 | 22 nov. | Villarreal | Local | 3-2 | LaLiga |
-| 5 | 25 nov. | Sabah | Visitante | 4-1 | Champions League |
-| 6 | 29 nov. | Deportivo | Visitante | 5-1 | LaLiga |
-| 7 | 2 dic. | Atlético de Madrid | Local | 2-1 | LaLiga |
-| 8 | 5 dic. | Celta de Vigo | Local | 4-1 | LaLiga |
-| 9 | 8 dic. | Manchester City | Local | 2-1 | Champions League |
-| 10 | 12 dic. | Málaga | Visitante | 6-0 | LaLiga |
+## Qué pasó el 15 de diciembre de 2026
 
-*Fuentes: resultados de VAVEL y Transfermarkt. La Gazzetta dello Sport y Livescore confirmaron el 0-6 en Málaga como la décima victoria consecutiva.*
+El Barcelona, muy rotado, ganó 0-3 en el Ibercaja Estadio y el pase quedó resuelto antes del descanso. Gabriel Jesus marcó en el minuto 7 y en el 42, y Karim Adeyemi en el 12. Los tres goles fueron de cabeza y João Cancelo los asistió todos: dos centros en juego y una falta. Cancelo jugó de extremo izquierdo y, según se informó, fue expulsado en el minuto 66; el motivo no se ha confirmado oficialmente.
 
-La racha incluye el [2-1 de Champions League ante el Manchester City](/articles/barcelona-vs-manchester-city-match-report-2026/), decidido por [Raphinha, cuya temporada analizamos aquí](/articles/raphinha-2026-27-season-stats-barcelona-es/).
+![Cronología del partido del 15 de diciembre de 2026: Jesus marca en los minutos 7 y 42, Adeyemi en el 12, Cancelo habría sido expulsado en el 66, con posesión 66 % a 34 % y goles esperados 1,23 a 0,71 a favor del Barcelona](/images/real-zaragoza-vs-barcelona-tactical-es.jpg)
 
-## El pedigrí copero del Zaragoza ante el Barcelona
+Según ESPN, el Barcelona tuvo el 66 % de la posesión y 1,23 goles esperados frente a 0,71 del Zaragoza. El marcador superó a las estadísticas: los primeros doce minutos decidieron el partido.
 
-De aquí nace la esperanza maña. El Zaragoza ha ganado seis Copas del Rey y conquistó la Recopa de 1995 tras vencer al Arsenal en París. Ante el Barcelona, su historial en Copa es mucho mejor que en Liga.
+## Qué pasó con las dos rachas
 
-![Comparativa histórica en la Copa del Rey: Barcelona, 32 títulos; Zaragoza, 6; y el Zaragoza eliminando al Barcelona en 7 de 12 eliminatorias](/images/real-zaragoza-vs-barcelona-copa-history-es.jpg)
+La racha de 17 partidos invicto del Zaragoza terminó con esta derrota. La racha de victorias del Barcelona, que era de 10 antes del inicio, ya es de 11.
 
-| | Real Zaragoza | Barcelona |
-|---|---|---|
-| Copas del Rey | 6 | 32 (récord) |
-| Eliminatorias de Copa entre ambos | 7 ganadas | 5 ganadas |
-| Historial total (todas las competiciones) | 23 victorias | 68 victorias (27 empates) |
-| Últimos 10 enfrentamientos | 0 victorias | 10 victorias |
-| Último enfrentamiento | 14 de abril de 2013: Zaragoza 0-3 Barcelona (Liga) | |
+![Cuadrícula de los 17 partidos invicto del Zaragoza del 5 de septiembre al 12 de diciembre de 2026 (13 victorias, 4 empates) y la derrota 0-3 ante el Barcelona el 15 de diciembre que la cortó](/images/real-zaragoza-vs-barcelona-unbeaten-run-es.jpg)
 
-*Fuentes: FC Barcelona (historial, eliminatorias de Copa, último enfrentamiento), Everything Barca (últimos 10 enfrentamientos), ESPN y Sports Mole (títulos de Copa).*
+![Gráfico de barras de la racha de 11 victorias del Barcelona del 31 de octubre al 15 de diciembre de 2026, con goles a favor y en contra en Liga, Champions League y Copa del Rey, que termina con el 0-3 en Zaragoza](/images/real-zaragoza-vs-barcelona-barca-streak-es.jpg)
 
-La eliminatoria copera reciente más recordada llegó en los cuartos de final de 2005-06: el Zaragoza ganó 4-2 en casa y resistió con una derrota por 2-1 en el Camp Nou; después eliminó al Real Madrid antes de perder la final ante el Espanyol. Everything Barca recuerda que una derrota esta noche supondría la eliminación más temprana del Barcelona en Copa desde la que sufrió ante la UDA Gramenet, hace 22 años.
+**Análisis KickPulse:** la historia explica por qué el Zaragoza era peligroso a partido único, pero el cruce de 2026 muestra lo poco que pesó cuando el juego aéreo y las jugadas a balón parado del Barcelona abrieron la brecha muy pronto.
 
-## Bajas: ¿quién se pierde el partido?
+## Lo que nos dice la historia
 
-**Real Zaragoza:** Hugo Barrachina (lesión muscular) es baja y Tachi (tobillo) es duda, según Sports Mole. Pau Sans es la principal amenaza, con ocho goles entre Liga y Copa, dos de ellos ante el Burgos. El exjugador del Manchester United Ander Herrera volvió al club esta temporada, aunque las lesiones han limitado sus minutos. El Periódico prevé que Anartz Pena sea titular en la portería por delante de Sem Westerveld, algo habitual en Copa.
-
-**Barcelona:** Lamine Yamal (bíceps femoral), Pedri (pubis), Frenkie de Jong (gemelo), Andreas Christensen (lesión muscular), Roony Bardghji (rodilla) y Xavi Espart (tobillo) figuran como bajas según Sports Mole. Flick confirmó la ausencia de Espart, y Goal informó de que la vuelta de Pedri dependía de una prueba médica. Se espera que Flick haga rotaciones, con la visita de la Real Sociedad el sábado. Más información sobre [la lesión en el bíceps femoral de Yamal y los partidos que se pierde](/articles/lesion-lamine-yamal-biceps-femoral-barcelona-2026/).
-
-### Posibles alineaciones (no confirmadas)
-
-- **Real Zaragoza:** Westerveld (o Pena); Sangalli, Iranzo, González, Escudero; Terrer, Ademo; Jardí, Díez, Ureña; Sans.
-- **Barcelona:** Szczęsny; Cancelo, Cubarsí, García, Balde; Bernal, Gavi, Fermín López; Adeyemi, Gabriel Jesus, Gordon.
-
-*Alineaciones previstas por Sports Mole. Las oficiales se conocen alrededor de una hora antes del inicio.*
-
-## La batalla táctica: cómo puede hacer daño el Zaragoza al Barcelona
-
-*Esta sección es un análisis de KickPulse Final, no una afirmación de hechos.*
-
-![Duelo táctico ilustrativo: el bloque bajo y las vías de contraataque del Zaragoza frente a la línea adelantada del Barcelona](/images/real-zaragoza-vs-barcelona-tactical-es.jpg)
-
-Gómez no ha escondido su plan. «Habrá fases en las que tengamos que defender en bloque bajo», dijo, en declaraciones recogidas por Goal, y añadió que el Zaragoza «tendrá sus ocasiones» porque el Barcelona es muy peligroso tras recuperar el balón. Todo apunta a una defensa replegada y compacta, seguida de transiciones rápidas al espacio a la espalda de la línea adelantada azulgrana.
-
-Los números invitan a pensar en goles en ambas porterías. El Barcelona ha marcado en todos los partidos de su racha, pero ha encajado en seis encuentros seguidos, según Sporticos. El Zaragoza ha marcado en 10 partidos consecutivos.
-
-Tres duelos a seguir:
-
-- **Pau Sans contra Pau Cubarsí:** el máximo goleador del Zaragoza frente al central que suele dirigir la línea adelantada del Barcelona. Un balón a la espalda podría bastar.
-- **El centro del campo compacto del Zaragoza contra Gavi y Fermín López:** si las llegadas desde segunda línea del Barça encuentran espacio entre líneas, el bloque bajo se rompe.
-- **Balón parado:** el Zaragoza sentenció su 0-2 ante el Real Madrid Castilla con un cabezazo a balón parado. Ante una defensa azulgrana con rotaciones, las jugadas a balón parado son su vía más realista hacia el gol.
-
-La respuesta del Barcelona es calidad y fondo de armario. Incluso con rotaciones, cuenta con Gabriel Jesus, que marcó dos goles saliendo desde el banquillo en Málaga, y con Adeyemi, que participó en tres goles aquel día.
-
-## Pronóstico de KickPulse (opinión)
-
-El Barcelona es claro favorito, y la distancia entre el líder de LaLiga y un equipo de tercera categoría es enorme. Pero un estadio lleno, el formato de partido único y la historia copera del Zaragoza hacen la sorpresa más verosímil de lo que sugieren las categorías. **Pronóstico: Real Zaragoza 1-3 Barcelona.** Es nuestra opinión, no una garantía.
-
-Para toda la ronda, consulta nuestro [sorteo y calendario de dieciseisavos de la Copa del Rey](/articles/sorteo-dieciseisavos-copa-del-rey-2026-27/) y la [portada de la Copa del Rey](/competition/copa-del-rey/). En rondas anteriores cubrimos los [partidos de la segunda ronda](/articles/copa-del-rey-second-round-fixtures-today-1-december-2026-es/), los [resultados de la segunda ronda](/articles/copa-del-rey-second-round-results-1-december-2026-es/) y el [Extremadura - Real Betis](/articles/extremadura-vs-real-betis-copa-del-rey-preview/). Sigue el partido en directo en [KickPulse Live](https://kickpulse-football.vercel.app/barcelona-live-score/).
+El cruce recuerda que la fama del Zaragoza se forjó en finales y eliminatorias de otra época, no en la categoría en la que juega hoy. El Barcelona, en cambio, ha seguido ganando este duelo de forma moderna: plantilla rotada, goles tempranos y los centros de Cancelo. Para el detalle del partido, lee nuestra [crónica](/articles/real-zaragoza-vs-barcelona-copa-del-rey-match-report-2026-es/); para el camino hasta este cruce, nuestro [artículo del sorteo de dieciseisavos](/articles/sorteo-dieciseisavos-copa-del-rey-2026-27/). Más contenido en nuestra [sección de la Copa del Rey](/competition/copa-del-rey/) (en inglés).
 
 ## Preguntas frecuentes
 
-**¿A qué hora es el Zaragoza - Barcelona?**
-A las 21:00 (hora peninsular) del martes 15 de diciembre de 2026, es decir, a las 20:00 en Reino Unido, a las 15:00 ET en EE. UU. y a la 01:00 PKT del miércoles en Pakistán.
+**¿Quién ha ganado más cruces Real Zaragoza – Barcelona en la Copa del Rey?** Antes de esta temporada, el Zaragoza había pasado en siete de 12. Tras la victoria del Barcelona el 15 de diciembre, son siete de 13 según el cálculo de KickPulse.
 
-**¿En qué canal se puede ver el Zaragoza - Barcelona?**
-En España se emite en abierto en La 1 y RTVE Play, y en TV3 en Cataluña. En Reino Unido, en Premier Sports 1, y en EE. UU., en ESPN Deportes y ESPN+.
+**¿Quién ganó las finales entre Zaragoza y Barcelona?** El Barcelona ganó la de 1963 (3-1); el Zaragoza ganó la de 1986 (1-0, gol de Rubén Sosa).
 
-**¿Cuántos partidos lleva invicto el Real Zaragoza?**
-17 partidos en todas las competiciones (13 victorias y 4 empates), desde la derrota de la primera jornada en el campo del Nàstic el 30 de agosto de 2026.
+**¿Cuál fue el resultado el 15 de diciembre de 2026?** Real Zaragoza 0-3 Barcelona, con goles de Gabriel Jesus (7' y 42') y Karim Adeyemi (12').
 
-**¿Ha eliminado antes el Zaragoza al Barcelona en la Copa del Rey?**
-Sí. El Zaragoza ha eliminado al Barcelona en siete de las 12 eliminatorias de Copa del Rey entre ambos clubes, según el FC Barcelona; la más reciente, en los cuartos de final de 2005-06.
+**¿Qué pasó con la racha invicta del Zaragoza?** Los 17 partidos sin perder, 13 victorias y cuatro empates, terminaron con esta derrota.
 
-**¿Juega Lamine Yamal contra el Zaragoza?**
-No. Yamal es baja por una lesión en el bíceps femoral, igual que Pedri, De Jong y Christensen, según Sports Mole.
+## Fuentes
 
----
-
-**Fuentes:** FC Barcelona (horario, historial, balance en Copa); RFEF, Mundo Deportivo y Heraldo de Aragón (fecha, hora, TV en España); Goal y Everything Barca (TV internacional, declaraciones, bajas); Sports Mole (lesiones, posibles alineaciones); VAVEL, AS y Transfermarkt (resultados); El Periódico de Aragón (contexto de la temporada del Zaragoza); Sporticos (rachas goleadoras y de goles encajados). Datos a 15 de diciembre de 2026. Los registros son los publicados por estos medios y no se han contrastado con los registros oficiales de la RFEF.
-
-Más fútbol: [KickPulse Final](https://kickpulse-final.vercel.app/)
+- AS, balance del Zaragoza contra el Barcelona en Copa (15 dic. 2026): https://en.as.com/soccer/real-zaragoza-has-history-on-their-side-what-is-their-record-against-barcelona-in-the-copa-del-rey-f202612-n/
+- Heraldo, un cruce de Copa que fue dos veces la final (4 dic. 2026): https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/04/real-zaragoza-barcelona-cruce-copa-que-fue-dos-veces-final-torneo-2074718.html
+- FC Barcelona, Barça face old foe Zaragoza: https://www.fcbarcelona.com/en/football/first-team/news/4622215/barca-face-old-foe-zaragoza/featured
+- ADN Zaragocista, todas las finales del Real Zaragoza: https://adnzaragocista.com/finales-real-zaragoza/
+- beIN SPORTS, todos los goles Real Zaragoza – Barcelona (15 dic. 2026): https://www.beinsports.com/es-us/football/copa-del-rey/articles/todos-los-goles-real-zaragoza-vs-barcelona-copa-del-rey-2026-12-15
+- ESPN, resumen del partido (15 dic. 2026): https://www.espn.com/soccer/match/_/gameId/401938080

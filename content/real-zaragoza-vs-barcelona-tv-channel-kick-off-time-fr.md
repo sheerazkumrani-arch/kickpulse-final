@@ -1,14 +1,14 @@
 ---
-title: "Saragosse – Barça : 17 sans défaite contre 10 victoires"
-seo_title: "Saragosse – Barcelone : heure, chaîne TV et compos"
-description: "Saragosse – Barcelone, Coupe du Roi : coup d'envoi 21h00 (01h00 PKT), chaînes TV, compos et comment Saragosse, invaincu en 17 matchs, peut piéger le Barça."
+title: "Saragosse – Barcelone : chronologie en Coupe du Roi, de 1963 à 2026"
+seo_title: "Saragosse – Barcelone : chronologie et histoire en Coupe du Roi"
+description: "Chronologie Saragosse – Barcelone en Coupe du Roi, des finales de 1963 et 1986 au 3-0 du Barça le 15 décembre 2026, et le sort des deux séries."
 slug: real-zaragoza-vs-barcelona-tv-channel-kick-off-time-fr
 lang: fr
 translation_of: "real-zaragoza-vs-barcelona-tv-channel-kick-off-time"
 translation: "real-zaragoza-vs-barcelona-tv-channel-kick-off-time"
 date: 2026-12-15
 time: "10:34"
-updated: 2026-12-15
+updated: 2026-12-17
 author: Sheeraz Khan
 category: Match previews
 competition: Copa del Rey
@@ -17,183 +17,95 @@ season: 2026-27
 teams: ["Real Zaragoza", "Barcelona"]
 players: ["Pau Sans", "Ander Herrera", "Diego González", "Raphinha", "Gabriel Jesus", "Pau Cubarsí", "Lamine Yamal"]
 managers: ["Ibai Gómez", "Hansi Flick"]
-keywords: [saragosse barcelone, real saragosse barça heure, saragosse barcelone chaîne tv, coupe du roi 16es de finale, saragosse invaincu]
+keywords: [chronologie saragosse barcelone, saragosse barcelone coupe du roi histoire, saragosse barcelone finale 1986, saragosse invaincu]
 image: /images/real-zaragoza-vs-barcelona-hero-fr.jpg
-image_alt: "Visuel d'avant-match Saragosse – Barcelone, seizièmes de finale de la Coupe du Roi, aux couleurs blanc et bleu de Saragosse et bleu et grenat du Barça, avec la série de 17 matchs sans défaite, les 10 victoires de suite et le coup d'envoi à 21h00"
+image_alt: "Real Saragosse 0-3 Barcelone le 15 décembre 2026 : buts de Gabriel Jesus (7e et 42e) et de Karim Adeyemi (12e), fin des 17 matchs sans défaite de Saragosse et série de 11 victoires du Barça"
 ---
 
-> **Réponse rapide :** Real Saragosse – Barcelone débute à **21h00 (heure de Paris) le mardi 15 décembre 2026** (20h00 au Royaume-Uni, 15h00 ET, **01h00 PKT le mercredi**) à l'Ibercaja Estadio, en seizièmes de finale de la Coupe du Roi. Le match est diffusé en clair sur **La 1 et RTVE Play** en Espagne, et sur **Premier Sports 1** au Royaume-Uni. Pensionnaire de troisième division, Saragosse reste sur 17 matchs sans défaite ; Barcelone a gagné ses 10 dernières rencontres.
+# Chronologie Saragosse – Barcelone : des finales de 1963 et 1986 au 3-0 de 2026
 
-![Visuel d'avant-match Saragosse – Barcelone, seizièmes de finale de la Coupe du Roi : Saragosse invaincu en 17 matchs, Barcelone sur 10 victoires de suite, coup d'envoi 21h00](/images/real-zaragoza-vs-barcelona-hero-fr.jpg)
+Le Real Saragosse et le FC Barcelone se croisent en Coupe du Roi depuis plus de 60 ans, et jusqu'à cette semaine Saragosse avait le meilleur bilan dans ces confrontations à élimination directe. Le 15 décembre 2026, Barcelone s'est imposé 3-0 à l'Ibercaja Estadio pour atteindre les huitièmes de finale. Voici les rencontres clés de ce duel.
 
-L'un n'a plus perdu depuis août. L'autre n'a plus lâché un point depuis octobre. Le Real Saragosse, qui évolue en troisième division espagnole pour la première fois depuis des décennies, reçoit un Barça qui a remporté ses 10 derniers matchs et inscrit 88 buts en 23 rencontres cette saison. Sur le papier, le duel est déséquilibré. Mais en Copa del Rey, face à cet adversaire, l'histoire dit autre chose : Saragosse a éliminé Barcelone dans sept des 12 confrontations de coupe entre les deux clubs, selon le FC Barcelone.
+> **Réponse rapide :** Saragosse – Barcelone est l'une des affiches les plus historiques de la Coupe du Roi. Saragosse s'était qualifié dans sept des 12 premières confrontations, finale de 1986 comprise, mais Barcelone l'a battu 3-0 le 15 décembre 2026, mettant fin à ses 17 matchs sans défaite et portant sa propre série à 11 victoires de suite.
 
-C'est aussi le premier match du Barça contre Saragosse depuis plus de 13 ans. La dernière rencontre s'était soldée par une victoire 3-0 des Catalans à La Romareda, le 14 avril 2013.
+*Dernière mise à jour (PKT) : 17 décembre 2026, 09:45. Pour le match lui-même, lisez notre [compte rendu complet de Saragosse 0-3 Barcelone](/articles/real-zaragoza-vs-barcelona-copa-del-rey-match-report-2026-fr/) (en français).*
 
-## Saragosse – Barcelone : heure du coup d'envoi et chaîne TV
+![Real Saragosse 0-3 Barcelone le 15 décembre 2026 : buts de Gabriel Jesus (7e et 42e) et de Karim Adeyemi (12e), fin des 17 matchs sans défaite de Saragosse et série de 11 victoires du Barça](/images/real-zaragoza-vs-barcelona-hero-fr.jpg)
 
-| Détail | Information |
-|---|---|
-| Compétition | Coupe du Roi 2026-27, seizièmes de finale (match sec) |
-| Date | Mardi 15 décembre 2026 |
-| Stade | Ibercaja Estadio, Saragosse (enceinte provisoire pendant la construction de la nouvelle Romareda) |
-| Coup d'envoi (Espagne) | 21h00 CET |
-| Coup d'envoi (Royaume-Uni) | 20h00 GMT |
-| Coup d'envoi (États-Unis) | 15h00 ET / 12h00 PT |
-| Coup d'envoi (Pakistan) | **01h00 PKT, mercredi 16 décembre** |
-| TV en Espagne | La 1 et RTVE Play (en clair), TV3 / 3Cat en Catalogne |
-| Royaume-Uni et Irlande | Premier Sports 1 / Premier Sports Player |
-| États-Unis | ESPN Deportes, ESPN+ |
+## Confrontations choisies Saragosse – Barcelone en Coupe du Roi
 
-*Horaire et diffuseurs espagnols : FC Barcelone, Mundo Deportivo et Heraldo de Aragón. Royaume-Uni et États-Unis : Goal et Everything Barca. Vérifiez les programmes locaux avant le coup d'envoi.*
+Le tableau présente neuf des 12 confrontations précédentes que nos sources citent une à une, plus celle de cette saison. Les trois autres, qualifications de Barcelone, ne sont pas détaillées dans nos sources et ne figurent pas ici.
 
-## Où regarder Saragosse – Barcelone dans le monde ?
-
-![Horaires et chaînes TV de Saragosse – Barcelone en Espagne, au Royaume-Uni, aux États-Unis, au Pakistan, en Inde, dans le Golfe et en Amérique latine](/images/real-zaragoza-vs-barcelona-kickoff-tv-fr.jpg)
-
-| Pays / région | Heure locale | Où regarder |
+| Saison | Tour | Ce qui s'est passé |
 |---|---|---|
-| Espagne | 21h00, mar. | La 1, RTVE Play ; TV3, 3Cat (Catalogne) |
-| Royaume-Uni et Irlande | 20h00, mar. | Premier Sports 1, Premier Sports Player |
-| États-Unis | 15h00 ET / 12h00 PT, mar. | ESPN Deportes, ESPN+ |
-| Mexique | 14h00, mar. | Consultez les programmes locaux |
-| Argentine | 17h00, mar. | Disney+ (selon nos informations) |
-| France, Allemagne, Italie | 21h00, mar. | DAZN (selon nos informations) |
-| Nigeria | 21h00, mar. | Consultez les programmes locaux |
-| Arabie saoudite / MENA | 23h00, mar. | MBC Shahid (selon nos informations) |
-| Émirats arabes unis | 00h00, mer. | MBC Shahid (selon nos informations) |
-| Pakistan | 01h00, mer. | Aucun diffuseur confirmé |
-| Inde | 01h30, mer. | Aucun diffuseur confirmé |
+| 1962-63 | Finale | Barcelone 3-1 Saragosse, au Camp Nou |
+| 1963-64 | Demi-finale | Saragosse élimine Barcelone |
+| 1964-65 | Quart de finale | Saragosse élimine Barcelone |
+| 1965-66 | Demi-finale | Saragosse élimine Barcelone |
+| 1974-75 | Quart de finale | Saragosse élimine Barcelone |
+| 1985-86 | Finale | Saragosse 1-0 Barcelone, but de Rubén Sosa au Vicente Calderón |
+| 2003-04 | Confrontation | Saragosse élimine Barcelone |
+| 2005-06 | Confrontation | Saragosse élimine Barcelone |
+| 2006-07 | Aller-retour | Saragosse gagne 1-0, Barcelone 2-1 ; 2-2 au cumul, Barcelone qualifié à l'extérieur |
+| 15 déc. 2026 | 16es de finale | Real Saragosse 0-3 Barcelone |
 
-*« Selon nos informations » signifie que le diffuseur n'apparaît que dans une seule source (Everything Barca), que nous n'avons pas pu recouper. Les droits changent souvent : vérifiez auprès du diffuseur officiel de votre pays.*
+![Tableau de confrontations choisies entre Saragosse et Barcelone en Coupe du Roi de 1962-63 à 2026-27, avec les finales de 1963 et 1986 et le 0-3 du 15 décembre 2026](/images/real-zaragoza-vs-barcelona-kickoff-tv-fr.jpg)
 
-## Saragosse : 17 matchs sans défaite
+Sources : AS (confrontations), Heraldo (finales). La double confrontation de 2006-07 était la dernière en Coupe avant cette saison ; leur dernier match, toutes compétitions, était une victoire 3-0 de Barcelone en Liga à La Romareda en avril 2013.
 
-La saison de Saragosse avait mal commencé : une défaite 2-0 sur le terrain du Nàstic de Tarragone le 30 août, pour son premier match en Primera Federación. Depuis, plus rien. L'équipe d'Ibai Gómez mène le Groupe 2 avec 37 points en 16 journées, six de plus que le FC Cartagena, avec 31 buts marqués et 13 encaissés, le meilleur bilan du groupe. Selon Goal, ces 37 points constituent un record du club à ce stade de la saison.
+## Pourquoi le bilan de Saragosse face à Barcelone est exceptionnel
 
-![Graphique de la série de 17 matchs sans défaite du Real Saragosse : 13 victoires et 4 nuls depuis le 5 septembre 2026](/images/real-zaragoza-vs-barcelona-unbeaten-run-fr.jpg)
+Les sources ne comptent pas de la même façon les matchs de Coupe entre les deux clubs ; nous n'utilisons donc que le chiffre vérifiable : AS en recense 28 (15 victoires de Barcelone, neuf de Saragosse, quatre nuls). Un chiffre plus bas, 22 matchs, relevé ailleurs, n'a pu être rattaché à aucune source primaire et n'est pas utilisé. Les 68 victoires, 27 nuls et 23 défaites du site officiel du Barça correspondent au bilan global des deux clubs, pas à la seule Coupe. Le bilan des confrontations à élimination directe est plus clair, et AS comme le site officiel du Barça le confirment : avant cette saison, Saragosse s'était qualifié dans sept des 12 confrontations de Coupe, Barcelone dans cinq. Selon le calcul de KickPulse, la victoire de Barcelone le 15 décembre porte le total à sept sur 13 pour Saragosse et six sur 13 pour Barcelone.
 
-| # | Date | Adversaire | Lieu | Score (Saragosse en premier) | Résultat | Compétition |
-|---|---|---|---|---|---|---|
-| 1 | 5 sept. | Antequera | Domicile | 1-0 | V | Championnat |
-| 2 | 13 sept. | Juventud Torremolinos | Extérieur | 4-3 | V | Championnat |
-| 3 | 20 sept. | FC Cartagena | Domicile | 1-0 | V | Championnat |
-| 4 | 25 sept. | UD Ibiza | Extérieur | 2-0 | V | Championnat |
-| 5 | 4 oct. | CD Teruel | Domicile | 4-1 | V | Championnat |
-| 6 | 11 oct. | Atlético Madrileño | Extérieur | 4-4 | N | Championnat |
-| 7 | 18 oct. | Real Murcia | Extérieur | 0-0 | N | Championnat |
-| 8 | 23 oct. | CE Europa | Extérieur | 1-0 | V | Championnat |
-| 9 | 27 oct. | CD Tudelano | Extérieur | 4-0 | V | Coupe du Roi T1 |
-| 10 | 31 oct. | Villarreal B | Domicile | 2-2 | N | Championnat |
-| 11 | 7 nov. | SD Huesca | Domicile | 2-0 | V | Championnat |
-| 12 | 14 nov. | Real Jaén | Extérieur | 4-0 | V | Championnat |
-| 13 | 21 nov. | Rayo Majadahonda | Domicile | 2-0 | V | Championnat |
-| 14 | 28 nov. | AD Alcorcón | Extérieur | 1-1 | N | Championnat |
-| 15 | 3 déc. | Burgos CF | Domicile | 5-0 | V | Coupe du Roi T2 |
-| 16 | 7 déc. | Águilas FC | Domicile | 1-0 | V | Championnat |
-| 17 | 12 déc. | Real Madrid Castilla | Extérieur | 2-0 | V | Championnat |
+![Comparaison en barres Saragosse – Barcelone en Coupe du Roi : confrontations gagnées 7 à 6, matchs gagnés 9 à 15, une finale chacun, et victoires toutes compétitions 23 à 68](/images/real-zaragoza-vs-barcelona-copa-history-fr.jpg)
 
-**Bilan de la série : 17 matchs, 13 victoires, 4 nuls, 40 buts marqués, 11 encaissés.** Elle comprend deux victoires en Coupe du Roi sans encaisser de but : 4-0 à Tudelano et 5-0 à domicile contre Burgos, pensionnaire de deuxième division.
+Entre 1963 et 1986, Saragosse a éliminé Barcelone lors de cinq confrontations consécutives, dont cette finale de 1986 qui lui a offert sa troisième Coupe du Roi. Le club l'a remportée six fois au total et a disputé 11 finales, selon ADN Zaragocista. Il a aussi gagné la Coupe des villes de foires 1963-64 et la Coupe des coupes 1994-95.
 
-*Sources : résultats de VAVEL, AS et Transfermarkt ; El Periódico de Aragón pour la défaite de la première journée. Les scores sont indiqués avec les buts de Saragosse en premier.*
+## Les deux finales
 
-## Barcelone : 10 victoires de suite
+Les deux finales montrent à quel point les époques diffèrent. La finale de 1963 a été déplacée par le gouvernement espagnol dans le stade de Barcelone, le Camp Nou, et Barcelone l'a emportée 3-1. En 1986, à Madrid, le but de Rubén Sosa a donné à Saragosse une victoire 1-0 au Vicente Calderón et sa troisième Coupe du Roi, selon Heraldo.
 
-La dernière défaite du Barça remonte face au Real Madrid, le 25 octobre. Depuis, l'équipe de Hansi Flick a enchaîné 10 succès en Liga et en Ligue des champions, avec 37 buts marqués et neuf encaissés. Elle compte huit points d'avance en tête de la Liga, et Raphinha en est à 22 buts en championnat, selon Goal.
+## Saragosse aujourd'hui
 
-![Graphique des 10 victoires de suite de Barcelone, d'Alavés le 31 octobre à Málaga le 12 décembre 2026](/images/real-zaragoza-vs-barcelona-barca-streak-fr.jpg)
+Cette histoire explique pourquoi ce duel semblait plus grand qu'un simple tirage des 16es de finale. Saragosse est descendu de Liga en 2013 pour la dernière fois et évolue aujourd'hui en troisième division, selon AS. Le format de la Coupe, où les clubs de division inférieure reçoivent lors des premiers tours, a ramené un club de cette histoire face à Barcelone à domicile. Sous la direction d'Ibai Gómez, il arrivait avec 17 matchs sans défaite : 13 victoires et quatre nuls.
 
-| # | Date | Adversaire | Lieu | Score (Barça en premier) | Compétition |
-|---|---|---|---|---|---|
-| 1 | 31 oct. | Alavés | Domicile | 6-1 | Liga |
-| 2 | 3 nov. | Aston Villa | Domicile | 3-0 | Ligue des champions |
-| 3 | 8 nov. | Atlético Madrid | Extérieur | 2-1 | Liga |
-| 4 | 22 nov. | Villarreal | Domicile | 3-2 | Liga |
-| 5 | 25 nov. | Sabah | Extérieur | 4-1 | Ligue des champions |
-| 6 | 29 nov. | Deportivo | Extérieur | 5-1 | Liga |
-| 7 | 2 déc. | Atlético Madrid | Domicile | 2-1 | Liga |
-| 8 | 5 déc. | Celta Vigo | Domicile | 4-1 | Liga |
-| 9 | 8 déc. | Manchester City | Domicile | 2-1 | Ligue des champions |
-| 10 | 12 déc. | Málaga | Extérieur | 6-0 | Liga |
+## Ce qui s'est passé le 15 décembre 2026
 
-*Sources : résultats de VAVEL et Transfermarkt. La Gazzetta dello Sport et Livescore ont confirmé que le 6-0 à Málaga constituait la 10e victoire consécutive.*
+Barcelone, très remanié, s'est imposé 3-0 à l'Ibercaja Estadio, et l'affaire était réglée dès la mi-temps. Gabriel Jesus a marqué à la 7e et à la 42e minute, Karim Adeyemi à la 12e. Les trois buts sont venus de la tête, et João Cancelo les a tous préparés : deux centres dans le jeu et un coup franc. Cancelo jouait sur l'aile gauche ; il aurait été expulsé à la 66e minute, un motif qui n'a pas été confirmé officiellement.
 
-Cette série comprend la [victoire 2-1 contre Manchester City en Ligue des champions](/articles/barcelona-vs-manchester-city-match-report-2026/), décidée par [Raphinha, dont nous avons décortiqué la saison ici](/articles/raphinha-2026-27-season-stats-barcelona-fr/).
+![Chronologie du match du 15 décembre 2026 : Jesus marque à la 7e et à la 42e minute, Adeyemi à la 12e, Cancelo aurait été expulsé à la 66e, avec 66 % de possession et 1,23 expected goals pour Barcelone contre 34 % et 0,71](/images/real-zaragoza-vs-barcelona-tactical-fr.jpg)
 
-## Le pedigree de Saragosse en Coupe du Roi face au Barça
+Selon ESPN, Barcelone a eu 66 % de possession et 1,23 expected goals contre 0,71 pour Saragosse. Le score a dépassé les statistiques : les douze premières minutes ont décidé du match.
 
-C'est là que réside l'espoir aragonais. Saragosse a remporté six fois la Coupe du Roi et s'est offert la Coupe des coupes 1995 en battant Arsenal à Paris. Face à Barcelone, son bilan en coupe est bien meilleur qu'en championnat.
+## Le sort des deux séries
 
-![Comparatif historique en Coupe du Roi : 32 titres pour Barcelone, 6 pour Saragosse, qui a éliminé le Barça dans 7 des 12 confrontations de coupe](/images/real-zaragoza-vs-barcelona-copa-history-fr.jpg)
+La série de 17 matchs sans défaite de Saragosse s'est arrêtée avec cette défaite. La série de victoires de Barcelone, qui était de 10 avant le coup d'envoi, est maintenant de 11.
 
-| | Real Saragosse | Barcelone |
-|---|---|---|
-| Titres en Coupe du Roi | 6 | 32 (record) |
-| Confrontations en Coupe du Roi entre les deux clubs | 7 remportées | 5 remportées |
-| Bilan historique (toutes compétitions) | 23 victoires | 68 victoires (27 nuls) |
-| 10 dernières rencontres | 0 victoire | 10 victoires |
-| Dernière rencontre | 14 avril 2013 : Saragosse 0-3 Barcelone (Liga) | |
+![Grille des 17 matchs sans défaite de Saragosse du 5 septembre au 12 décembre 2026 (13 victoires, 4 nuls) et de la défaite 0-3 contre Barcelone le 15 décembre qui y a mis fin](/images/real-zaragoza-vs-barcelona-unbeaten-run-fr.jpg)
 
-*Sources : FC Barcelone (face-à-face, confrontations de coupe, dernière rencontre), Everything Barca (10 dernières rencontres), ESPN et Sports Mole (titres en Coupe).*
+![Histogramme de la série de 11 victoires de Barcelone du 31 octobre au 15 décembre 2026, avec les buts marqués et encaissés en Liga, en Ligue des champions et en Coupe du Roi, terminée par le 3-0 à Saragosse](/images/real-zaragoza-vs-barcelona-barca-streak-fr.jpg)
 
-La confrontation récente la plus célèbre remonte aux quarts de finale 2005-06 : Saragosse s'était imposé 4-2 à domicile avant de résister au Camp Nou malgré une défaite 2-1, puis avait éliminé le Real Madrid avant de perdre la finale contre l'Espanyol. Everything Barca rappelle qu'une défaite ce soir serait l'élimination la plus précoce du Barça en Coupe depuis celle face à l'UDA Gramenet, il y a 22 ans.
+**Analyse KickPulse :** l'histoire explique pourquoi Saragosse était dangereux sur un seul match, mais la rencontre de 2026 montre à quel point elle pesait peu une fois que les coups de pied arrêtés et le jeu aérien de Barcelone ont fait le trou très tôt.
 
-## Infirmerie : qui manque à l'appel ?
+## Ce que dit l'histoire
 
-**Real Saragosse :** Hugo Barrachina (blessure musculaire) est forfait et Tachi (cheville) est incertain, selon Sports Mole. Pau Sans est la principale menace, avec huit buts en championnat et en coupe, dont deux contre Burgos. L'ancien milieu de Manchester United Ander Herrera est revenu au club cette saison, mais les blessures ont limité son temps de jeu. El Periódico s'attend à voir Anartz Pena titulaire dans les buts à la place de Sem Westerveld, comme souvent en coupe.
-
-**Barcelone :** Lamine Yamal (ischio-jambiers), Pedri (adducteurs), Frenkie de Jong (mollet), Andreas Christensen (blessure musculaire), Roony Bardghji (genou) et Xavi Espart (cheville) sont annoncés forfaits par Sports Mole. Flick a confirmé l'absence d'Espart, et Goal a indiqué que le retour de Pedri dépendait d'un examen médical. Flick devrait faire tourner, avec la réception de la Real Sociedad samedi. Pour en savoir plus : [la blessure aux ischio-jambiers de Yamal et les matchs qu'il va manquer](/articles/blessure-lamine-yamal-ischio-jambiers-barcelone-2026/).
-
-### Compositions probables (non confirmées)
-
-- **Real Saragosse :** Westerveld (ou Pena) ; Sangalli, Iranzo, González, Escudero ; Terrer, Ademo ; Jardí, Díez, Ureña ; Sans.
-- **Barcelone :** Szczęsny ; Cancelo, Cubarsí, García, Balde ; Bernal, Gavi, Fermín López ; Adeyemi, Gabriel Jesus, Gordon.
-
-*Compositions probables selon Sports Mole. Les compositions officielles sont communiquées environ une heure avant le coup d'envoi.*
-
-## La bataille tactique : comment Saragosse peut faire mal au Barça
-
-*Cette section relève de l'analyse de KickPulse Final, et non d'un constat factuel.*
-
-![Illustration tactique : le bloc bas et les circuits de contre-attaque de Saragosse face à la ligne défensive haute du Barça](/images/real-zaragoza-vs-barcelona-tactical-fr.jpg)
-
-Gómez n'a pas caché son plan. « Il y aura des moments où nous devrons défendre en bloc bas », a-t-il déclaré, cité par Goal, ajoutant que Saragosse « aura ses occasions », car Barcelone est redoutable après la récupération du ballon. Tout indique une défense basse et compacte, suivie de contres rapides dans le dos de la ligne haute barcelonaise.
-
-Les chiffres laissent présager des buts des deux côtés. Barcelone a marqué lors de chaque match de sa série de victoires, mais a encaissé lors de six rencontres consécutives, selon Sporticos. Saragosse a marqué lors de 10 matchs d'affilée.
-
-Trois duels à suivre :
-
-- **Pau Sans contre Pau Cubarsí :** le meilleur buteur de Saragosse face au défenseur central qui dirige habituellement la ligne haute du Barça. Un seul ballon dans le dos pourrait suffire.
-- **Le milieu compact de Saragosse contre Gavi et Fermín López :** si les milieux du Barça trouvent de l'espace entre les lignes, le bloc bas cède.
-- **Les coups de pied arrêtés :** Saragosse a scellé sa victoire 2-0 face au Real Madrid Castilla d'une tête sur coup de pied arrêté. Face à une défense barcelonaise remaniée, les balles arrêtées sont sa voie la plus réaliste vers le but.
-
-La réponse du Barça, c'est la qualité et la profondeur de banc. Même remaniée, l'équipe compte Gabriel Jesus, auteur d'un doublé en sortie de banc à Málaga, et Adeyemi, impliqué sur trois buts ce jour-là.
-
-## Le pronostic de KickPulse (opinion)
-
-Barcelone part grand favori, et l'écart entre le leader de la Liga et une équipe de troisième division est immense. Mais un stade plein, un match sec et l'histoire de Saragosse en coupe rendent l'exploit plus plausible que ne le suggèrent les divisions. **Pronostic : Real Saragosse 1-3 Barcelone.** Il s'agit de notre opinion, pas d'une garantie.
-
-Pour l'ensemble du tour, consultez notre article sur le [tirage et le programme des seizièmes de finale de la Coupe du Roi](/articles/tirage-seiziemes-copa-del-rey-2026-27/) et notre [page Coupe du Roi](/competition/copa-del-rey/). Plus tôt dans la compétition, nous avons couvert le [programme du deuxième tour](/articles/copa-del-rey-second-round-fixtures-today-1-december-2026-fr/), les [résultats du deuxième tour](/articles/copa-del-rey-second-round-results-1-december-2026-fr/) et [Extremadura – Real Betis](/articles/extremadura-vs-real-betis-copa-del-rey-preview/). Suivez le match en direct sur [KickPulse Live](https://kickpulse-football.vercel.app/barcelona-live-score/).
+Ce duel rappelle que la réputation de Saragosse a été forgée en finales et en phases à élimination directe, à une autre époque, pas par la division où il évolue aujourd'hui. Barcelone, lui, a continué à gagner ce duel d'une façon moderne : effectif remanié, buts précoces et centres de Cancelo. Pour le détail du match, lisez notre [compte rendu](/articles/real-zaragoza-vs-barcelona-copa-del-rey-match-report-2026-fr/) ; pour le chemin jusqu'à cette affiche, notre [article sur le tirage des 16es de finale](/articles/tirage-seiziemes-copa-del-rey-2026-27/). Retrouvez tout le reste dans notre [dossier Coupe du Roi](/competition/copa-del-rey/) (en anglais).
 
 ## Questions fréquentes
 
-**À quelle heure se joue Saragosse – Barcelone ?**
-À 21h00 (heure de Paris) le mardi 15 décembre 2026, soit 20h00 au Royaume-Uni, 15h00 ET aux États-Unis et 01h00 PKT le mercredi au Pakistan.
+**Qui a remporté le plus de confrontations Saragosse – Barcelone en Coupe du Roi ?** Avant cette saison, Saragosse s'était qualifié dans sept des 12 confrontations. Après la victoire de Barcelone le 15 décembre, c'est sept sur 13 selon le calcul de KickPulse.
 
-**Sur quelle chaîne regarder Saragosse – Barcelone ?**
-En Espagne, le match est diffusé en clair sur La 1 et RTVE Play, et sur TV3 en Catalogne. Au Royaume-Uni, il est sur Premier Sports 1, et aux États-Unis sur ESPN Deportes et ESPN+.
+**Qui a gagné les finales entre Saragosse et Barcelone ?** Barcelone a gagné la finale de 1963 (3-1) ; Saragosse a gagné celle de 1986 (1-0, but de Rubén Sosa).
 
-**Depuis combien de matchs le Real Saragosse est-il invaincu ?**
-17 matchs toutes compétitions confondues (13 victoires, 4 nuls), depuis sa défaite lors de la première journée au Nàstic, le 30 août 2026.
+**Quel était le score le 15 décembre 2026 ?** Real Saragosse 0-3 Barcelone, avec Gabriel Jesus (7e, 42e) et Karim Adeyemi (12e).
 
-**Saragosse a-t-il déjà battu Barcelone en Coupe du Roi ?**
-Oui. Saragosse a éliminé Barcelone dans sept des 12 confrontations de Coupe du Roi entre les deux clubs, selon le FC Barcelone, la dernière fois en quarts de finale en 2005-06.
+**Que s'est-il passé pour la série d'invincibilité de Saragosse ?** Les 17 matchs sans défaite, 13 victoires et quatre nuls, se sont terminés avec cette défaite.
 
-**Lamine Yamal joue-t-il contre Saragosse ?**
-Non. Yamal est forfait en raison d'une blessure aux ischio-jambiers, tout comme Pedri, De Jong et Christensen, selon Sports Mole.
+## Sources
 
----
-
-**Sources :** FC Barcelone (horaire, face-à-face, bilan en coupe) ; RFEF, Mundo Deportivo et Heraldo de Aragón (date, heure, TV espagnole) ; Goal et Everything Barca (TV internationale, citations, infirmerie) ; Sports Mole (blessures, compositions probables) ; VAVEL, AS et Transfermarkt (résultats) ; El Periódico de Aragón (contexte de la saison de Saragosse) ; Sporticos (séries de buts marqués et encaissés). Données au 15 décembre 2026. Les statistiques sont celles rapportées par ces médias et n'ont pas été vérifiées avec les archives officielles de la RFEF.
-
-Plus de football : [KickPulse Final](https://kickpulse-final.vercel.app/)
+- AS, bilan de Saragosse contre Barcelone en Coupe du Roi (15 déc. 2026) : https://en.as.com/soccer/real-zaragoza-has-history-on-their-side-what-is-their-record-against-barcelona-in-the-copa-del-rey-f202612-n/
+- Heraldo, un cruce de Copa qui fut deux fois la finale (4 déc. 2026) : https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/04/real-zaragoza-barcelona-cruce-copa-que-fue-dos-veces-final-torneo-2074718.html
+- FC Barcelona, Barça face old foe Zaragoza : https://www.fcbarcelona.com/en/football/first-team/news/4622215/barca-face-old-foe-zaragoza/featured
+- ADN Zaragocista, toutes les finales du Real Saragosse : https://adnzaragocista.com/finales-real-zaragoza/
+- beIN SPORTS, tous les buts Real Saragosse – Barcelone (15 déc. 2026) : https://www.beinsports.com/en-us/soccer/copa-del-rey/articles/all-goals-real-zaragoza-vs-barcelona-copa-del-rey-2026-12-15
+- ESPN, résumé du match (15 déc. 2026) : https://www.espn.com/soccer/match/_/gameId/401938080
