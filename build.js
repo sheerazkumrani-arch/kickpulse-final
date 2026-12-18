@@ -90,16 +90,22 @@ function fmtWhen(w, lang) {
 }
 const isUrl = (u) => /^https?:\/\//.test(u);
 const normImg0 = (u) => (isUrl(u) || u.startsWith("/") ? u : "/" + u);
+// FIX (Dec 2026): a legitimate "?v=2" cache-busting suffix or a "#fragment" on an image path used to make
+// imgState()/imgSize() report a real, existing file as "missing", because the filesystem check compared the
+// FULL string (including "?v=2") against the real file name on disk. cleanPath() strips the query/fragment and
+// decodes each URL-encoded path segment ONLY for the existence check. The original string you wrote (including
+// any "?v=2") is still what gets written into the final <img src="...">, so cache-busting still works.
+const cleanPath = (u) => { let s = String(u).split(/[?#]/)[0]; try { s = s.split("/").map((seg) => decodeURIComponent(seg)).join("/"); } catch (e) {} return s; };
 // SEO UPDATE: if a picture path is wrong (for example /images/some-folder/pic.jpg) but a file with the same name
 // is in static/images/, that file is used, so the picture is not lost. The build log tells you to correct the path.
-const normImg = (u) => { const s = normImg0(u); if (isUrl(s) || imgState(s) === "ok") return s; const b = s.split("/").pop(); if (b && imgState("/images/" + b) === "ok") { warn.push(`image "${s}" was not found, so "/images/${b}" was used instead. Please correct the path in the article.`); return "/images/" + b; } return s; };
+const normImg = (u) => { const s = normImg0(u); if (isUrl(s) || imgState(s) === "ok") return s; const b = cleanPath(s).split("/").pop(); if (b && imgState("/images/" + b) === "ok") { warn.push(`image "${s}" was not found, so "/images/${b}" was used instead. Please correct the path in the article.`); return "/images/" + b; } return s; };
 // SEO UPDATE: real picture sizes (width/height) are read from the files, so the page does not "jump" while loading (better Core Web Vitals).
 const SIZES = {};
 function imgSize(src) {
   if (!src || isUrl(src)) return null; if (SIZES[src] !== undefined) return SIZES[src];
   let r = null;
   try {
-    const b = fs.readFileSync(path.join(STATIC, decodeURI(src)));
+    const b = fs.readFileSync(path.join(STATIC, cleanPath(src)));
     if (b[0] === 0x89 && b[1] === 0x50) r = [b.readUInt32BE(16), b.readUInt32BE(20)];
     else if (b[0] === 0xff && b[1] === 0xd8) { let i = 2; while (i + 9 < b.length) { if (b[i] !== 0xff) { i++; continue; } const mk = b[i + 1]; if (mk >= 0xc0 && mk <= 0xcf && mk !== 0xc4 && mk !== 0xc8 && mk !== 0xcc) { r = [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; break; } if (mk === 0xd8 || mk === 0x01 || (mk >= 0xd0 && mk <= 0xd7)) { i += 2; continue; } i += 2 + b.readUInt16BE(i + 2); } }
     else if (b.toString("ascii", 0, 4) === "RIFF" && b.toString("ascii", 12, 16) === "VP8X") r = [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
@@ -110,7 +116,7 @@ function imgSize(src) {
 const dims = (src, def) => { const d = imgSize(src); return d ? ` width="${d[0]}" height="${d[1]}"` : def || ""; };
 function imgState(src) { // "ok" | "missing" | "case"
   if (isUrl(src)) return "ok";
-  const parts = src.split("/").filter(Boolean); let dir = STATIC;
+  const parts = cleanPath(src).split("/").filter(Boolean); let dir = STATIC;
   for (const p of parts) {
     let names = []; try { names = fs.readdirSync(dir); } catch (e) { return "missing"; }
     if (names.includes(p)) { dir = path.join(dir, p); continue; }
