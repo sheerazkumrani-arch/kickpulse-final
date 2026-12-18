@@ -21,6 +21,8 @@ Les Whitecaps de Vancouver disputent vendredi leur première MLS Cup alors que l
 
 **Dernière mise à jour (PKT) :** 18 décembre 2026.
 
+![Chronologie des Vancouver Whitecaps, de 1974 à la finale de MLS Cup 2026](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-history-fr.jpg?v=2)
+
 ## Le problème structurel qu'un titre ne résout pas
 
 Le problème de Vancouver n'est pas sportif, mais immobilier. BC Place appartient à PavCo, société d'État de la Colombie-Britannique, et non au club, qui ne perçoit donc pas les revenus de stade, de restauration et d'événements sur lesquels reposent la plupart des modèles économiques en MLS. Cet écart existe que Vancouver gagne vendredi ou non, car c'est une question de bail et de structure de propriété, pas de résultats. L'intérêt rapporté des groupes de Las Vegas et Sacramento vise à acquérir une place de franchise et à la déplacer vers un marché aux revenus de stade plus favorables — un titre ajoute de l'attrait à la marque, pas une solution au bail.
@@ -30,6 +32,8 @@ Le problème de Vancouver n'est pas sportif, mais immobilier. BC Place appartien
 **Les faits :** un sacre en MLS Cup relèverait le profil sportif de Vancouver, pousserait probablement l'affluence et la demande de sponsoring à la hausse, et renforcerait l'argumentaire de tout acheteur local selon lequel le marché a fait ses preuves. Les valorisations 2026 de Sportico situent le club MLS moyen à environ 767 millions de dollars, et la réussite sportive est historiquement corrélée à la hausse de la valeur des franchises dans la ligue. Si un groupe d'actionnaires basé à Vancouver tente de surenchérir sur une offre de délocalisation, une marque plus forte et des revenus locaux projetés plus élevés aident réellement son dossier devant le comité des propriétaires de la ligue.
 
 **Ce qu'il ne peut pas faire**, c'est changer qui possède BC Place, renégocier le bail du stade, ou obliger la ligue à bloquer une vente à un acheteur extérieur au marché. La MLS a déjà approuvé des délocalisations quand l'économie penchait dans ce sens, indépendamment des résultats d'un club.
+
+![Graphique de la campagne Save the Caps : propriété de BC Place et mouvement #SaveTheCaps des Southsiders](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-savethecaps-fr.jpg?v=2)
 
 ## Le précédent de Columbus, et pourquoi il ne se transpose pas directement
 

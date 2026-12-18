@@ -21,6 +21,8 @@ Vancouver Whitecaps play for their first MLS Cup on Friday with a "for sale" sig
 
 **Last updated (PKT):** 18 December 2026.
 
+![Vancouver Whitecaps club history timeline from 1974 to the 2026 MLS Cup final](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-history-en.jpg?v=2)
+
 ## The structural problem a trophy doesn't touch
 
 Vancouver's issue isn't performance. It's real estate. BC Place is owned by PavCo, a crown corporation of the Province of British Columbia, not the club, so the Whitecaps don't collect the stadium, concession and events revenue that most MLS owners build their business case around. That gap exists whether Vancouver wins Friday or not, because it's a lease and ownership-structure question, not a results one. Reported interest from Las Vegas and Sacramento groups is about acquiring a franchise slot and relocating it to a market with better venue economics — a trophy adds appeal to the brand, not a solution to the lease.
@@ -30,6 +32,8 @@ Vancouver's issue isn't performance. It's real estate. BC Place is owned by PavC
 **The facts:** an MLS Cup win would raise Vancouver's sporting profile, likely push attendance and sponsorship demand higher, and strengthen any local buyer's pitch that the market is proven. Sportico's 2026 valuations put the average MLS club at roughly $767 million, with on-field success historically correlated with rising franchise values across the league. If a Vancouver-based ownership group is trying to outbid a relocation offer, a stronger brand and higher local revenue projection genuinely help their case to the league's ownership committee.
 
 **What it can't do** is change who owns BC Place, renegotiate the venue deal, or compel the league to block a sale to an out-of-market buyer. MLS has approved relocations before when the economics pointed that way, regardless of a club's results.
+
+![Save the Caps campaign graphic: BC Place ownership and the Southsiders' #SaveTheCaps movement](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-savethecaps-en.jpg?v=2)
 
 ## The Columbus precedent, and why it doesn't map cleanly
 
