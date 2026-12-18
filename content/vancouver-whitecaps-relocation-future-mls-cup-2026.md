@@ -21,6 +21,8 @@ Vancouver Whitecaps play for their first MLS Cup on Friday with a "for sale" sig
 
 **Last updated (PKT):** 18 December 2026.
 
+![Vancouver Whitecaps MLS Cup 2026 final hero graphic: can winning MLS Cup help save the club from relocation](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-hero-en.jpg)
+
 ![Vancouver Whitecaps club history timeline from 1974 to the 2026 MLS Cup final](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-history-en.jpg?v=2)
 
 ## The structural problem a trophy doesn't touch

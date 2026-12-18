@@ -21,6 +21,8 @@ Los Whitecaps de Vancouver juegan el viernes su primera MLS Cup con el cartel de
 
 **Última actualización (PKT):** 18 de diciembre de 2026.
 
+![Vancouver Whitecaps final MLS Cup 2026, gráfico: puede un título ayudar a salvar al club de la reubicación](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-hero-es.jpg)
+
 ![Cronología de los Vancouver Whitecaps, de 1974 a la final de la MLS Cup 2026](/images/vancouver-whitecaps-relocation-future-mls-cup-2026/vancouver-whitecaps-relocation-future-mls-cup-2026-history-es.jpg?v=2)
 
 ## El problema estructural que un título no resuelve
