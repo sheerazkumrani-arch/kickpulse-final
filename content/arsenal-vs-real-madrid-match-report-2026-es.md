@@ -43,7 +43,7 @@ Nuestra [previa del Arsenal-Real Madrid](https://kickpulse-final.vercel.app/arti
 | Resultado final | Arsenal 2-4 Real Madrid (descanso 2-4) |
 | Entrenadores | Mikel Arteta (Arsenal) · José Mourinho (Real Madrid) |
 
-## El partido, minuto a minuto
+## Cronología del Arsenal vs Real Madrid: goles y momentos clave
 
 | Minuto | Acción | Marcador |
 |---|---|---|

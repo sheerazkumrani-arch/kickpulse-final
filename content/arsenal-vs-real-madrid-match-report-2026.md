@@ -42,7 +42,7 @@ Our [Arsenal vs Real Madrid preview](https://kickpulse-final.vercel.app/articles
 | Final score | Arsenal 2-4 Real Madrid (half-time 2-4) |
 | Managers | Mikel Arteta (Arsenal) · José Mourinho (Real Madrid) |
 
-## Complete Match Timeline
+## Arsenal vs Real Madrid Timeline: Every Goal and Key Event
 
 | Minute | Event | Score |
 |---|---|---|
@@ -127,6 +127,10 @@ On the same night, Porto won at Anfield for the first time: read our [Liverpool 
 ## Related reading
 
 - [Champions League Matchday 6 preview](/articles/champions-league-matchday-6-preview-december-2026/)
+
+## Sources
+
+Goals and minutes cross-checked against [ESPN's match page](https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal), [NBC Sports](https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9) and [USA Today](https://www.usatoday.com/story/sports/soccer/ucl/2026/12/09/arsenal-real-madrid-watch-champions-league-score-highlights--live/93158068007/): Mbappé 2' and 19', Diomande 4', Bellingham 45+3'.
 
 ## Frequently Asked Questions
 

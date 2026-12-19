@@ -4,7 +4,7 @@ seo_title: "Raphinha 2026-27 Season Stats: 21 La Liga Goals in 15 Games"
 description: "Raphinha has 21 La Liga goals in 15 games and 26 in all competitions in 2026-27. His stats, hat-tricks, the Man City winner and how he's carrying Barcelona."
 date: "2026-12-10"
 time: "14:00"
-updated: "2026-12-10"
+updated: "2026-12-18"
 author: "Sheeraz Khan"
 lang: "en"
 
@@ -119,6 +119,9 @@ Barcelona are second in the Champions League on 15 points, three behind Real Mad
 - [Lamine Yamal injury: how long is he out, and what does Barcelona lose?](/articles/lamine-yamal-hamstring-injury-barcelona-2026/)
 
 ## Frequently Asked Questions
+
+**How many goals has Raphinha scored for Barcelona in total?**
+The winner against Manchester City on 8 December 2026 was his 101st goal for the club and his 26th of the season, according to [Goal.com](https://www.goal.com/en-in/news/raphinha-on-his-101-barcelona-goals-i-want-to-improve-even-more/blt8e98408763939355).
 
 **How many goals does Raphinha have in 2026-27?**
 26 in all competitions, according to ESPN, including 21 in 15 La Liga games.

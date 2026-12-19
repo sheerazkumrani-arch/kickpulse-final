@@ -1,10 +1,10 @@
 ---
-seo_title: "Blessure de Lamine Yamal : combien de temps sera-t-il absent ?"
+seo_title: "Blessure de Yamal : combien de matchs va-t-il manquer ?"
 title: "Blessure de Yamal : combien de temps absent, que perd Barcelone ?"
 description: "Combien de temps Lamine Yamal sera-t-il absent ? Blessure légère aux ischio-jambiers droits, retour après la trêve de Noël. Matchs manqués et bilan de saison."
 date: "2026-12-04"
 time: "23:52"
-updated: "2026-12-04"
+updated: "2026-12-18"
 author: "KickPulse Editorial Team"
 slug: "blessure-lamine-yamal-ischio-jambiers-barcelone-2026"
 translation: "lamine-yamal-hamstring-injury-barcelona-2026"
@@ -19,7 +19,7 @@ imageAlt: "Infographie sur la blessure de Lamine Yamal avec les prochains matchs
 
 > **Réponse rapide :** Lamine Yamal va manquer tous les matchs restants de Barcelone en 2026 à cause d'une blessure légère aux ischio-jambiers droits, confirmée par le club le 3 décembre. Il est attendu à l'entraînement collectif seulement après la trêve de Noël. Les prochains matchs manqués sont Celta Vigo (5 déc., 1h00 PKT) et Manchester City en Ligue des champions (8 déc., 1h00 PKT).
 
-**Dernière mise à jour : 4 décembre 2026, 23h52 PKT**
+**Dernière mise à jour : 18 décembre 2026 (sources ajoutées)**
 
 ![Infographie sur la blessure de Lamine Yamal avec les prochains matchs et horaires](/images/yamal-injury-hero-fr.jpg)
 
@@ -59,7 +59,7 @@ La saison dernière, il avait terminé avec 16 buts et 11-12 passes décisives e
 
 ![Barcelone sans Yamal : faits confirmés contre notre propre analyse](/images/yamal-injury-impact-fr.jpg)
 
-**Faits confirmés :** Barcelone est en tête de Liga avec 42 points en 15 matchs (14 victoires, 1 défaite) — six points d'avance sur le Real Madrid, huit sur l'Atlético, troisième. Consultez le [classement actuel de Liga](https://kickpulse-football.vercel.app/) pour les dernières positions. Karim Adeyemi, qui l'a remplacé contre l'Atlético, est cité comme l'option la plus probable à droite, Anthony Gordon étant aussi dans la discussion.
+**Faits confirmés :** Barcelone est en tête de Liga avec 42 points en 15 matchs (14 victoires, 1 défaite) — six points d'avance sur le Real Madrid, huit sur l'Atlético, troisième. Consultez le [classement actuel de Liga](https://kickpulse-final.vercel.app/live-scores) pour les dernières positions. Karim Adeyemi, qui l'a remplacé contre l'Atlético, est cité comme l'option la plus probable à droite, Anthony Gordon étant aussi dans la discussion.
 
 **Notre analyse :** Perdre un joueur responsable de 30 contributions offensives sur quatre matchs de décembre, dont la réception de Manchester City, est un vrai test pour la profondeur de cet effectif. Le coussin de points leur donne plus de marge pour absorber un creux de forme — le match de Ligue des champions restant celui où son absence se fera le plus sentir.
 
@@ -87,6 +87,10 @@ Pour suivre la suite de la saison, consultez notre [couverture complète](https:
 Seule la formulation du Barça fait foi : retour à l'entraînement après la trêve de Noël, sans date de match précisée. Toute date évoquée ailleurs, y compris le match du 3 janvier contre Espanyol, doit être vue comme la possibilité la plus précoce, pas une promesse.
 
 ## Questions fréquentes
+
+**Combien de matchs Yamal va-t-il manquer ?** Hansi Flick a indiqué qu'il manquerait au moins les quatre prochains matchs du Barça, dont Manchester City en Ligue des champions ([RMC Sport](https://rmcsport.bfmtv.com/football/liga/il-se-sent-bien-mais-il-doit-se-reposer-hansi-flick-en-dit-plus-sur-l-absence-de-lamine-yamal-jusqu-en-2027_AV-202612040505.html)). Le club n'a pas donné de date de retour en match ; la reprise de l'entraînement est attendue après la trêve de Noël, et la presse évoque un retour en janvier ([ESPN](https://global.espn.com/football/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january)).
+
+**Quelle est la date de retour de Lamine Yamal ?** Aucune date de match n'est confirmée. Barcelone a annoncé qu'il reprendrait l'entraînement après la trêve de Noël ([ESPN](https://global.espn.com/football/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january)).
 
 **Combien de temps Yamal sera-t-il absent ?**
 Retour à l'entraînement attendu après la trêve de Noël, sans date de match confirmée.

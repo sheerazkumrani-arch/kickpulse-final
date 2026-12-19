@@ -8,6 +8,7 @@ imageAlt: MLS kickoff times for Pakistan, UK and Europe graphic with live score 
 competition: "MLS"
 content_type: "guide"
 season: "2026"
+updated: "2026-12-18"
 ---
 If you follow Major League Soccer from Pakistan, the UK or anywhere in Europe, you already know the problem. The match is advertised for 7:30 pm, you plan your evening around it, and then you realise that 7:30 pm means Eastern time in the United States. For you, it is the middle of the night.
 
@@ -65,6 +66,19 @@ Once the match starts, you can follow the MLS scoreboard live, with goals and ca
 5. Follow the MLS score today on KickPulse during the match.
 
 That is all it takes. After a few weeks, you will convert kickoff times in your head without thinking about it.
+
+## Worked example: MLS Cup 2026
+
+MLS Cup 2026 kicks off on Friday 18 December at 9:00 pm Eastern ([MLSsoccer.com](https://www.mlssoccer.com/)). In December the US East Coast is on standard time (UTC-5), so:
+
+| Place | Kickoff |
+|---|---|
+| New York (ET) | Fri 18 Dec, 9:00 pm |
+| UK (GMT) | Sat 19 Dec, 2:00 am |
+| Central Europe (CET) | Sat 19 Dec, 3:00 am |
+| Pakistan (PKT) | Sat 19 Dec, 7:00 am |
+
+Notice that the date changes for everyone outside North America.
 
 ## Related reading
 

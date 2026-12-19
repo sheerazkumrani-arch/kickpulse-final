@@ -1,9 +1,9 @@
 ---
-title: "Demi-finales Coupe MLS 2026 : calendrier complet et horaires"
-description: "4 demi-finales de la Coupe MLS ce week-end : horaires ET et PKT, comment chaque équipe y est arrivée, et les points à surveiller."
+title: "Demi-finales Coupe MLS 2026 : résultats, calendrier et horaires"
+description: "Demi-finales de la Coupe MLS 2026 : résultats, horaires ET et PKT, parcours de chaque équipe et finale Vancouver-New England."
 date: "2026-12-03"
 time: "23:52"
-updated: "2026-12-03"
+updated: "2026-12-18"
 author: "KickPulse Editorial Team"
 slug: coupe-mls-2026-demi-finales-conference-apercu
 lang: fr
@@ -22,6 +22,8 @@ imageAlt: "Les 4 demi-finales de conférence de la Coupe MLS pour le 5-6 décemb
 
 ![Les 4 demi-finales de conférence de la Coupe MLS pour le 5-6 décembre 2026, avec les horaires](/images/semis-hero-fr.jpg)
 *Quatre matchs à élimination directe, quatre routes vers les finales de conférence.*
+
+> **Mise à jour, 18 décembre 2026 :** les demi-finales sont jouées : New England 2-1 Columbus, [Charlotte 3-1 Cincinnati](/articles/charlotte-fc-fc-cincinnati-conference-semifinal/), [St. Louis 2-0 Dallas](/articles/fc-dallas-red-card-collapse-st-louis-city/) et [Vancouver 4-2 San Jose](/articles/vancouver-whitecaps-san-jose-earthquakes-result/). En finales de conférence, [New England a battu Charlotte 2-0](/articles/new-england-2-0-charlotte-harrison-mls-cup-final-fr/) et [Vancouver a battu St. Louis 2-0](/articles/vancouver-2-0-st-louis-brian-white-mls-cup-final-fr/). La finale de la Coupe MLS oppose Vancouver à New England le vendredi 18 décembre à 21h00 ET (3h00 CET et 7h00 PKT le samedi 19).
 
 ## Calendrier des matchs : dates et horaires
 

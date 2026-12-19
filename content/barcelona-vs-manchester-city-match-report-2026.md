@@ -42,7 +42,7 @@ Before the match, [our Barcelona vs Manchester City preview](https://kickpulse-f
 | Final score | Barcelona 2-1 Manchester City (half-time 1-0) |
 | Managers | Hansi Flick (Barcelona) · Enzo Maresca (Manchester City) |
 
-## Complete Match Timeline
+## Barcelona vs Manchester City Timeline: Every Goal and Key Event
 
 | Minute | Event | Score |
 |---|---|---|
@@ -115,6 +115,10 @@ Earlier on Tuesday, Villarreal beat Sabah 4-2, with Ayoze Pérez scoring twice: 
 ## Related reading
 
 - [Raphinha 2026-27: Barcelona's talisman in numbers](/articles/raphinha-2026-27-season-stats-barcelona/)
+
+## Sources
+
+Scorers and minutes (Fermín López 34', Haaland 73', Raphinha 78') match [Goal.com's match coverage](https://www.goal.com/en-in/news/raphinha-on-his-101-barcelona-goals-i-want-to-improve-even-more/blt8e98408763939355). The same report notes the winner was Raphinha's 26th goal of the season and his 101st for Barcelona.
 
 ## Frequently Asked Questions
 

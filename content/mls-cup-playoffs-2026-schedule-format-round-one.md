@@ -1,10 +1,10 @@
 ---
-seo_title: "MLS Playoffs 2026 Schedule: Format, Results & Conference Finals"
+seo_title: "MLS Playoffs 2026 Schedule: Results, MLS Cup Date & Format"
 title: "MLS Cup Playoffs 2026: Schedule, Format, Round One"
 slug: mls-cup-playoffs-2026-schedule-format-round-one
 date: 2026-11-21
 time: 18:00
-updated: "2026-12-09"
+updated: "2026-12-18"
 author: Sheeraz Khan
 category: Guides
 description: "MLS Cup Playoffs 2026 schedule and format: every round's dates, Pakistan times, Conference Semifinal results and the 12 December Conference Finals."
@@ -21,7 +21,7 @@ season: "2026"
 
 # MLS Cup Playoffs 2026: Schedule, Format, Round One
 
-> **Update, 9 December 2026 — where the playoffs stand:** Round One and the Conference Semifinals are complete. Semifinal results: [New England Revolution 2-1 Columbus Crew](/articles/columbus-crew-new-england-revolution-conference-semifinal/), [Charlotte FC 3-1 FC Cincinnati](/articles/charlotte-fc-fc-cincinnati-conference-semifinal/), [St. Louis CITY SC 2-0 FC Dallas](/articles/fc-dallas-red-card-collapse-st-louis-city/) and [Vancouver Whitecaps 4-2 San Jose Earthquakes](/articles/vancouver-whitecaps-san-jose-earthquakes-result/). **Conference Finals, Saturday 12 December:** New England vs Charlotte at Gillette Stadium, 6:30 PM ET (Sunday 4:30 AM PKT), and Vancouver vs St. Louis at BC Place, 9:00 PM ET (Sunday 7:00 AM PKT). **MLS Cup:** Friday 18 December. The original Round One guide follows below.
+> **Update, 18 December 2026 — MLS Cup day:** Both Conference Finals are done: [New England 2-0 Charlotte](/articles/new-england-2-0-charlotte-harrison-mls-cup-final/) and [Vancouver 2-0 St. Louis](/articles/vancouver-2-0-st-louis-brian-white-mls-cup-final/). **MLS Cup 2026: Vancouver Whitecaps vs New England Revolution, Friday 18 December, 9:00 PM ET at BC Place** (2:00 AM GMT and 7:00 AM PKT on Saturday 19 December), per [MLSsoccer.com](https://www.mlssoccer.com/). **Earlier update, 9 December 2026:** Round One and the Conference Semifinals are complete. Semifinal results: [New England Revolution 2-1 Columbus Crew](/articles/columbus-crew-new-england-revolution-conference-semifinal/), [Charlotte FC 3-1 FC Cincinnati](/articles/charlotte-fc-fc-cincinnati-conference-semifinal/), [St. Louis CITY SC 2-0 FC Dallas](/articles/fc-dallas-red-card-collapse-st-louis-city/) and [Vancouver Whitecaps 4-2 San Jose Earthquakes](/articles/vancouver-whitecaps-san-jose-earthquakes-result/). **Conference Finals, Saturday 12 December:** New England vs Charlotte at Gillette Stadium, 6:30 PM ET (Sunday 4:30 AM PKT), and Vancouver vs St. Louis at BC Place, 9:00 PM ET (Sunday 7:00 AM PKT). **MLS Cup:** Friday 18 December, 9:00 PM ET. The original Round One guide follows below.
 
 ![MLS Cup Playoffs 2026 banner: 18 teams, Round One best-of-three, MLS Cup on 18 December, Pakistan time is ET plus 10 hours](/images/playoffs26-hero-banner.jpg)
 
@@ -136,7 +136,7 @@ FC Cincinnati beat Orlando City 3-1 in the East. Evander scored twice and Samuel
 
 ## Conference Semifinals, Conference Finals and MLS Cup 2026
 
-The Conference Semifinals are on 5 and 6 December and the Conference Finals on 11 and 12 December. The matchups will be set by the Round One results, so this section will be updated as teams advance. MLS Cup is on Friday 18 December at 8:00 or 9:00 pm ET, which is early on Saturday 19 December in Pakistan.
+The Conference Semifinals are on 5 and 6 December and the Conference Finals on 11 and 12 December. The matchups will be set by the Round One results, so this section will be updated as teams advance. MLS Cup is on Friday 18 December at 9:00 pm ET, which is 7:00 am on Saturday 19 December in Pakistan.
 
 ## How to Watch the MLS Playoffs
 
@@ -155,9 +155,9 @@ Every match of the 2026 MLS Cup Playoffs is on Apple TV, and a paid Apple TV sub
 
 They started on Thursday 19 November 2026 with the Wild Card matches and end with MLS Cup on Friday 18 December 2026.
 
-### When is MLS Cup 2026, and what time is it in Pakistan?
+### What time is the MLS Cup final 2026, and what time is it in Pakistan?
 
-MLS Cup is on Friday 18 December 2026 at 8:00 or 9:00 pm ET. In Pakistan that is Sat 19 Dec, 6:00 am or Sat 19 Dec, 7:00 am.
+MLS Cup is on Friday 18 December 2026 at 9:00 pm ET at BC Place in Vancouver. In Pakistan that is Sat 19 Dec, 7:00 am; in the UK, 2:00 am GMT.
 
 ### How does the best-of-three series work in the MLS playoffs?
 

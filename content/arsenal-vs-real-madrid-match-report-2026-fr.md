@@ -43,7 +43,7 @@ Notre [avant-match Arsenal-Real Madrid](https://kickpulse-final.vercel.app/artic
 | Score final | Arsenal 2-4 Real Madrid (mi-temps 2-4) |
 | Entraîneurs | Mikel Arteta (Arsenal) · José Mourinho (Real Madrid) |
 
-## Le déroulé complet du match
+## Arsenal - Real Madrid : la chronologie des buts et des temps forts
 
 | Minute | Événement | Score |
 |---|---|---|

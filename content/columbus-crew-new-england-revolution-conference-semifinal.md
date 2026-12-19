@@ -1,10 +1,10 @@
 ---
 title: "Columbus Crew vs New England Revolution: Final Score & Report"
-seo_title: "Columbus Crew vs New England Revolution: Match Timeline & Goals"
+seo_title: "Columbus Crew vs New England Revolution Timeline: Goals, VAR"
 description: "Columbus Crew 1-2 New England Revolution timeline: Harrison 8', Tapia penalty 40', Carles Gil's VAR penalty 89'. The Revs reach the Eastern Conference Final."
 date: "2026-12-06"
 time: "09:29"
-updated: "2026-12-09"
+updated: "2026-12-18"
 author: "KickPulse Editorial Team"
 slug: "columbus-crew-new-england-revolution-conference-semifinal"
 lang: "en"
@@ -24,7 +24,9 @@ correction: "two sentences wrongly called Carles Gil's 89th-minute penalty a sto
 
 > **Quick answer:** New England Revolution beat Columbus Crew 2-1 in the Eastern Conference Semifinal on Saturday, 5 December, at Gillette Stadium. Jack Harrison opened the scoring in the 8th minute, Gonzalo Tapia equalised from the penalty spot in the 40th, and Carles Gil won it for New England with an 89th-minute penalty awarded after a VAR review. Columbus Crew's 8-game winning run and playoff run are over; New England advance to their first Eastern Conference Final since 2020.
 
-**Last updated: 6 December 2026, 9:29 AM PKT**
+Looking for the New England Revolution vs Columbus Crew timeline? The table below lists every goal and the VAR review in order, with minutes.
+
+**Last updated: 18 December 2026 (sources added). Published 6 December 2026.**
 
 ![Columbus Crew 1-2 New England Revolution Eastern Conference Semifinal final score graphic](/images/ccnered-hero-en.jpg)
 
@@ -83,6 +85,10 @@ For Columbus Crew, the season ends as a story that will be remembered regardless
 
 - [Jack Harrison's MLS playoff revival](/articles/jack-harrison-mls-playoff-revival-2026/)
 - [Marko Mitrović: from youth football to MLS Cup](/articles/marko-mitrovic-coaching-journey-2026/)
+
+## Sources
+
+Result and goals: [ESPN match report](https://www.espn.com/soccer/report/_/gameId/401937601) and [MLSsoccer.com](https://mlssoccer.com/playoffs/2026/news/heroic-gil-revolution-legend-puts-new-england-one-step-away-form-mls-cup). The Columbus Dispatch timed the gap between the start of the VAR review for Sean Zawadzki's handball and Carles Gil's penalty at 6 minutes 17 seconds ([report](https://www.dispatch.com/story/sports/mls/columbus-crew/2026/12/06/columbus-crew-gutted-by-controversial-loss-to-new-england-revolution/93101916007/)), and interim Crew coach Laurent Courtois criticised the calls afterwards ([Dispatch](https://www.dispatch.com/story/sports/mls/columbus-crew/2026/12/09/columbus-crews-laurent-courtois-laments-tough-calls-in-exit/93150607007/)).
 
 ## FAQ
 
