@@ -5,10 +5,13 @@ time: "01:15"
 slug: "al-ittihad-vs-al-shabab-4-4-match-report-2026"
 description: "Al Ittihad drew 4-4 with Al Shabab on 21 December 2026 after four equalisers. See the goal timeline, key stats and tactical analysis."
 lang: en
+image: "/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-hero-en.jpg"
 ---
 
 # Al Ittihad 4–4 Al Shabab: Eight Goals and Four Equalisers
 **Al Ittihad survive a four-goal fightback thriller against Al Shabab in Jeddah**
+
+![Al Ittihad 4-4 Al Shabab hero graphic: eight goals, four equalisers, 21 December 2026](/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-hero-en.jpg)
 
 > **Quick answer:** Al Ittihad drew 4–4 with Al Shabab on 21 December 2026 in Jeddah, Saudi Pro League Round 9. Al Shabab led four times; Al Ittihad equalised four times, with substitute George Ilenikhena's 90+4' goal completing the comeback. Eight goals, three in stoppage time.
 
@@ -39,11 +42,15 @@ Al Ittihad and Al Shabab produced one of the Saudi Pro League's most dramatic ma
 
 Kickoff was at 20:00 in Jeddah (17:00 GMT, 18:00 CET, 12:00 EST, 22:00 PKT). The match was played at Prince Abdullah Al Faisal Sports City Stadium, under referee Shukri Al-Hunfush.
 
+![Goal timeline: all eight goals with running score, Al Ittihad vs Al Shabab, 21 December 2026](/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-timeline-en.jpg)
+
 ## Key moments
 
 Al Shabab struck inside four minutes through Josh Brownhill, but Steven Bergwijn's equaliser arrived within ten minutes. Yannick Carrasco restored Al Shabab's lead from the penalty spot in the 29th minute, only for Youssef En-Nesyri to level again three minutes later. Roger Martínez's 44th-minute strike sent the sides into the break at 2–3 — already five goals in a single half.
 
 The decisive spell arrived late. Saleh Al-Shehri, on for the previous ten minutes, equalised at 3–3 in the 88th minute, assisted by fellow substitute Ahmed Al-Ghamdi. Carrasco's second goal, two minutes later, looked set to settle it for Al Shabab — his effort assisted by goalkeeper Mory Diaw. Instead, George Ilenikhena, who had entered just before the hour mark, struck in the fourth minute of stoppage time to complete Al Ittihad's fourth and final equaliser.
+
+![Late thriller: score progression 3-3, 3-4, 4-4 across the 88th, 90th and 90+4th minutes](/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-late-en.jpg)
 
 ## Tactical analysis
 
@@ -51,9 +58,15 @@ Both sides lined up in a 4-2-3-1. The underlying numbers tell a different story 
 
 **KickPulse analysis:** The telling tactical thread was Al Ittihad's bench. Head coach Jens Wissing's double substitution in the 61st minute — bringing on Ilenikhena and Al-Ghamdi — reshaped the front line just as the match entered its final third. Al-Ghamdi went on to assist both of Al Ittihad's late goals, while Ilenikhena, introduced with less than 30 minutes to go, scored the equaliser that salvaged the point. It is reasonable to read this as the turning point of the match, though the exact tactical mechanism behind each goal (pressing triggers, defensive shape) is not established from the scoreline alone and would need video review to confirm.
 
+![Match stats comparison: possession, shots and expected goals for Al Ittihad and Al Shabab](/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-stats-en.jpg)
+
+![Substitution impact: Al-Ghamdi and Ilenikhena on at 61 minutes, Al-Shehri at 78 minutes](/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-subs-en.jpg)
+
 ## Standout players
 
 Yannick Carrasco was Al Shabab's most direct attacking threat, scoring twice including the penalty. For Al Ittihad, Youssef En-Nesyri's first-half leveller and the bench impact of Al-Ghamdi and Ilenikhena were decisive in salvaging a point that looked unlikely for most of the second half.
+
+![Standings after the draw: Al Ittihad fifth with 33 points, Al Shabab sixth with 24 points](/images/al-ittihad-vs-al-shabab-4-4-match-report-2026/al-ittihad-vs-al-shabab-4-4-match-report-2026-implications-en.jpg)
 
 ## What happens next
 
