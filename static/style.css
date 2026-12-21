@@ -568,3 +568,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .kp-social-actions .kp-social-compose:hover{background:var(--dk)}
 .kp-social-card{min-width:0}.kp-social-copy h3{overflow-wrap:anywhere}.kp-social-image img{object-position:center}
 @media(max-width:520px){.kp-social-heading>a{font-size:12px}.kp-social-grid{gap:12px}.kp-social-copy h3{font-size:14px}}
+
+/* Social Studio v1.2: scoped to workspace, existing design tokens retained. */
+.kp-studio-page .kp-social-preview{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:16px;align-items:start;background:var(--soft);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:5px;padding:12px;margin:15px 0}.kp-studio-page .kp-social-preview[hidden]{display:none}.kp-studio-page .kp-social-preview img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}.kp-studio-page .kp-social-preview strong{font:600 16px/1.35 var(--sans);color:var(--dk)}.kp-studio-page .kp-social-preview p{margin:6px 0;color:var(--mut);font:14px/1.5 var(--sans)}.kp-studio-page .kp-social-preview a{font:600 13px var(--sans)}@media(max-width:560px){.kp-studio-page .kp-social-preview{grid-template-columns:1fr}}
