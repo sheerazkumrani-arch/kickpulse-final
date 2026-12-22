@@ -3,8 +3,12 @@ title: "Roberto Martinez USMNT Coach: Why USA Hired Him"
 slug: "roberto-martinez-usmnt-coach"
 description: "Roberto Martinez replaces Pochettino as USMNT coach. Why USA hired him, his record, tactics, the Man United twist and the road to 2030."
 date: 2026-12-22
+time: "23:35"
 author: "Sheeraz Khan"
-category: "World Football"
+category: "Managers"
+content_type: "news"
+competition: "USMNT"
+season: "2026-27"
 tags: ["Roberto Martinez", "USMNT", "Mauricio Pochettino", "Manchester United", "World Cup 2030"]
 featured_image: "/images/rm-usa-hero-banner.jpg"
 og_image: "/images/rm-usa-hero-banner.jpg"
