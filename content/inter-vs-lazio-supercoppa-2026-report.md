@@ -4,8 +4,8 @@ seo_title: "Inter 1-2 Lazio: Isaksen Brace Wins Supercoppa Italiana 2026"
 description: "Gustav Isaksen scored twice as Lazio beat Inter 2-1 at San Siro to win the 2026/27 Supercoppa Italiana, their first title since 2019."
 slug: inter-vs-lazio-supercoppa-2026-report
 lang: en
-date: 2026-12-22
-time: "03:10"
+date: 2026-12-23
+time: "08:47"
 author: Sheeraz Khan
 category: Match reports
 competition: Supercoppa Italiana
