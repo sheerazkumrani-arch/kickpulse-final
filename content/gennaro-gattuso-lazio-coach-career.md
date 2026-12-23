@@ -1,7 +1,7 @@
 ---
-title: "Gennaro Gattuso at Lazio: From 9th to 1st, and Now a Supercoppa Title"
+title: "Gennaro Gattuso Lazio Coach: Career, Trophies and Supercoppa Win"
 slug: "gennaro-gattuso-lazio-coach-career"
-description: "Gennaro Gattuso took Lazio from a 9th-place finish to Serie A leaders and a Supercoppa Italiana win over Inter. His career, trophies and coaching style, verified."
+description: "Gennaro Gattuso took Lazio from 9th place to Serie A leaders and won the Supercoppa Italiana against Inter. His career, trophies, tactics and contract."
 date: 2026-12-23
 time: "11:30"
 author: "Sheeraz Khan"
@@ -10,68 +10,92 @@ managers: ["Gennaro Gattuso"]
 content_type: "news"
 competition: "Serie A"
 season: "2026-27"
-tags: ["Gennaro Gattuso", "Lazio", "Serie A", "Supercoppa Italiana", "Inter"]
+tags: ["Gennaro Gattuso", "Lazio", "Serie A", "Supercoppa Italiana", "Inter", "Gattuso coaching career"]
 featured_image: "/images/gennaro-gattuso-lazio-coach-career-hero-en.jpg"
 og_image: "/images/gennaro-gattuso-lazio-coach-career-hero-en.jpg"
 ---
 
-# Gennaro Gattuso at Lazio: From 9th to 1st, and Now a Supercoppa Title
+# Gennaro Gattuso Lazio Coach: Career, Trophies and Supercoppa Win
 
-![Gennaro Gattuso named Lazio head coach, Serie A leaders after 16 rounds, Supercoppa Italiana winner](/images/gennaro-gattuso-lazio-coach-career-hero-en.jpg)
+![Gennaro Gattuso, Lazio head coach since 23 June 2026: Serie A leaders after 16 rounds and Supercoppa Italiana winners](/images/gennaro-gattuso-lazio-coach-career-hero-en.jpg)
 
-> **Quick answer:** Gennaro Gattuso, the former AC Milan and Italy midfielder, has been Lazio's head coach since June 23, 2026. Appointed after the club's ninth-place finish last season, he has led Lazio to the top of Serie A after 16 rounds of 2026-27, and on December 22, 2026 won his first trophy in charge, a 2-1 Supercoppa Italiana final win over Inter at San Siro.
+> **Quick answer:** Gennaro Gattuso is the head coach of Lazio, appointed on June 23, 2026 after the club finished ninth in 2025-26. After 16 rounds of the 2026-27 [Serie A](https://kickpulse-final.vercel.app/competition/serie-a/) season, Lazio lead the table unbeaten. On December 22, 2026, Gattuso won his first trophy at the club, a 2-1 Supercoppa Italiana final win over Inter at San Siro.
 
-Lazio began the season with some fans boycotting home games over the ownership situation. Six months later, they are Serie A leaders and cup winners.
+Lazio began the season with some fans boycotting home games over the ownership situation. Six months later, the club are league leaders and cup winners.
 
-**KickPulse research:** we checked Gattuso's full managerial record, his playing honours against the official club archives, and the exact terms of his Lazio contract.
+**KickPulse research:** we checked Gattuso's full managerial record, his playing honours against official club archives, and the reported terms of his Lazio contract.
 
-## Where Lazio Were Before Gattuso, and Where They Are Now
+## Gennaro Gattuso at a Glance
 
-![Lazio before and after Gattuso: 9th to 1st in Serie A](/images/gennaro-gattuso-lazio-coach-career-turnaround-en.jpg)
+| Detail | Fact |
+|---|---|
+| Role | Head coach of Lazio |
+| Appointed | June 23, 2026 |
+| Contract | Two years to June 30, 2028 (one year plus an option) |
+| 2026-27 Serie A record after 16 rounds | 13 wins, 3 draws, 0 defeats, 42 points |
+| Trophies as a manager | 2: 2019-20 Coppa Italia (Napoli) and 2026/27 Supercoppa Italiana (Lazio) |
+| Playing career | Perugia, Rangers, Salernitana, AC Milan (1999-2012, 468 appearances), Sion |
+| Biggest honour as a player | 2006 FIFA World Cup with Italy |
 
-Gattuso took over an unfancied side coming off a ninth-place finish, the club's worst since 2013-14, under previous coach Maurizio Sarri.
+## How Did Gattuso Turn Lazio From 9th Place to Serie A Leaders?
+
+Gattuso took Lazio from a ninth-place finish to the top of Serie A in six months, with 13 wins and 3 draws from 16 league games. He inherited an unfancied squad that had ended 2025-26 under Maurizio Sarri with the club's worst finish since 2013-14.
+
+![Lazio before and after Gennaro Gattuso: ninth in Serie A in 2025-26, first in 2026-27 after 16 rounds, unbeaten](/images/gennaro-gattuso-lazio-coach-career-turnaround-en.jpg)
 
 | Measure | 2025-26 (Sarri) | 2026-27 (Gattuso, to Dec 22) |
 |---|---|---|
 | League position | 9th | 1st |
 | Record | Worst finish since 2013-14 | 13 wins, 3 draws, 0 defeats |
-| Cup final | Lost Coppa Italia final to Inter | Won Supercoppa Italiana final vs Inter |
+| Cup final | Lost the Coppa Italia final to Inter | Won the Supercoppa Italiana final against Inter |
 
-In December, Lazio beat Roma 2-1 for their first derby win since March 2023, then beat Frosinone 6-2 away. They lead Inter by five points at the winter break, and Gattuso won Serie A Coach of the Month for both October and November. Lazio's last league title came in 1999-2000, so the season is far from decided, but the turnaround from a boycott-hit ninth-place campaign to Supercoppa winners and league leaders in six months is already the headline story of Serie A's first half.
+Key moments in December 2026:
 
-## The Supercoppa Win That Started the Gattuso Era
+- Lazio beat Roma 2-1, their first derby win since March 2023.
+- Lazio beat Frosinone 6-2 away.
+- Lazio lead Inter by five points at the winter break.
+- Gattuso won Serie A Coach of the Month for October and November.
 
-![Lazio 2-1 Inter, Supercoppa Italiana winners, San Siro, 22 December 2026](/images/gennaro-gattuso-lazio-coach-career-supercoppa-en.jpg)
+Lazio's last league title came in 1999-2000, so the season is far from decided. Still, the move from a boycott-hit ninth place to Supercoppa winners and league leaders is the main story of Serie A's first half.
 
-Lazio beat Inter 2-1 at San Siro on December 22 to win the 2026/27 Supercoppa Italiana, their sixth title in the competition and first since 2019. Gustav Isaksen, Lazio's Danish forward, scored both goals: a chip over goalkeeper Ivan Provedel in the 29th minute and a left-footed strike from range in the 56th. Djed Spence pulled one back for Inter in the 76th minute, but goalkeeper Christos Mandas made a string of saves to protect the lead.
+## How Did Lazio Win the 2026/27 Supercoppa Italiana?
 
-"I feel immense joy for what we've created. Coming here, to San Siro, against a strong team like Inter, fighting blow for blow, is something important," Gattuso said afterwards.
+Lazio beat Inter 2-1 at San Siro on December 22, 2026 to win the Supercoppa Italiana. It was their sixth title in the competition and their first since 2019.
 
-It was Inter's second Supercoppa final defeat in three editions, and the two sides meet again in Serie A at the Stadio Olimpico on January 6, 2027.
+![Lazio 2-1 Inter at San Siro on 22 December 2026: Isaksen scores twice, Gattuso wins the Supercoppa Italiana](/images/gennaro-gattuso-lazio-coach-career-supercoppa-en.jpg)
 
-## Gennaro Gattuso's Playing Career
+- **29th minute:** Gustav Isaksen, Lazio's Danish forward, chipped the ball over goalkeeper Ivan Provedel.
+- **56th minute:** Isaksen scored again with a left-footed strike from range.
+- **76th minute:** Djed Spence pulled one back for Inter.
+- **Late on:** Lazio goalkeeper Christos Mandas made a string of saves to protect the lead.
 
-He started at Perugia, moved to Rangers in 1997, then to Salernitana in 1998. He joined AC Milan in 1999 and stayed until 2012, making 468 appearances, before finishing his career at Sion. His single season at Rangers, in 1997-98, ended without a trophy. The club lost that season's Scottish Cup final to Hearts and was eliminated from the League Cup at the quarter-final stage, so an earlier claim that he won a title there does not hold up against the official record.
+"I feel immense joy for what we've created," Gattuso said afterwards.
 
-## What Did Gattuso Win as a Player?
+It was Inter's second Supercoppa final defeat in three editions. The two teams meet again in Serie A at the Stadio Olimpico on January 6, 2027.
 
-![What Gattuso won as a player: AC Milan and Italy honours, 1999-2012](/images/gennaro-gattuso-lazio-coach-career-trophies-en.jpg)
+## What Did Gennaro Gattuso Win as a Player?
 
-- **AC Milan:** two Champions Leagues (2003, 2007), two Serie A titles (2004, 2011), one Coppa Italia (2003), two Supercoppa Italiana (2004, 2011), two UEFA Super Cups (2003, 2007), one Club World Cup (2007).
+As a player, Gattuso won 12 honours: ten with AC Milan, the 2006 FIFA World Cup with Italy, and the 2000 European Under-21 Championship. He spent 1999 to 2012 at AC Milan and made 468 appearances for the club.
+
+![Gennaro Gattuso's honours as a player with AC Milan and Italy between 1999 and 2012](/images/gennaro-gattuso-lazio-coach-career-trophies-en.jpg)
+
+- **AC Milan:** two Champions League titles (2003, 2007), two Serie A titles (2004, 2011), one Coppa Italia (2003), two Supercoppa Italiana (2004, 2011), two UEFA Super Cups (2003, 2007) and one Club World Cup (2007).
 - **Italy:** the 2006 FIFA World Cup.
-- **Italy U21:** the 2000 European Championship.
+- **Italy Under-21:** the 2000 European Championship.
 
-That is 13 honours in total including the U21 title, not the 13 or 14 sometimes quoted elsewhere with a Rangers trophy folded in, which the club's own 1997-98 season record does not support.
+He also played at three World Cups and two European Championships. At the 2006 World Cup he made the All-Star Team and was man of the match in the 3-0 quarter-final win over Ukraine, in a midfield pairing with Andrea Pirlo.
 
-As a player, he also went to three World Cups and two European Championships, making the 2006 World Cup All-Star Team and earning man-of-the-match in the 3-0 quarter-final win over Ukraine, where he formed a well-known midfield pairing with Andrea Pirlo.
+### Did Gattuso Win a Trophy at Rangers?
 
-As Italy's head coach, from June 2025 to April 2026, he recorded six wins, one draw and one defeat in eight matches. Italy lost the World Cup play-off final to Bosnia and Herzegovina on penalties after a 1-1 draw, the country's third straight missed World Cup, and Gattuso resigned. He won no trophy with the national team as coach.
+No. Gattuso joined Rangers in 1997 and left after one season, 1997-98, without a trophy. Rangers lost that season's Scottish Cup final to Hearts and went out of the League Cup at the quarter-final stage. His career path was Perugia, Rangers (1997), Salernitana (1998), AC Milan (1999-2012) and Sion.
 
-## Gennaro Gattuso's Coaching Career
+## What Is Gennaro Gattuso's Managerial Career?
 
-![Gennaro Gattuso's managerial career: eleven jobs across four countries before Lazio](/images/gennaro-gattuso-lazio-coach-career-timeline-en.jpg)
+Gattuso has managed 12 clubs and teams since 2013, and he has won two trophies as a head coach: the 2019-20 Coppa Italia with Napoli and the 2026/27 Supercoppa Italiana with Lazio.
 
-| Period | Team | What Happened |
+![Gennaro Gattuso's managerial career timeline before Lazio, from Sion in 2013 to Marseille in 2023-24](/images/gennaro-gattuso-lazio-coach-career-timeline-en.jpg)
+
+| Period | Team | What happened |
 |---|---|---|
 | 2013 | Sion | First job, as player-coach; dismissed after about three months |
 | 2013 | Palermo | Dismissed after six league games |
@@ -87,41 +111,59 @@ As Italy's head coach, from June 2025 to April 2026, he recorded six wins, one d
 | 2025-2026 | Italy | Missed the World Cup; resigned |
 | 2026-present | Lazio | Serie A leaders; Supercoppa Italiana winner |
 
-## What Is Gattuso's Speciality as a Coach?
+### How Did Gattuso Do as Italy Coach?
 
-![Gattuso's coaching style: three pillars behind Lazio's rise](/images/gennaro-gattuso-lazio-coach-career-tactics-en.jpg)
+Gattuso coached Italy from June 2025 to April 2026 and recorded six wins, one draw and one defeat in eight matches. Italy lost the World Cup play-off final to Bosnia and Herzegovina on penalties after a 1-1 draw, the country's third straight missed World Cup. Gattuso then resigned. He won no trophy as Italy's coach.
 
-His teams differ from the combative image he had as a player. He often uses a 4-3-3, and has also used 3-4-3 and 4-2-3-1, built around three ideas:
+## What Is Gattuso's Tactical Style at Lazio?
 
-- **Pressing** — win the ball back quickly.
-- **Build-up** — play out from the back and keep possession.
-- **Mentality** — fight and team spirit.
+Gattuso's Lazio press high, build from the back and play with strong team spirit. This is different from the combative image he had as a midfielder. He often uses a 4-3-3 and has also used 3-4-3 and 4-2-3-1.
 
-Former Lazio goalkeeper Luca Marchegiani has described a side that presses high and denies opponents time to think, a reading borne out by how Lazio's front three and double pivot disrupted Inter's build-up in the Supercoppa final.
+![Gennaro Gattuso's coaching style at Lazio: pressing, build-up play and mentality](/images/gennaro-gattuso-lazio-coach-career-tactics-en.jpg)
 
-## Gattuso's Lazio Contract
+- **Pressing:** win the ball back quickly, high up the pitch.
+- **Build-up:** play out from the back and keep possession.
+- **Mentality:** fight and team spirit in every performance.
 
-Gattuso signed for Lazio on a two-year deal running to June 30, 2028, structured as a one-year contract plus an option for the second year that multiple reports describe as close to automatic, reportedly worth around €1.5m per season. Lazio have already discussed extending the arrangement given the club's start to the season, though the terms of any further extension have not been confirmed by the club.
+Former Lazio goalkeeper Luca Marchegiani has described a side that presses high and denies opponents time to think. In the Supercoppa final, Lazio's front three and double pivot disrupted Inter's build-up in the same way.
+
+## What Is Gattuso's Lazio Contract?
+
+Gattuso signed a two-year deal with Lazio that runs to June 30, 2028. It is structured as a one-year contract plus an option for the second year, which multiple reports describe as close to automatic. The deal is reportedly worth around €1.5m per season.
+
+Lazio have discussed extending the arrangement because of the club's start to the season. The club has not confirmed the terms of any further extension.
 
 ## Quick Answers
 
+### Who is the head coach of Lazio?
+Gennaro Gattuso, the former AC Milan and Italy midfielder, has been Lazio's head coach since June 23, 2026.
+
 ### How many trophies has Gennaro Gattuso won as a manager?
-Two: the 2019-20 Coppa Italia with Napoli, and the 2026/27 Supercoppa Italiana with Lazio.
+Two: the 2019-20 Coppa Italia with Napoli and the 2026/27 Supercoppa Italiana with Lazio.
 
 ### Did Gattuso win the World Cup?
-Yes, as a player with Italy in 2006.
+Yes. He won the 2006 FIFA World Cup as a player with Italy.
 
 ### Did Gattuso play for Rangers?
 Yes, for one season, 1997-98, without winning a trophy there.
 
-### Who is Gattuso's wife?
-Monica Romano. They have two children.
+### Where are Lazio in Serie A in 2026-27?
+Lazio are first after 16 rounds, with 13 wins, 3 draws and no defeats.
 
 ### What is Gattuso's contract at Lazio?
 A two-year deal to June 2028, structured as one year plus an option for the second, reportedly worth around €1.5m per season.
 
-### Has Gattuso managed Lazio against Inter before?
+### Has Gattuso beaten Inter as Lazio coach?
 Yes. Lazio lost the 2025-26 Coppa Italia final to Inter under Sarri, then beat Inter 2-1 in the 2026/27 Supercoppa Italiana final under Gattuso.
+
+### Who is Gattuso's wife?
+Monica Romano. They have two children.
+
+## Keep Reading
+
+- More coaching stories on our [Managers page](https://kickpulse-final.vercel.app/topics/managers/)
+- Another big coaching change: [Roberto Martinez, the new USMNT coach](https://kickpulse-final.vercel.app/articles/roberto-martinez-usmnt-coach/)
+- [Football matches today](https://kickpulse-football.vercel.app/football-matches-today/) on our sister site KickPulse Live
 
 ## Sources and Method
 
@@ -133,4 +175,4 @@ Information is current to December 23, 2026.
 - [ANSA: Gattuso takes over at Lazio](https://www.ansa.it/english/news/2026/06/03/gattuso-takes-over-at-lazio_cc7596a2-1517-46d9-8b67-5a4255bee248.html)
 - [Dongqiudi: Gattuso contract report](https://m.dongqiudi.com/en/news/421199)
 - [Il Messaggero: A New Era Begins at Lazio](https://www.ilmessaggero.it/en/gattuso_s_redemption_a_new_era_begins_at_lazio-9554001.html)
-- [1997-98 Rangers F.C. season — Wikipedia](https://en.wikipedia.org/wiki/1997%E2%80%9398_Rangers_F.C._season)
+- [1997-98 Rangers F.C. season (Wikipedia)](https://en.wikipedia.org/wiki/1997%E2%80%9398_Rangers_F.C._season)
