@@ -6,6 +6,7 @@ date: 2026-12-22
 time: "23:35"
 author: "Sheeraz Khan"
 category: "Managers"
+managers: ["Roberto Martinez", "Mauricio Pochettino"]
 content_type: "news"
 competition: "USMNT"
 season: "2026-27"
@@ -101,7 +102,7 @@ That last line is special. The 2030 World Cup could take Martinez back to his bi
 
 He also knows how to hurt the USA. In March 2026, his Portugal side beat the Americans 2-0 in Atlanta. Now that city becomes his home.
 
-For club action involving American talent, follow our [MLS live score page](/mls-live-scores/).
+For club action involving American talent, follow our [MLS live score page](https://kickpulse-football.vercel.app/mls-live-scores/).
 
 ## Quick Answers
 

@@ -6,6 +6,7 @@ date: 2026-12-23
 time: "11:30"
 author: "Sheeraz Khan"
 category: "Managers"
+managers: ["Gennaro Gattuso"]
 content_type: "news"
 competition: "Serie A"
 season: "2026-27"
