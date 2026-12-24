@@ -13,9 +13,9 @@ lang: en
 translation: null
 ---
 
+**Quick answer:** There is no Premier League or major Big-5-league football on 24 December, with the English season paused until Boxing Day. The day's headline fixture is Besiktas against Eskisehirspor in the Turkish Cup fifth round (22:30 PKT), alongside the Casablanca derby between Raja and Wydad in the Botola Pro (23:00 PKT) and a big Egyptian Premier League test for leaders Al Ahly away at Ceramica Cleopatra (23:00 PKT). Five Turkish Cup ties, two Thai top-flight games, two UAE Pro League matches and Indonesia's Borneo vs Arema also fill out the schedule.
 
-
-**Quick answer:** **Previous daily roundups:** [23 December](/articles/todays-biggest-football-matches-23-december-2026/) | [22 December](/articles/todays-biggest-football-matches-22-december-2026/)There is no Premier League or major Big-5-league football on 24 December, with the English season paused until Boxing Day. The day's headline fixture is Besiktas against Eskisehirspor in the Turkish Cup fifth round (22:30 PKT), alongside the Casablanca derby between Raja and Wydad in the Botola Pro (23:00 PKT) and a big Egyptian Premier League test for leaders Al Ahly away at Ceramica Cleopatra (23:00 PKT). Five Turkish Cup ties, two Thai top-flight games, two UAE Pro League matches and Indonesia's Borneo vs Arema also fill out the schedule.
+**Previous daily roundups:** [23 December](/articles/todays-biggest-football-matches-23-december-2026/) | [22 December](/articles/todays-biggest-football-matches-22-december-2026/)
 
 ![Besiktas vs Eskisehirspor, Raja vs Wydad and Ceramica Cleopatra vs Al Ahly: today's biggest matches at a glance](/images/todays-biggest-football-matches-24-december-2026/todays-biggest-matches-24-dec-2026-hero-en.jpg)
 
@@ -37,8 +37,8 @@ With the Premier League taking its traditional Christmas Eve breather, the globa
 | Al Nasr vs Khorfakkan | UAE Pro League | 17:50 |
 | Pattani FC vs Chonburi FC | Thai League | 18:00 |
 | Lamphun Warriors vs Ratchaburi FC | Thai League | 19:00 |
-| Sharjah vs Al Ain | UAE Pro League | 20:35 |
 | Al Ittihad Alexandria vs ZED FC | Egyptian Premier League | 20:00 |
+| Sharjah vs Al Ain | UAE Pro League | 20:35 |
 | Besiktas vs Eskisehirspor | Turkish Cup, Fifth Round | 22:30 |
 | Ceramica Cleopatra vs Al Ahly | Egyptian Premier League | 23:00 |
 | Petrojet vs Modern Sport | Egyptian Premier League | 23:00 |
@@ -62,7 +62,7 @@ Morocco's biggest club rivalry returns as Raja host Wydad at Stade Mohamed V in 
 
 ![Raja Casablanca vs Wydad AC form guide: points this season and derby head-to-head record](/images/todays-biggest-football-matches-24-december-2026/raja-wydad-casablanca-derby-form-guide-en.jpg)
 
-**KickPulse analysis:** Wydad's recent derby dominance and slightly superior points return make them favourites on current form, but Casablanca derbies are rarely decided by league position alone. Raja's tighter defensive record at home this season keeps the tie close on paper.
+**KickPulse analysis:** Wydad's unbeaten run in the last four meetings and slightly better points return give them a narrow edge on paper, but Casablanca derbies are rarely decided by league position alone. Raja have also played one match fewer, which keeps the comparison close.
 
 ## Al Ahly's away test at Ceramica Cleopatra
 
