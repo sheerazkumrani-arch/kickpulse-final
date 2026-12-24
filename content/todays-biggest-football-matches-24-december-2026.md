@@ -5,15 +5,17 @@ date: 2026-12-24
 time: "11:01"
 author: KickPulse Staff
 category: Daily Roundup
+daily_preview: true
+matches: Besiktas vs Eskisehirspor @ 2026-12-24T22:30+05:00 @ Tupras Stadyumu, Istanbul || Raja Casablanca vs Wydad AC @ 2026-12-24T23:00+05:00 @ Stade Mohamed V, Casablanca || Ceramica Cleopatra vs Al Ahly @ 2026-12-24T23:00+05:00 @ Egypt || Borneo FC vs Arema FC @ 2026-12-24T13:30+05:00 @ Segiri Stadium
 tags: [Turkish Cup, Besiktas, Botola Pro, Casablanca derby, Al Ahly, Egyptian Premier League, daily fixtures]
 image: /images/todays-biggest-football-matches-24-december-2026/todays-biggest-matches-24-dec-2026-hero-en.jpg
 lang: en
 translation: null
 ---
 
-# Today's Biggest Football Matches: 24 December 2026
 
-**Quick answer:** There is no Premier League or major Big-5-league football on 24 December, with the English season paused until Boxing Day. The day's headline fixture is Besiktas against Eskisehirspor in the Turkish Cup fifth round (22:30 PKT), alongside the Casablanca derby between Raja and Wydad in the Botola Pro (23:00 PKT) and a big Egyptian Premier League test for leaders Al Ahly away at Ceramica Cleopatra (23:00 PKT). Five Turkish Cup ties, two Thai top-flight games, two UAE Pro League matches and Indonesia's Borneo vs Arema also fill out the schedule.
+
+**Quick answer:** **Previous daily roundups:** [23 December](/articles/todays-biggest-football-matches-23-december-2026/) | [22 December](/articles/todays-biggest-football-matches-22-december-2026/)There is no Premier League or major Big-5-league football on 24 December, with the English season paused until Boxing Day. The day's headline fixture is Besiktas against Eskisehirspor in the Turkish Cup fifth round (22:30 PKT), alongside the Casablanca derby between Raja and Wydad in the Botola Pro (23:00 PKT) and a big Egyptian Premier League test for leaders Al Ahly away at Ceramica Cleopatra (23:00 PKT). Five Turkish Cup ties, two Thai top-flight games, two UAE Pro League matches and Indonesia's Borneo vs Arema also fill out the schedule.
 
 ![Besiktas vs Eskisehirspor, Raja vs Wydad and Ceramica Cleopatra vs Al Ahly: today's biggest matches at a glance](/images/todays-biggest-football-matches-24-december-2026/todays-biggest-matches-24-dec-2026-hero-en.jpg)
 
