@@ -2,7 +2,7 @@
 title: "Today's Biggest Football Matches: 24 December 2026"
 description: "Besiktas face Eskisehirspor in the Turkish Cup, Raja host Wydad in the Casablanca derby, and Al Ahly visit Ceramica Cleopatra - today's key fixtures."
 date: 2026-12-24
-time: "11:01"
+time: "18:45"
 author: KickPulse Staff
 category: Daily Roundup
 daily_preview: true
@@ -13,7 +13,7 @@ lang: en
 translation: null
 ---
 
-**Quick answer:** There is no Premier League or major Big-5-league football on 24 December, with the English season paused until Boxing Day. The day's headline fixture is Besiktas against Eskisehirspor in the Turkish Cup fifth round (22:30 PKT), alongside the Casablanca derby between Raja and Wydad in the Botola Pro (23:00 PKT) and a big Egyptian Premier League test for leaders Al Ahly away at Ceramica Cleopatra (23:00 PKT). Five Turkish Cup ties, two Thai top-flight games, two UAE Pro League matches and Indonesia's Borneo vs Arema also fill out the schedule.
+**Quick answer:** There is no Premier League or major Big-5-league football on 24 December, with the English season paused until Boxing Day. The day's headline fixture is Besiktas against Eskisehirspor in the Turkish Cup fifth round (22:30 PKT), alongside the Casablanca derby between Raja and Wydad in the Botola Pro (23:00 PKT) and a big Egyptian Premier League test for second-placed Al Ahly away at fourth-placed Ceramica Cleopatra (23:00 PKT). Five Turkish Cup ties, two Thai top-flight games, two UAE Pro League matches and Indonesia's Borneo vs Arema also fill out the schedule. None of today's matches had kicked off as of this report.
 
 **Previous daily roundups:** [23 December](/articles/todays-biggest-football-matches-23-december-2026/) | [22 December](/articles/todays-biggest-football-matches-22-december-2026/)
 
@@ -23,8 +23,8 @@ translation: null
 
 - No Premier League or top-five European league fixtures are scheduled today; England's festive programme resumes on Boxing Day, 26 December.
 - Besiktas host Eskisehirspor in the Turkish Cup fifth round at Tupras Stadyumu, kicking off at 22:30 PKT, with four other Turkish Cup ties also on today's card.
-- Raja Casablanca and Wydad AC meet in one of Morocco's best-known derbies, kicking off at 23:00 PKT at Stade Mohamed V.
-- Al Ahly, winners of nine of their last ten league games, travel to Ceramica Cleopatra in the Egyptian Premier League at 23:00 PKT.
+- Raja Casablanca and Wydad AC meet in one of Morocco's best-known derbies at 23:00 PKT at Stade Mohamed V, with Wydad sitting third on 18 points and Raja ninth on 12 points before kickoff.
+- Al Ahly, second in the Egyptian Premier League on 26 points from 11 games, travel to fourth-placed Ceramica Cleopatra (20 points) at 23:00 PKT.
 - Secondary interest comes from the UAE Pro League (Al Nasr vs Khorfakkan, Sharjah vs Al Ain), Thailand's top flight and Indonesia's BRI Super League clash between Borneo FC and Arema FC.
 
 ## The facts: today's schedule
@@ -50,7 +50,7 @@ Four of Turkey's five Turkish Cup fifth-round matches kick off earlier in the da
 
 ## Besiktas vs Eskisehirspor: the standout tie
 
-Besiktas' Turkish Cup fifth-round match against second-tier Eskisehirspor is the most-watched fixture of the day. The two clubs have met 12 times since 2010, with Besiktas winning seven, Eskisehirspor three and two matches drawn. Eskisehirspor arrive unbeaten in this season's competition, having won all three of their Turkish Cup matches so far while scoring seven goals and conceding two. Besiktas, by contrast, have no Turkish Cup results recorded yet this season, making this their first real test in the competition.
+Besiktas' Turkish Cup fifth-round match against second-tier Eskisehirspor is the most-watched fixture of the day. The two clubs have a long cup history, with Besiktas holding the clear head-to-head edge over their recent meetings. Eskisehirspor arrive unbeaten in this season's competition, having won all three of their Turkish Cup matches so far, while Besiktas have no Turkish Cup results recorded yet this season, making this their first real test in the competition.
 
 ![Besiktas vs Eskisehirspor head-to-head record and this season's Turkish Cup form](/images/todays-biggest-football-matches-24-december-2026/besiktas-eskisehirspor-turkish-cup-comparison-en.jpg)
 
@@ -58,25 +58,27 @@ Besiktas' Turkish Cup fifth-round match against second-tier Eskisehirspor is the
 
 ## Raja Casablanca vs Wydad AC: the Casablanca derby
 
-Morocco's biggest club rivalry returns as Raja host Wydad at Stade Mohamed V in Botola Pro Matchweek 11. Wydad go in unbeaten in their last four meetings with Raja (one win, three draws). In the league table so far this season, Wydad have the edge on paper: four wins, three draws and two defeats from nine matches for 15 points, against Raja's three wins, three draws and two losses from eight matches for 12 points.
+Morocco's biggest club rivalry returns as Raja host Wydad at Stade Mohamed V in Botola Pro Matchweek 11. Going into kickoff, Wydad sit third in the table on 18 points from nine matches (five wins, three draws, one defeat), while Raja are ninth on 12 points from eight matches (three wins, three draws, two defeats) - meaning Raja have a game in hand on their rivals.
 
 ![Raja Casablanca vs Wydad AC form guide: points this season and derby head-to-head record](/images/todays-biggest-football-matches-24-december-2026/raja-wydad-casablanca-derby-form-guide-en.jpg)
 
-**KickPulse analysis:** Wydad's unbeaten run in the last four meetings and slightly better points return give them a narrow edge on paper, but Casablanca derbies are rarely decided by league position alone. Raja have also played one match fewer, which keeps the comparison close.
+**KickPulse analysis:** Wydad's superior points return gives them a clear edge on paper, but Casablanca derbies are rarely decided by league position alone, and Raja's game in hand keeps the table gap from telling the whole story.
 
 ## Al Ahly's away test at Ceramica Cleopatra
 
-Egyptian Premier League leaders Al Ahly travel to Ceramica Cleopatra on Matchday 12 looking to continue a run of nine wins from their last ten league matches, with only one defeat in that stretch. It is one of three Egyptian top-flight matches still to be completed on Matchday 12, alongside Al Ittihad Alexandria vs ZED FC and Petrojet vs Modern Sport.
+Egyptian Premier League leaders-in-waiting Al Ahly travel to Ceramica Cleopatra on Matchday 12 sitting second with 26 points from 11 matches (eight wins, two draws, one defeat). Ceramica Cleopatra sit fourth with 20 points from 11 matches (six wins, two draws, three defeats). It is one of the last Egyptian top-flight matches still to be completed on Matchday 12, alongside Al Ittihad Alexandria vs ZED FC and Petrojet vs Modern Sport.
 
-**KickPulse analysis:** Al Ahly's recent form makes them strong favourites, but a trip to Ceramica Cleopatra is still an away fixture against a side fighting for points of its own, and Al Ahly's squad depth will be tested after a heavy December schedule.
+![Al Ahly and Ceramica Cleopatra's Egyptian Premier League standings and season records compared](/images/todays-biggest-football-matches-24-december-2026/al-ahly-ceramica-cleopatra-standings-comparison-en.jpg)
 
-
+**KickPulse analysis:** Al Ahly's league position and shot-creation numbers make them strong favourites, but a trip to a Ceramica Cleopatra side still well inside the top four is a genuine away test, and Al Ahly's squad depth will be examined after a heavy December schedule.
 
 ## Elsewhere today
 
-Indonesia's BRI Super League opens the day's action with Borneo FC Samarinda hosting Arema FC at Segiri Stadium. Borneo sit on 20 points from 14 games and Arema on 18 points from 15, with just two points separating the sides. Arema have also just appointed Mauricio Souza as head coach, with his first match in charge still subject to confirmation.
+Indonesia's BRI Super League opens the day's action with Borneo FC Samarinda hosting Arema FC at Segiri Stadium. Borneo and Arema remain close together in the table, with Arema having just appointed Mauricio Souza as head coach, his first match in charge still subject to confirmation.
 
 In the United Arab Emirates, Al Nasr face Khorfakkan and Sharjah host Al Ain in UAE Pro League Matchweek 12 fixtures. Thailand's top flight also has two matches: Pattani vs Chonburi and Lamphun Warriors vs Ratchaburi.
+
+![Secondary football fixtures today across Indonesia, the UAE and Thailand](/images/todays-biggest-football-matches-24-december-2026/elsewhere-today-secondary-fixtures-24-dec-2026-en.jpg)
 
 ## What's next
 
@@ -90,6 +92,9 @@ No. The Premier League has no fixtures on Christmas Eve this season; its festive
 **What is the biggest match today, 24 December 2026?**
 The Besiktas vs Eskisehirspor Turkish Cup fifth-round tie is the day's highest-profile fixture, alongside the Raja Casablanca vs Wydad AC derby and Al Ahly's league trip to Ceramica Cleopatra.
 
+**What time does Al Ahly vs Ceramica Cleopatra kick off?**
+The match kicks off at 23:00 PKT (20:00 Cairo time) on 24 December 2026, as one of the final games of Egyptian Premier League Matchday 12.
+
 ---
 
-*Source and data cutoff: 24 December 2026. Reporting based on official competition schedules and coverage from dongqiudi.com, aktualita.co, footballtoday.net, afreeque.com and fotmob.com. Kickoff times converted to Pakistan Standard Time (PKT, UTC+5).*
+*Source and data cutoff: 24 December 2026. Reporting based on official competition schedules and coverage from fotmob.com, afreeque.com, ahram.org.eg, 365scores.com and dailysports.net. Kickoff times converted to Pakistan Standard Time (PKT, UTC+5).*
