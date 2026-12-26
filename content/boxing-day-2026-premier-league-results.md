@@ -2,6 +2,7 @@
 title: "Premier League Boxing Day 2026: Villa, Spurs, Brighton and Sunderland All Win"
 description: "Boxing Day in the Premier League: Villa beat Leeds, Spurs ended a winless run past Bournemouth, Brighton thrashed Fulham, and Sunderland won at Everton."
 date: 2026-12-26
+time: "23:45"
 author: Pitchside Notes Editorial
 lang: en
 category: Match Reports
