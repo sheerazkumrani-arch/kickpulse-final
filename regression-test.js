@@ -19,7 +19,11 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
   let rdefs = []; try { rdefs = JSON.parse(fs.readFileSync(path.join(ROOT, "vercel.json"), "utf8")).redirects || []; } catch (e) {}
   try { const sm = fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8"); [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, "")).filter(redirected).forEach((u) => errors.push(`sitemap lists ${u}, which vercel.json redirects.`)); } catch (e) { warn.push("sitemap.xml could not be read."); }
   rdefs.forEach((r) => { const d = r.destination || ""; if (d.startsWith("/") && !/[:$]/.test(d) && !pages[d] && !redirected(d)) errors.push(`redirect ${r.source} points to ${d}, which does not exist.`); });
-  if (pages["/"]) { const nc = (pages["/"].match(/<article class="c[" ]/g) || []).length; stats.homepageCards = nc; if (!nc) errors.push("homepage has no article cards."); }
+  // FIX (Dec 2026): the homepage redesign (v5) replaced <article class="c"> cards with hp-feature/hp-gcard/
+  // hp-newsitem markup (see build.js). The old pattern matched 0 on the real homepage, so this check always
+  // failed after the redesign even on a perfectly good build. It now counts any of the homepage's real article
+  // containers (feature story, grid cards, or the "Latest news" list rows).
+  if (pages["/"]) { const nc = (pages["/"].match(/class="hp-feature"|class="hp-gcard"|class="hp-newsitem"/g) || []).length; stats.homepageCards = nc; if (!nc) errors.push("homepage has no article cards."); }
   // 1c. (V3 Stage 01) every English article ABOUT a player/manager (name in its URL) needs a full hub section whose first card is a dedicated article.
   const P = (opt && opt.primary) || [];
   for (const [h, f] of [["/topics/players/", "players"], ["/topics/managers/", "managers"]]) { const pg = pages[h]; if (!pg || !P.length) continue;
@@ -53,11 +57,15 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
   const orphans = artPages.filter((u) => !(inbound[u] && inbound[u].size)); orphans.forEach((u) => warn.push(`${u}: no other page links to it.`));
   stats.articlePages = artPages.length; stats.orphans = orphans.length;
   const inb = artPages.map((u) => (inbound[u] ? inbound[u].size : 0)).sort((a, b) => a - b); stats.inboundMin = inb[0]; stats.inboundMedian = inb[Math.floor(inb.length / 2)];
-  // 4. homepage: English only, newest first
-  const home = pages["/"] || "", latest = (home.split('class="sh">Latest articles</h2>')[1] || "");
-  const cards = [...latest.matchAll(/<article class="c"([^>]*)>[\s\S]*?<time datetime="([^"]+)"/g)];
-  if (cards.some((m) => /lang="(fr|es|ur)"/.test(m[1]))) errors.push("the homepage 'Latest articles' list shows a translated article.");
-  const ts = cards.map((m) => Date.parse(/T/.test(m[2]) ? m[2] : m[2] + "T00:00:00+05:00")); for (let i = 1; i < ts.length; i++) if (ts[i] > ts[i - 1]) { errors.push("the homepage 'Latest articles' list is not newest first."); break; }
+  // 4. homepage: English only, newest first.
+  // FIX (Dec 2026): the homepage redesign (v5) renamed this section from "Latest articles" (<article class="c">
+  // cards) to "Latest news" (<li class="hp-newsitem"> rows, see hpNewsListItem in build.js). The old selector
+  // below matched nothing on the real homepage, so this check silently passed on an empty list every build.
+  // It now reads the actual "Latest news" sidebar list that exists today.
+  const home = pages["/"] || "", latest = (home.split('class="sh">Latest news</h2>')[1] || "");
+  const cards = [...latest.matchAll(/<li class="hp-newsitem"([^>]*)>[\s\S]*?<time datetime="([^"]+)"/g)];
+  if (cards.some((m) => /lang="(fr|es|ur)"/.test(m[1]))) errors.push("the homepage 'Latest news' list shows a translated article.");
+  const ts = cards.map((m) => Date.parse(/T/.test(m[2]) ? m[2] : m[2] + "T00:00:00+05:00")); for (let i = 1; i < ts.length; i++) if (ts[i] > ts[i - 1]) { errors.push("the homepage 'Latest news' list is not newest first."); break; }
   stats.homepageCards = cards.length;
   // 5. sitemap
   const sm = fs.existsSync(path.join(OUT, "sitemap.xml")) ? fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8") : ""; const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, ""));
