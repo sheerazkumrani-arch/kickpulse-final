@@ -216,7 +216,7 @@ function takeFaq(html) {
 
 // ---------- SEO UPDATE: categories and competitions ----------
 // Category names that mean the same thing are merged, so one topic has one page (not two half-empty pages).
-const CAT_ALIAS = { "mls match preview": "Match previews", "match preview": "Match previews", "preview": "Match previews", "match report": "Match reports", "report": "Match reports" };
+const CAT_ALIAS = { "mls match preview": "Match previews", "match preview": "Match previews", "preview": "Match previews", "match report": "Match reports", "report": "Match reports", "transfer": "Transfer News", "transfers": "Transfer News", "transfer news": "Transfer News" };
 function normCat(c, title, s, lang, f) {
   c = String(c || "").trim();
   if (c && CAT_ALIAS[c.toLowerCase()]) c = CAT_ALIAS[c.toLowerCase()];
@@ -364,7 +364,8 @@ const allArts = fs.readdirSync(dir).filter((f) => f.endsWith(".md") && !f.starts
     if (!image) warn.push(`${f}: daily preview needs an image at least 1200px wide.`);
     const dl = String(meta.description || "").length; if (dl < 110 || dl > 160) warn.push(`${f}: description is ${dl} characters; aim for 110-160.`);
   }
-  return { matches, slug: s, title: meta.title || s, desc: meta.description || "", when, upd: upd && when && upd.ts > when.ts ? upd : null, date: when ? when.day : "", dt: when ? when.out : "", ts: when ? when.ts : 0, lang, canonical: /^\/articles\/[a-z0-9-]+\/$/.test(String(meta.canonical || "").trim()) ? String(meta.canonical).trim() : "", tr: String(meta.translation || meta.translation_of || "").trim(), cat: normCat(meta.category, meta.title || s, s, lang, f), ...(() => { const ents = entityList(meta, s, lang), fc = findComp(meta, s, src, f, lang, ents); return { entities: ents, comp: fc.comp, comps: fc.comps, compSrc: fc.src }; })(), weekly: isWeekly(meta, s), dailyPreview: /^(true|yes|1)$/i.test(String(meta.daily_preview || "").trim()), type: contentType(meta, meta.title || s), prof: Object.fromEntries(Object.entries(meta).filter(([k, v]) => /^(profile|kit)_/.test(k) && String(v).trim())), card: { type: String(meta.card_type || "").toLowerCase().trim(), metrics: String(meta.card_metrics || "").split("|").map((x) => x.split("=").map((y) => y.trim())).filter((x) => x.length === 2 && x[0] && x[1]), source: String(meta.card_source || "").trim(), color: /^#[0-9a-f]{6}$/i.test(String(meta.card_color || "").trim()) ? String(meta.card_color).trim() : "", asof: String(meta.card_asof || "").trim(), status: String(meta.card_status || "").trim(), events: String(meta.card_events || "").split("|").map((x) => x.trim()).filter(Boolean) }, primSubj: listField(meta.primary_subject || meta.primary_subjects || meta.subject || ""), ctype: String(meta.content_type || "").toLowerCase(), season: String(meta.season || "").trim(), seoTitle: meta.seo_title || "", time: !!(when && when.hasTime), image, imageAlt: imageAlt || meta.title || "", author: AUTHOR || meta.author || NAME, html: fq.html, faq: fq.faq, ev: { home: String(meta.home_team || "").trim(), away: String(meta.away_team || "").trim(), venue: String(meta.venue || "").trim(), start: String(meta.kickoff || "").trim() }, toc: body.toc, words, min: Math.max(1, Math.round(words / (lang === "ur" ? 150 : 200))) };
+  const noindex = /^(true|yes|1)$/i.test(String(meta.noindex || "").trim());
+  return { matches, slug: s, title: meta.title || s, desc: meta.description || "", when, upd: upd && when && upd.ts > when.ts ? upd : null, date: when ? when.day : "", dt: when ? when.out : "", ts: when ? when.ts : 0, lang, canonical: /^\/articles\/[a-z0-9-]+\/$/.test(String(meta.canonical || "").trim()) ? String(meta.canonical).trim() : "", noindex, tr: String(meta.translation || meta.translation_of || "").trim(), cat: normCat(meta.category, meta.title || s, s, lang, f), ...(() => { const ents = entityList(meta, s, lang), fc = findComp(meta, s, src, f, lang, ents); return { entities: ents, comp: fc.comp, comps: fc.comps, compSrc: fc.src }; })(), weekly: isWeekly(meta, s), dailyPreview: /^(true|yes|1)$/i.test(String(meta.daily_preview || "").trim()), type: contentType(meta, meta.title || s), prof: Object.fromEntries(Object.entries(meta).filter(([k, v]) => /^(profile|kit)_/.test(k) && String(v).trim())), card: { type: String(meta.card_type || "").toLowerCase().trim(), metrics: String(meta.card_metrics || "").split("|").map((x) => x.split("=").map((y) => y.trim())).filter((x) => x.length === 2 && x[0] && x[1]), source: String(meta.card_source || "").trim(), color: /^#[0-9a-f]{6}$/i.test(String(meta.card_color || "").trim()) ? String(meta.card_color).trim() : "", asof: String(meta.card_asof || "").trim(), status: String(meta.card_status || "").trim(), events: String(meta.card_events || "").split("|").map((x) => x.trim()).filter(Boolean) }, primSubj: listField(meta.primary_subject || meta.primary_subjects || meta.subject || ""), ctype: String(meta.content_type || "").toLowerCase(), season: String(meta.season || "").trim(), seoTitle: meta.seo_title || "", time: !!(when && when.hasTime), image, imageAlt: imageAlt || meta.title || "", author: AUTHOR || meta.author || NAME, html: fq.html, faq: fq.faq, ev: { home: String(meta.home_team || "").trim(), away: String(meta.away_team || "").trim(), venue: String(meta.venue || "").trim(), start: String(meta.kickoff || "").trim() }, toc: body.toc, words, min: Math.max(1, Math.round(words / (lang === "ur" ? 150 : 200))) };
 }).filter(Boolean).sort((a, b) => b.ts - a.ts || a.slug.localeCompare(b.slug)); // newest first by date AND time, everywhere
 // English articles drive the home page, topics, slider and search. Articles with "lang: fr" live on their own French page (/fr/), reached by the "Français" button in the menu.
 // Phase C (SEO 2026-12): two published articles must never share a web address or a declared "slug:" line.
@@ -435,7 +436,7 @@ const DOMESTIC = new Set(["mls", "premier-league", "la-liga", "serie-a", "bundes
 // same articles twice. It is no longer built; vercel.json redirects its address (301) to the competition hub.
 const TYPE_CATS = { "match-previews": "preview", "match-reports": "report", "analysis": "analysis", "guides": "guide" };
 cats.forEach((c) => { const t = TYPE_CATS[c.slug]; if (t) { const set = new Set(c.list); arts.forEach((a) => { if (a.type === t) set.add(a); }); c.list = [...set].sort((x, y) => y.ts - x.ts || x.slug.localeCompare(y.slug)); } c.dupOf = compMap[c.slug] && !t ? `/competition/${c.slug}/` : ""; });
-const NOSITEMAP = new Set([...cats.filter((c) => c.dupOf).map((c) => `/category/${c.slug}/`), ...allArts.filter((a) => a.canonical && a.canonical !== `/articles/${a.slug}/`).map((a) => `/articles/${a.slug}/`)]);
+const NOSITEMAP = new Set([...cats.filter((c) => c.dupOf).map((c) => `/category/${c.slug}/`), ...allArts.filter((a) => a.canonical && a.canonical !== `/articles/${a.slug}/`).map((a) => `/articles/${a.slug}/`), ...allArts.filter((a) => a.noindex).map((a) => `/articles/${a.slug}/`)]);
 const topCats = () => cats.filter((c) => !c.dupOf);
 const catHref = (a) => { const c = catMap[slug(a.cat)]; return c && c.dupOf ? c.dupOf : `/category/${slug(a.cat)}/`; };
 // Same day, no time: the order on the page may be wrong. Ask for a "time:" line.
@@ -549,7 +550,7 @@ const NAV_ORDER = ["mls", "premier-league", "la-liga", "serie-a", "bundesliga", 
 const navSort = (l) => l.slice().sort((a, b) => ((NAV_ORDER.indexOf(a.slug) + 1) || 99) - ((NAV_ORDER.indexOf(b.slug) + 1) || 99));
 const head = (ctx) => { const L = navSort(comps.filter((c) => DOMESTIC.has(c.slug))).map((c) => [`/competition/${c.slug}/`, c.name]), C = navSort(comps.filter((c) => !DOMESTIC.has(c.slug))).map((c) => [`/competition/${c.slug}/`, c.name === "International friendlies" ? "International football" : c.name]);
   const liveItems = [[KP + "/", "KickPulse Live"], [KP + KP_GENERAL, "Football matches today"], ...["champions-league", "premier-league", "la-liga", "mls", "nations-league"].map((k) => [KP + KP_COMP[k].live, KP_COMP[k].name])];
-  return `<header class="top"><div class="w top-in"><a class="logo" href="/" aria-label="${NAME} home"><span class="brand-stack"><span>Pitchside<b>Notes</b></span><small>by KickPulse</small></span></a><nav class="nav" id="nav" aria-label="Main"><a class="nv-home" href="/">Home</a><a href="/articles/">Articles</a>${navGroup("Leagues", L)}${navGroup("Competitions", C)}<a href="/topics/players/">Players</a><a href="/topics/managers/">Managers</a><a href="/teams/">Teams</a><a href="/category/analysis/">Analysis</a><a href="/category/match-reports/">Match reports</a>${weeklyArts.length ? '<a class="weekly-nav" href="/weekly-football/">Weekly Roundup</a>' : ""}${navGroup("Live scores", liveItems)}<a href="/about/">About</a></nav><div class="tools">${langDrop(ctx)}<a class="srch" href="/articles/#q" aria-label="Search articles">${SEARCH}</a><button class="burger" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">${BURGER}</button></div></div></header><script>(function(){var links=document.querySelectorAll(".nav a");links.forEach(function(a){if(a.origin===location.origin&&a.pathname===location.pathname){a.setAttribute("aria-current","page");var d=a.closest("details");if(d)d.classList.add("current-section")}});var b=document.querySelector(".burger"),t=document.querySelector(".top");if(b)b.onclick=function(){var o=t.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu")};var ds=[].slice.call(document.querySelectorAll(".topicnav,.langbox"));ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)ds.forEach(function(o){if(o!==d)o.removeAttribute("open")})})});document.addEventListener("click",function(e){ds.forEach(function(d){if(d.open&&!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")ds.forEach(function(d){if(d.open){d.removeAttribute("open");var s=d.querySelector("summary");if(s)s.focus()}})})})()</script>`; };
+  return `<header class="top"><div class="w top-in"><a class="logo" href="/" aria-label="${NAME} home"><span class="brand-stack"><span>Pitchside<b>Notes</b></span><small>by KickPulse</small></span></a><nav class="nav" id="nav" aria-label="Main"><a class="nv-home" href="/">Home</a><a href="/articles/">Articles</a>${navGroup("Leagues", L)}${navGroup("Competitions", C)}<a href="/topics/players/">Players</a><a href="/topics/managers/">Managers</a><a href="/teams/">Teams</a><a href="/category/analysis/">Analysis</a><a href="/category/match-reports/">Match reports</a>${catMap["transfer-news"] ? '<a href="/category/transfer-news/">Transfers</a>' : ""}${weeklyArts.length ? '<a class="weekly-nav" href="/weekly-football/">Weekly Roundup</a>' : ""}${navGroup("Live scores", liveItems)}<a href="/about/">About</a></nav><div class="tools">${langDrop(ctx)}<a class="srch" href="/articles/#q" aria-label="Search articles">${SEARCH}</a><button class="burger" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">${BURGER}</button></div></div></header><script>(function(){var links=document.querySelectorAll(".nav a");links.forEach(function(a){if(a.origin===location.origin&&a.pathname===location.pathname){a.setAttribute("aria-current","page");var d=a.closest("details");if(d)d.classList.add("current-section")}});var b=document.querySelector(".burger"),t=document.querySelector(".top");if(b)b.onclick=function(){var o=t.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu")};var ds=[].slice.call(document.querySelectorAll(".topicnav,.langbox"));ds.forEach(function(d){d.addEventListener("toggle",function(){if(d.open)ds.forEach(function(o){if(o!==d)o.removeAttribute("open")})})});document.addEventListener("click",function(e){ds.forEach(function(d){if(d.open&&!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")ds.forEach(function(d){if(d.open){d.removeAttribute("open");var s=d.querySelector("summary");if(s)s.focus()}})})})()</script>`; };
 const foot = () => `<footer><div class="w"><p>${NAME} is an independent football site. It is not affiliated with Major League Soccer, UEFA, FIFA, any club or any broadcaster. Predictions are opinions for entertainment, not betting advice.</p><p>${footLinks().map((l) => `<a href="${l[0]}">${esc(l[1])}</a>`).join(" ")}</p>${comps.length ? `<p class="kpfoot"><b>Competitions:</b> ${comps.map((c) => `<a href="/competition/${c.slug}/">${esc(c.name)}</a>`).join(" ")}</p>` : ""}<p class="kpfoot"><b>Topics:</b> <a href="/topics/players/">Players</a> <a href="/topics/managers/">Managers</a> ${topCats().filter(c => !["players", "managers"].includes(c.slug)).map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join(" ")} <a href="/articles/">All articles</a></p><p class="kpfoot"><b>Other languages:</b> <a href="/fr/" lang="fr">Français</a> <a href="/es/" lang="es">Español</a> <a href="/ur/" lang="ur" dir="rtl">اردو</a></p><p class="kpfoot"><b>Live scores on KickPulse:</b> ${kpLinks()}</p></div></footer>`;
 // SEO UPDATE: footer links to the trust pages. A link only appears when the page really exists.
 const footLinks = () => [...(weeklyArts.length ? [["/weekly-football/", "Weekly Football Roundup"]] : []), ["/about/", "About"], ["/contact/", "Contact"], ["/editorial-policy/", "Editorial policy"], ["/corrections/", "Corrections"], ["/privacy-policy/", "Privacy policy"], [AUTHOR_URL, AUTHOR_NAME], ["/archive/", "Archive"]].filter((l) => ["/about/", "/privacy-policy/", AUTHOR_URL, "/archive/", "/weekly-football/"].includes(l[0]) || (pageAt(l[0]) && pageAt(l[0]).footer));
@@ -656,24 +657,49 @@ let HA = null;
 // ---------- Homepage redesign v5 (Dec 2026): featured story + related links, and new card renderers ----------
 // Homepage-only. Does not touch article pages, categories, hubs, sitemap or any other output.
 const HP_TYPE_LABEL = { preview: "Preview", report: "Match report", analysis: "Analysis", guide: "Guide", news: "News" };
-// Related links for the featured story: real relationships only (shared competition, team, manager or player),
-// never a random pick. Highest-scoring, most recent articles win; an article with no shared entity never appears.
+// Related links for the featured story: ALWAYS automatic, ALWAYS up to date with whatever is newest at build time.
+// Slot 1: the latest Weekly Football Roundup edition (weeklyArts[0], already sorted newest-first).
+// Slot 2: the latest match report or match timeline (type "report", or a slug/category match for "timeline").
+// Slot 3: one other strong recent article about any coach/manager (a.primary.managers.length, i.e. a dedicated
+//         manager profile/analysis piece) -- the newest one that is not already used in slot 1 or 2.
+// Every slot is picked fresh from `arts` on every build, so as soon as a newer roundup, report or coach piece is
+// published it automatically takes that slot on the next build -- nothing here is hardcoded to one article.
+// Never repeats the featured article itself, and never lists the same article twice across the three slots.
+// If a slot's preferred type has no candidate, it is backfilled with the next-best, most relevant recent article
+// (old hpRelated scoring: shared competition/team/manager/player) so the box still shows 3 real, related links.
 function hpRelated(a, n) {
+  const used = new Set([a.slug]);
+  const take = (x) => { if (!x || used.has(x.slug)) return null; used.add(x.slug); return x; };
+  const isTimelineOrReport = (x) => x.type === "report" || /timeline/i.test(x.slug + " " + x.cat);
+  const isCoachPiece = (x) => (x.primary.managers || []).length > 0;
+
+  const slots = [];
+  slots.push(take(weeklyArts.find((x) => x.slug !== a.slug)));
+  slots.push(take(arts.find((x) => x !== a && isTimelineOrReport(x))));
+  slots.push(take(arts.find((x) => x !== a && isCoachPiece(x))));
+
+  // Fill any empty slot (missing type, or it collided with an earlier slot) with the next-best related article.
   const score = (x) => { let sc = 0;
     if (a.comp && x.comp === a.comp) sc += 2;
     if (a.entities.teams.some((t) => x.entities.teams.includes(t))) sc += 3;
     if (a.entities.managers.some((t) => x.entities.managers.includes(t))) sc += 3;
     if (a.entities.players.some((t) => x.entities.players.includes(t))) sc += 1;
     return sc; };
-  return arts.filter((x) => x.slug !== a.slug).map((x) => [x, score(x)]).filter(([, sc]) => sc > 0)
-    .sort((p, q) => q[1] - p[1] || q[0].ts - p[0].ts).slice(0, n).map(([x]) => x);
+  const backfillPool = arts.filter((x) => x.slug !== a.slug && !used.has(x.slug))
+    .map((x) => [x, score(x)]).sort((p, q) => q[1] - p[1] || q[0].ts - p[0].ts).map(([x]) => x);
+  for (let k = 0; k < slots.length; k++) {
+    if (slots[k]) continue;
+    const next = backfillPool.find((x) => !used.has(x.slug));
+    if (next) { used.add(next.slug); slots[k] = next; }
+  }
+  return slots.filter(Boolean).slice(0, n);
 }
 // Mustard title band + its own navigation row (existing destinations only; same targets as the main site nav).
 const hpNav = () => {
   const L = navSort(comps.filter((c) => DOMESTIC.has(c.slug))).map((c) => [`/competition/${c.slug}/`, c.name]);
   const C = navSort(comps.filter((c) => !DOMESTIC.has(c.slug))).map((c) => [`/competition/${c.slug}/`, c.name === "International friendlies" ? "International football" : c.name]);
   const liveItems = [[KP + "/", "KickPulse Live"], [KP + KP_GENERAL, "Football matches today"], ...["champions-league", "premier-league", "la-liga", "mls", "nations-league"].map((k) => [KP + KP_COMP[k].live, KP_COMP[k].name])];
-  return `<nav class="hp-nav" aria-label="Pitchside Notes sections"><a href="/" class="on" aria-current="page">Home</a><a href="/articles/">Articles</a>${navGroup("Leagues", L)}${navGroup("Competitions", C)}<a href="/topics/players/">Players</a><a href="/topics/managers/">Managers</a><a href="/category/analysis/">Analysis</a><a href="/category/match-reports/">Match reports</a>${weeklyArts.length ? '<a href="/weekly-football/">Weekly Roundup</a>' : ""}${navGroup("Live scores", liveItems)}<a href="/about/" class="hp-about">About</a></nav>`;
+  return `<nav class="hp-nav" aria-label="Pitchside Notes sections"><a href="/" class="on" aria-current="page">Home</a><a href="/articles/">Articles</a>${navGroup("Leagues", L)}${navGroup("Competitions", C)}<a href="/topics/players/">Players</a><a href="/topics/managers/">Managers</a><a href="/category/analysis/">Analysis</a><a href="/category/match-reports/">Match reports</a>${catMap["transfer-news"] ? '<a href="/category/transfer-news/">Transfers</a>' : ""}${weeklyArts.length ? '<a href="/weekly-football/">Weekly Roundup</a>' : ""}${navGroup("Live scores", liveItems)}<a href="/about/" class="hp-about">About</a></nav>`;
 };
 // Emerald context strip. Existing, already-checked URLs only (same KP_COMP entries used elsewhere in this file).
 const hpCtx = () => { const c = KP_COMP["premier-league"];
@@ -705,7 +731,10 @@ const hpShorts = () => { if (!SHORTS.length) return "";
 const fixturePanel = () => `<section class="kp-fixtures" aria-label="Scores and fixtures"><div><h2>Football fixtures</h2><p>Today's and upcoming games</p></div><div class="kp-fixture-links"><a href="${KP}${KP_GENERAL}">Today’s matches</a><a href="${KP}${KP_COMP["premier-league"].schedule}">Premier League</a><a href="${KP}${KP_COMP["la-liga"].schedule}">La Liga</a><a href="${KP}${KP_COMP.mls.schedule}">MLS</a><a href="${KP}/">All live scores</a></div></section>`;
 const homeAlloc = () => {
   const feat = arts.find(a=>a!==weeklyArts[0]) || arts[0];
-  const rel = feat ? hpRelated(feat, 4).filter(a=>a!==weeklyArts[0]).slice(0,3) : [];
+  // hpRelated already guarantees the weekly roundup / report-or-timeline / coach-piece slots and de-dupes
+  // against the featured article itself, so its 3 results are used as-is (the old filter here used to strip
+  // out the weekly roundup, which is now one of the three required slots -- that filter is removed).
+  const rel = feat ? hpRelated(feat, 3) : [];
   const used = new Set([feat && feat.slug, ...rel.map((r) => r.slug)].filter(Boolean));
   const take = (n) => { const out = []; for (const a of arts) { if (out.length >= n) break; if (used.has(a.slug)) continue; out.push(a); used.add(a.slug); } return out; };
   const news = take(7);
@@ -736,13 +765,17 @@ const dailyList = allArts.filter((a) => a.dailyPreview && a.when && a.lang === "
 if (dailyList.length) write("todays-matches", page({ title: `Today's Biggest Football Matches: Daily Preview | ${NAME}`, desc: "Today's biggest football matches with kick-off times in Pakistan time, team news and why each game is worth watching. Updated with each daily preview.", url: "/todays-matches/", ld: collLd("Today's Biggest Matches", "/todays-matches/", dailyList.slice(0, 30)), body: pagehead("Today's Biggest Football Matches", `Latest edition: ${fmtWhen(dailyList[0].when, "en")}. Key fixtures, kick-off times and why they matter.`) + `<div class="w editorial-inner"><div class="cards">${dailyList.map(card).join("")}</div></div>` }));
 write("articles", page({ title: `All articles | ${NAME}`, desc: "Every football preview, match report and analysis piece published on " + NAME + ", newest first: MLS, Premier League, Nations League and more.", url: "/articles/", ld: collLd("All articles", "/articles/", arts), body: listPage("All articles", arts, `<input id="q" class="sbox" type="search" placeholder="Search articles" aria-label="Search articles"><script>var q=document.getElementById("q"),cs=[].slice.call(document.querySelectorAll(".c"));q.addEventListener("input",function(){var v=q.value.toLowerCase();cs.forEach(function(c){c.style.display=c.getAttribute("data-t").indexOf(v)>-1?"":"none"})});if(location.hash==="#search")q.focus()</script>`) }));
 const cut = (s, n) => { s = String(s); if (s.length <= n) return s; const t = s.slice(0, n - 1); return t.slice(0, Math.max(t.lastIndexOf(" "), n - 20)).replace(/[\s,;:–-]+$/, "") + "…"; };
-const CAT_H1 = { "match-previews": "Football match previews", "match-reports": "Football match reports", "analysis": "Football analysis", "guides": "Football guides: schedules, formats and draws" };
-const CAT_SUB = { "match-previews": "Previews with team news, predicted lineups, form and kick-off times, newest first.", "match-reports": "Reports with the final score, goals, key moments and what the result means, newest first.", "analysis": "Editorial analysis of clubs, tactics, title races and turning points, newest first. Individual profiles are in Players and Managers.", "guides": "Schedules, formats, draws and how-to guides, newest first." };
+const CAT_H1 = { "match-previews": "Football match previews", "match-reports": "Football match reports", "analysis": "Football analysis", "guides": "Football guides: schedules, formats and draws", "transfer-news": "Football transfer news" };
+const CAT_SUB = { "match-previews": "Previews with team news, predicted lineups, form and kick-off times, newest first.", "match-reports": "Reports with the final score, goals, key moments and what the result means, newest first.", "analysis": "Editorial analysis of clubs, tactics, title races and turning points, newest first. Individual profiles are in Players and Managers.", "guides": "Schedules, formats, draws and how-to guides, newest first.", "transfer-news": "Confirmed transfers, reported moves and contract news, newest first." };
+// Short original intro paragraph(s) for a named category hub (currently only Transfer News). Kept separate from
+// CAT_SUB (the one-line subheading) so the hub has real original text, not just a repeated subheading.
+const CAT_INTRO = { "transfer-news": "Our transfer hub tracks confirmed moves, official announcements and reliably reported transfer stories across the leagues we cover. Every article here is dated and sourced, and separates what a club has confirmed from what is still being reported elsewhere -- we do not publish speculation as fact." };
 // A category that duplicates a competition hub is NOT built: vercel.json sends its old address to the hub with a 301 redirect
 // (approved 9 December 2026: /category/champions-league/, /category/mls/, /category/la-liga/, /category/copa-del-rey/).
 // If you start a NEW category with the same name as a competition, add the same kind of redirect to vercel.json.
 for (const c of cats) if (!c.dupOf) write("category/" + c.slug, page({ title: c.slug === "guides" ? `Football Guides | ${NAME}` : `${CAT_H1[c.slug] || c.name} | ${NAME}`, desc: cut(`${CAT_H1[c.slug] || c.name} on ${NAME}: ${c.list.length} ${c.list.length === 1 ? "article" : "articles"}. Latest: ${c.list.slice(0, 2).map((a) => a.title).join("; ")}`, 155), url: `/category/${c.slug}/`, canonical: c.dupOf || "", ld: collLd(c.name, `/category/${c.slug}/`, c.slug === "analysis" ? c.list.filter(a=>primaryLane(a)==="analysis") : c.list),
-  body: pagehead(CAT_H1[c.slug] || c.name, CAT_SUB[c.slug] || "") + `<div class="w">${c.dupOf ? `<p class="topic-links">The complete ${esc(c.name)} coverage, with fixtures and tables, is on the <a href="${c.dupOf}">${esc(c.name)} hub</a>.</p>` : ""}<div class="cards">${(c.slug === "analysis" ? c.list.filter(a=>primaryLane(a)==="analysis") : c.list).map(card).join("")}</div></div>` }));
+  // CAT_INTRO adds a short original paragraph for a named hub (currently Transfer News); other categories are unaffected (CAT_INTRO[c.slug] is undefined for them).
+  body: pagehead(CAT_H1[c.slug] || c.name, CAT_SUB[c.slug] || "") + `<div class="w">${c.dupOf ? `<p class="topic-links">The complete ${esc(c.name)} coverage, with fixtures and tables, is on the <a href="${c.dupOf}">${esc(c.name)} hub</a>.</p>` : ""}${CAT_INTRO[c.slug] ? `<div class="body hub-intro"><p>${esc(CAT_INTRO[c.slug])}</p></div>` : ""}<div class="cards">${(c.slug === "analysis" ? c.list.filter(a=>primaryLane(a)==="analysis") : c.list).map(card).join("")}</div></div>` }));
 // SEO UPDATE: competition pages (/competition/mls/, /competition/premier-league/ ...): plain links to every article of that competition.
 // SEO UPDATE 3: optional intro text for competition pages. Put plain text in competition-intros/<slug>.md (blank line = new paragraph).
 const compIntro = (slug) => { const f = path.join(__dirname, "competition-intros", slug + ".md"); if (!fs.existsSync(f)) return ""; return `<div class="body hub-intro">${fs.readFileSync(f, "utf8").split(/\r?\n\s*\r?\n/).map((p) => p.trim()).filter(Boolean).map((p) => `<p>${inl(p)}</p>`).join("")}</div>`; };
@@ -844,8 +877,12 @@ const shared = (a, x, k) => a.entities[k].filter((v) => x.entities[k].includes(v
 // Related articles: shared players/managers count most, then shared clubs, then the same competition, same content type, a few
 // shared words in the address, and closeness in time. An article must share at least a competition, a club or a person to be shown.
 const relScore = (a, x) => { const p = shared(a, x, "players") + shared(a, x, "managers"), t = shared(a, x, "teams"), c = a.comp && x.comp === a.comp ? 1 : a.comps.some((y) => x.comps.includes(y)) ? 0.6 : 0;
-  if (!p && !t && !c) return 0; const kw = (y) => new Set(y.slug.split("-").filter((w) => w.length > 3 && !RSTOP.has(w))), mine = kw(a), words = Math.min(3, [...kw(x)].filter((w) => mine.has(w)).length);
-  const days = Math.abs(a.ts - x.ts) / 864e5; return 40 * p + 25 * Math.min(t, 3) + 20 * c + (x.type === a.type ? 4 : 0) + (a.type === "preview" && x.type === "report" ? 6 : 0) + 3 * words + Math.max(0, 8 - days / 4); };
+  // Transfer News boost: two transfer articles should be able to relate to each other even with no shared
+  // competition/team/player tag (a transfer story is often about a move BETWEEN two clubs/competitions, so a
+  // shared-entity match is not reliable). This never changes scoring for any other category.
+  const sameCat = a.cat === "Transfer News" && x.cat === "Transfer News";
+  if (!p && !t && !c && !sameCat) return 0; const kw = (y) => new Set(y.slug.split("-").filter((w) => w.length > 3 && !RSTOP.has(w))), mine = kw(a), words = Math.min(3, [...kw(x)].filter((w) => mine.has(w)).length);
+  const days = Math.abs(a.ts - x.ts) / 864e5; return 40 * p + 25 * Math.min(t, 3) + 20 * c + (sameCat ? 22 : 0) + (x.type === a.type ? 4 : 0) + (a.type === "preview" && x.type === "report" ? 6 : 0) + 3 * words + Math.max(0, 8 - days / 4); };
 for (const a of allArts) {
   const pool = poolOf(a.lang), L = T(a.lang), X = XL[a.lang] || XL.en, url = `/articles/${a.slug}/`;
   const linked = new Set([...a.html.matchAll(/href="(?:https:\/\/kickpulse-final\.vercel\.app)?\/articles\/([^"/#?]+)\/?(?:[?#][^"]*)?"/g)].map(m => m[1]));
@@ -862,7 +899,7 @@ for (const a of allArts) {
   const cta = `<b>${X.live}</b><p>${X.liveP}</p><p class="kpmore">${k.slice(0,1).map((l) => `<a href="${KP}${l[0]}" rel="noopener" lang="en"${dirA(l)}>${esc(l[1])}</a>`).join("")}</p>`;
   // Contextual links under the article: the competition hub, and the player/manager sections this article belongs to.
   const people = ["players", "managers"].flatMap((f) => a.entities[f].filter((n) => entCount(f, n) >= 1).map((n) => [f, n]));
-  const topicLinks = [teamLinks(a), hub ? `<a href="/competition/${hub.slug}/">${esc(X.allComp(hub.name))}</a>` : "", ...people.filter(([f,n]) => a.primary[f].includes(n)).slice(0, 1).map(([f, n]) => `<a href="/topics/${f}/#${fold(n)}">${esc(X.about)} ${esc(n)}</a>`)].filter(Boolean).join("");
+  const topicLinks = [teamLinks(a), hub ? `<a href="/competition/${hub.slug}/">${esc(X.allComp(hub.name))}</a>` : "", (a.cat === "Transfer News" && a.lang === "en") ? `<a href="/category/transfer-news/">All transfer news</a>` : "", ...people.filter(([f,n]) => a.primary[f].includes(n)).slice(0, 1).map(([f, n]) => `<a href="/topics/${f}/#${fold(n)}">${esc(X.about)} ${esc(n)}</a>`)].filter(Boolean).join("");
   const moreComp = [];
   const moreHtml = moreComp.length ? `<section class="sec morecomp"><h2 class="sh">${esc(X.moreComp(hub.name))}</h2><ul class="also">${moreComp.map((x) => `<li><a href="/articles/${x.slug}/">${esc(x.title)}</a> <small>${esc(TYPE_LABEL[x.type] || "")} · ${esc(fmtWhen(x.when, "en"))}</small></li>`).join("")}</ul><p><a href="/competition/${hub.slug}/">${esc(X.allComp(hub.name))} &rarr;</a></p></section>` : "";
   const body = lay(`<article class="post panel">${bc}${kick(a)}<h1>${esc(a.title)}</h1>${a.desc ? `<p class="dek">${esc(a.desc)}</p>` : ""}${byline(a)}${sw}${a.image ? `<figure class="cover"><img src="${esc(a.image)}" alt="${esc(a.imageAlt)}" fetchpriority="high"${dims(a.image, ' width="1600" height="900"')}></figure>` : ""}${toc}${""}<div class="body">${fixtureTable(a)}${a.html}</div>${weeklyArts.includes(a) ? `<p class="topic-links kpmore"><a href="/weekly-football/">All weekly football roundups</a>${weeklyArts.filter(x => x !== a).slice(0,2).map(x => `<a href="/articles/${x.slug}/">${esc(x.title)}</a>`).join("")}</p>` : ""}${topicLinks ? `<p class="topic-links kpmore">${topicLinks}</p>` : ""}<aside class="cta">${cta}</aside>${articleShorts(a)}${shareHtml(a)}<p class="back"><a href="${L.backUrl}">${RTL[a.lang] ? "&rarr;" : "&larr;"} ${L.back}</a></p></article>${rel.length ? `<section class="sec"><h2 class="sh">${L.more}</h2><div class="cards">${rel.map(card).join("")}</div></section>` : ""}${moreHtml}`, { ex: a.slug });
@@ -880,7 +917,7 @@ for (const a of allArts) {
   if (a.ev.home && a.ev.away && a.ev.start) { const ks = new Date(a.ev.start); if (isNaN(ks)) warn.push(`${a.slug}: "kickoff:" must look like 2026-11-22T05:30+05:00, so no match schema was added.`); else graph.push({ "@type": "SportsEvent", "@id": SITE + url + "#match", name: `${a.ev.home} vs ${a.ev.away}`, startDate: a.ev.start, sport: "Soccer", eventStatus: "https://schema.org/EventScheduled", homeTeam: { "@type": "SportsTeam", name: a.ev.home }, awayTeam: { "@type": "SportsTeam", name: a.ev.away }, competitor: [{ "@type": "SportsTeam", name: a.ev.home }, { "@type": "SportsTeam", name: a.ev.away }], ...(a.ev.venue ? { location: { "@type": "Place", name: a.ev.venue } } : {}), ...(a.desc ? { description: a.desc } : {}), ...(imgs.length ? { image: imgs } : {}) }); }
   else if (a.ev.home || a.ev.away || a.ev.start) warn.push(`${a.slug}: for match schema add all three lines: home_team:, away_team: and kickoff:.`);
   if (a.faq.length) graph.push({ "@type": "FAQPage", mainEntity: a.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) });
-  write("articles/" + a.slug, page({ lang: a.lang, alts: a.alts.map((b) => ({ lang: b.lang, url: `/articles/${b.slug}/` })), title: pageTitle(a), desc: a.desc, url, canonical: a.canonical || "", image: a.image, imageAlt: a.image ? a.imageAlt : "", type: "article", art: a.when ? { pub: a.when.iso, mod: (a.upd || a.when).iso, author: a.author, section: a.cat } : null, body,
+  write("articles/" + a.slug, page({ lang: a.lang, alts: a.alts.map((b) => ({ lang: b.lang, url: `/articles/${b.slug}/` })), title: pageTitle(a), desc: a.desc, url, canonical: a.canonical || "", noindex: a.noindex, image: a.image, imageAlt: a.image ? a.imageAlt : "", type: "article", art: a.when ? { pub: a.when.iso, mod: (a.upd || a.when).iso, author: a.author, section: a.cat } : null, body,
     ld: { "@context": "https://schema.org", "@graph": graph } }));
 }
 // About, privacy
@@ -923,7 +960,13 @@ const urls = walk(OUT).map((f) => "/" + path.relative(OUT, path.dirname(f)).spli
 const smAlt = (u) => { const l = (ALTS[u] || []).filter((x) => !isRedirected(x.url)); if (l.length < 2) return ""; const en = l.find((x) => x.lang === "en") || l[0]; return l.map((x) => `<xhtml:link rel="alternate" hreflang="${x.lang}" href="${SITE}${x.url}"/>`).join("") + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${en.url}"/>`; };
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc>${LASTMOD[u] ? `<lastmod>${LASTMOD[u]}</lastmod>` : ""}${smAlt(u)}</url>`).join("\n")}\n</urlset>\n`);
 if (!fs.existsSync(path.join(STATIC, "og-default.jpg"))) warn.push("static/og-default.jpg is missing: pages without their own picture have no share image.");
-if (!fs.existsSync(path.join(OUT, "robots.txt"))) fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// robots.txt must point to the sitemap, whether it is the generated default or a custom static/robots.txt the
+// site owner supplied. If a custom file exists but has no "Sitemap:" line (any case) for this sitemap, the line
+// is appended rather than silently leaving the file incomplete -- "robots.txt must point to the sitemap" is a
+// hard requirement, not something that can be skipped just because a custom file happens to already exist.
+{ const robotsPath = path.join(OUT, "robots.txt"), sitemapUrl = `${SITE}/sitemap.xml`;
+  if (!fs.existsSync(robotsPath)) fs.writeFileSync(robotsPath, `User-agent: *\nAllow: /\n\nSitemap: ${sitemapUrl}\n`);
+  else { const cur = fs.readFileSync(robotsPath, "utf8"); if (!new RegExp("^Sitemap:\\s*" + esc_re(sitemapUrl) + "\\s*$", "im").test(cur)) fs.writeFileSync(robotsPath, cur.replace(/\s*$/, "") + `\n\nSitemap: ${sitemapUrl}\n`); } }
 // SEO UPDATE 3 (Phase 3, P1): rss.xml / feed.xml, built from the SAME English article list and dates already used for sitemap.xml above
 // (the "arts" array, newest first). No separate data source, so the feed can never drift from the sitemap or invent a date.
 { const rfc822 = (w) => w ? new Date(w.ts).toUTCString() : "";
@@ -931,6 +974,63 @@ if (!fs.existsSync(path.join(OUT, "robots.txt"))) fs.writeFileSync(path.join(OUT
   const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(NAME)}</title><link>${SITE}/</link><atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml"/><description>${esc("Football match previews, match reports and analysis from " + NAME + ".")}</description><language>en-gb</language>${feedItems[0] ? `<lastBuildDate>${rfc822(feedItems[0].upd || feedItems[0].when)}</lastBuildDate>` : ""}\n${feedItems.map((a) => `<item><title>${esc(a.title)}</title><link>${SITE}/articles/${a.slug}/</link><guid isPermaLink="true">${SITE}/articles/${a.slug}/</guid>${a.when ? `<pubDate>${rfc822(a.when)}</pubDate>` : ""}<description>${esc(a.desc || "")}</description></item>`).join("\n")}\n</channel></rss>\n`;
   fs.writeFileSync(path.join(OUT, "rss.xml"), rss);
   fs.writeFileSync(path.join(OUT, "feed.xml"), rss); // same content under both common names; feed readers may probe either
+}
+
+// ---------- DISCOVERY GATE (Dec 2026): every published, indexable English article must be genuinely
+// discoverable, not just technically buildable. Checked here, against the REAL generated dist/ output and the
+// REAL sitemap.xml/robots.txt just written above -- not re-derived from article metadata, so this cannot pass
+// while the actual output is wrong. Runs for every build; failures are collected with the exact article slug(s)
+// named, then reported as hard build-stopping errors further down (independent of SEO_STRICT: a page Google
+// cannot discover is not a "warning", so this gate cannot be silenced by that flag).
+const discoveryErrors = [];
+{
+  const liveArts = arts.filter((a) => !isRedirected(`/articles/${a.slug}/`) && !a.noindex);
+  const smText = fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8");
+  const smLocs = new Set([...smText.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, "")));
+  const robotsText = fs.readFileSync(path.join(OUT, "robots.txt"), "utf8");
+  if (!new RegExp("^Sitemap:\\s*" + esc_re(SITE + "/sitemap.xml") + "\\s*$", "im").test(robotsText)) discoveryErrors.push("robots.txt does not point to " + SITE + "/sitemap.xml.");
+  const rssText = fs.existsSync(path.join(OUT, "rss.xml")) ? fs.readFileSync(path.join(OUT, "rss.xml"), "utf8") : "";
+
+  // Read the real generated homepage and category pages once, so "appears in the latest list / category page"
+  // is checked against actual written HTML, the same way regression-test.js checks the rest of the site.
+  const homeHtml = fs.existsSync(path.join(OUT, "index.html")) ? fs.readFileSync(path.join(OUT, "index.html"), "utf8") : "";
+  const catHtmlCache = {};
+  const catHtml = (slugName) => { if (catHtmlCache[slugName] !== undefined) return catHtmlCache[slugName]; const f = path.join(OUT, "category", slugName, "index.html"); return (catHtmlCache[slugName] = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""); };
+  const compHtmlCache = {};
+  const compHtml = (slugName) => { if (compHtmlCache[slugName] !== undefined) return compHtmlCache[slugName]; const f = path.join(OUT, "competition", slugName, "index.html"); return (compHtmlCache[slugName] = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""); };
+  const artHtmlCache = {};
+  const artHtml = (s) => { if (artHtmlCache[s] !== undefined) return artHtmlCache[s]; const f = path.join(OUT, "articles", s, "index.html"); return (artHtmlCache[s] = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : ""); };
+  const linksTo = (html, targetSlug) => html.includes(`/articles/${targetSlug}/`);
+
+  for (const a of liveArts) {
+    const url = `/articles/${a.slug}/`, problems = [];
+
+    // 1) SITEMAP: must be present with the exact canonical URL used by the page itself.
+    if (!smLocs.has(url)) problems.push("missing from sitemap.xml");
+
+    // 2) NOT ORPHANED, part A: homepage latest-news list OR its category page (static HTML link), whichever the
+    //    build actually used to surface it -- a brand-new article is on the homepage "Latest news" list for a
+    //    while, then ages off it onto its category page; either counts as "appears in the latest list".
+    const onHome = linksTo(homeHtml, a.slug);
+    const onCat = linksTo(catHtml(slug(a.cat)), a.slug) || (hubOf(a.comp) && linksTo(compHtml(hubOf(a.comp).slug), a.slug));
+    if (!onHome && !onCat) problems.push(`not linked from the homepage latest list or its category/competition page (/category/${slug(a.cat)}/)`);
+
+    // 2) NOT ORPHANED, part B: at least 2 DIFFERENT existing articles link to it (checked on the real rendered
+    //    article pages, not just the homepage/category grids -- a genuine content link from other stories).
+    const inboundFrom = liveArts.filter((x) => x.slug !== a.slug && linksTo(artHtml(x.slug), a.slug));
+    if (inboundFrom.length < 2) problems.push(`only ${inboundFrom.length} existing article(s) link to it (needs at least 2): ${inboundFrom.map((x) => x.slug).join(", ") || "none"}`);
+
+    // 3) CONSISTENCY: self-canonical, no accidental noindex, present in rss.xml.
+    const html = artHtml(a.slug);
+    if (html) {
+      const canonMatch = html.match(/<link rel="canonical" href="([^"]+)">/);
+      if (!canonMatch || canonMatch[1] !== SITE + url) problems.push(`canonical is "${canonMatch ? canonMatch[1] : "missing"}", expected "${SITE + url}"`);
+      if (/<meta name="robots" content="noindex/.test(html)) problems.push("page has an accidental noindex robots meta tag");
+    } else problems.push("article HTML page was not found in dist/ (build did not write it)");
+    if (!rssText.includes(SITE + url)) problems.push("missing from rss.xml");
+
+    if (problems.length) discoveryErrors.push(`${a.slug}: ${problems.join("; ")}`);
+  }
 }
 
 // articles.json: the KickPulse site reads this file to show the latest Pitchside Notes articles in its blue box.
@@ -955,3 +1055,12 @@ console.log("Built " + allArts.length + " articles (" + frArts.length + " in Fre
 if (seo.errors.length) { console.log("\n=== SEO ERRORS (" + seo.errors.length + ") ==="); seo.errors.forEach((e) => console.log(" ! " + e)); if (process.env.SEO_STRICT === "1") { console.log("SEO_STRICT=1 is set, so the build stops here."); process.exit(1); } }
 if (warn.length) { console.log("\n=== CHECK THESE " + warn.length + " THINGS (the site still built) ==="); warn.forEach((w) => console.log(" - " + w)); }
 else console.log("No problems found.");
+// DISCOVERY GATE: this always stops the build (not just under SEO_STRICT=1). An article Google cannot discover
+// -- missing from the sitemap, orphaned, wrong canonical, missing from the feed -- is a hard publishing defect,
+// not a style warning, so it is never silently allowed through. Every failing article is named individually.
+if (discoveryErrors.length) {
+  console.log("\n=== DISCOVERY ERRORS (" + discoveryErrors.length + ") -- build failed ===");
+  discoveryErrors.forEach((e) => console.log(" ! " + e));
+  console.log("\nFix the article(s) named above (or their links/sitemap/robots.txt causes) and build again.");
+  process.exit(1);
+}
