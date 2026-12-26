@@ -2,7 +2,7 @@
 title: "Tottenham 1-0 Bournemouth: Maddison's Scrappy Winner Ends Spurs' Winless Run on Boxing Day"
 description: "Tottenham ended a four-game winless run with a 1-0 Boxing Day win over Bournemouth, James Maddison scoring the only goal in a tense, dramatic finish."
 date: 2026-12-26
-time: "20:00"
+time: "22:32"
 author: Pitchside Notes Editorial
 lang: en
 category: Match Reports
