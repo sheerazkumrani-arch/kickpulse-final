@@ -176,6 +176,31 @@
       "source": "/vancouver-vs-st-louis-western-conference-final-preview{/}?",
       "destination": "/articles/vancouver-vs-st-louis-western-conference-final-preview/",
       "permanent": true
+    },
+    {
+      "source": "/saudi-pro-league-live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/saudi-pro-league-live-scores/",
+      "permanent": true
+    },
+    {
+      "source": "/premier-league-live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/premier-league-live-scores/",
+      "permanent": true
+    },
+    {
+      "source": "/la-liga-live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/la-liga-live-scores/",
+      "permanent": true
+    },
+    {
+      "source": "/ligue-1-live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/ligue-1-live-scores/",
+      "permanent": true
+    },
+    {
+      "source": "/fa-cup-live-scores{/}?",
+      "destination": "https://kickpulse-football.vercel.app/fa-cup-live-scores/",
+      "permanent": true
     }
   ],
   "trailingSlash": true
