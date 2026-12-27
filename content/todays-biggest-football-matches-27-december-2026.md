@@ -3,6 +3,8 @@ title: "Today's Biggest Football Matches: 27 December 2026"
 description: "Today's biggest football matches: Man United face Nottingham Forest bottom of the table, Chelsea visit promoted Coventry, and Arsenal face Crystal Palace."
 date: 2026-12-27
 time: "10:19"
+daily_preview: true
+matches: Manchester United vs Nottingham Forest @ 2026-12-27T21:30+05:00 @ Old Trafford || Coventry City vs Chelsea @ 2026-12-27T19:00+05:00 @ Coventry Building Society Arena || Crystal Palace vs Arsenal @ 2026-12-28T00:00+05:00 @ Selhurst Park
 author: Pitchside Notes Editorial
 lang: en
 category: Daily Roundup
