@@ -1,0 +1,20 @@
+name: Update Shorts
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch:          # manual "Run workflow" button
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      SHORTS_FILE: static/shorts.json
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update_shorts.py "$SHORTS_FILE"
+      - run: |
+          git config user.name "shorts-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add "$SHORTS_FILE"
+          git diff --cached --quiet || (git commit -m "Add new Shorts" && git push)
