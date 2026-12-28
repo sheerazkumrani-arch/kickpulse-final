@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap entry for the new article — add this <url> block to your main sitemap.xml
+  so search engines can discover and index it quickly, consistent with how other
+  KickPulse Final articles are indexed.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://kickpulse-final.vercel.app/articles/january-transfer-hidden-gems-fernandez-chiakha-dewinter/</loc>
+    <lastmod>2026-12-29T02:36:00+05:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
