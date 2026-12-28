@@ -3,6 +3,7 @@ title: "Today's Biggest Football Matches: 28 December 2026"
 description: "Today's biggest football match: Al Ahly vs Al Ittihad Alexandria, after a dramatic Premier League Boxing Day round."
 date: 2026-12-28
 time: "09:13"
+daily_preview: true
 author: Pitchside Notes Editorial
 lang: en
 category: Daily Roundup
