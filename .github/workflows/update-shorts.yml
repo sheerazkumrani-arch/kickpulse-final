@@ -12,7 +12,7 @@ jobs:
       SHORTS_FILE: static/shorts.json
     steps:
       - uses: actions/checkout@v4
-      - run: python3 update_shorts.py "$SHORTS_FILE"
+      - run: python3 static/update_shorts.py "$SHORTS_FILE"
       - run: |
           git config user.name "shorts-bot"
           git config user.email "actions@users.noreply.github.com"
