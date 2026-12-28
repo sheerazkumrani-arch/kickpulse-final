@@ -12,13 +12,13 @@ image: "/images/todays-matches-28-dec-2026-hero.jpg"
 imageAlt: "Today's biggest football matches 28 December 2026 hero graphic"
 ---
 
-**Quick answer:** With the Premier League's Boxing Day round now finished and every major European league on its winter break, 28 December is a quiet day for top-flight football. The day's one notable top-division fixture is Al Ahly vs Al Ittihad Alexandria in the Egyptian Premier League, kicking off at 18:00 GMT (23:00 PKT) at Cairo International Stadium — second host fourth, with Al Ahly unbeaten in recent form.
+**Quick answer:** With the Premier League's Boxing Day round now finished and every major European league on its winter break, 28 December is a quiet day for top-flight football. The day's one notable top-division fixture is Al Ahly vs Al Ittihad Alexandria in the Egyptian Premier League, kicking off at 18:00 GMT (23:00 PKT) at Al Salam Stadium — second host fourth, five points apart in the table.
 
 ![Hero graphic: today's biggest football match, 28 December 2026](/images/todays-matches-28-dec-2026-hero.jpg)
 
 ## Al Ahly vs Al Ittihad Alexandria — today's headline fixture
 
-Second-placed Al Ahly host fourth-placed Al Ittihad Alexandria in Egyptian Premier League round 13 at Cairo International Stadium, kicking off at 18:00 GMT / 23:00 PKT. Al Ahly have won their last five league matches and go into the game as strong favourites, with pre-match models giving them roughly a 62% chance of victory against Al Ittihad's 9% ([Scoreprob](https://scoreprob.com/football/match/al-ahly-vs-al-ittihad-2026-12-28-1612327)). The two sides last met in the league with Al Ahly winning 2-1 ([Afriksport](https://afriksport.com/en/match/al-ahly-vs-al-ittihad-2026-12-29/)).
+Second-placed Al Ahly host fourth-placed Al Ittihad Alexandria in Egyptian Premier League round 13 at Al Salam Stadium, kicking off at 18:00 GMT / 23:00 PKT. Al Ahly have 27 points from 12 games after a 2-2 draw with Ceramica Cleopatra, but still go into the game as strong favourites, with pre-match models giving them roughly a 62% chance of victory against Al Ittihad's 9% ([Scoreprob](https://scoreprob.com/football/match/al-ahly-vs-al-ittihad-2026-12-28-1612327)). The two sides last met in the league with Al Ahly winning 2-1 ([Afriksport](https://afriksport.com/en/match/al-ahly-vs-al-ittihad-2026-12-29/)).
 
 ## Why today looks so quiet
 
@@ -39,14 +39,6 @@ And for the full story of a dramatic AFC Champions League Elite night, our [Al N
 ## Pitchside Notes analysis
 
 Days like today are a useful reminder of how concentrated the football calendar becomes around the winter break — almost all of Europe's traffic funnels through England for a few days, then goes quiet once that round finishes. Readers looking for drama are better served by catching up on yesterday's results than expecting fireworks from today's single fixture.
-
-## Technical SEO note: why we publish this series daily
-
-We publish a "Today's Biggest Football Matches" roundup every day, including on quiet days like this one, for three reasons:
-
-1. **Freshness signals.** A dated, regularly updated series (new URL each day, consistent template, updated `date`/`time` front matter) gives search engines a reliable crawl pattern and helps the site rank for day-specific and "today" queries, which carry high click-through intent but decay fast.
-2. **Internal linking equity.** Each daily roundup links forward to match reports (like the Al Nassr vs Al Wasl and Man Utd vs Forest reports above) and backward to the previous day's roundup, distributing link equity across the site's match-report content and keeping older reports discoverable instead of orphaned.
-3. **Honest coverage over forced content.** On a quiet day like today, the article says so plainly rather than manufacturing false urgency around a lower-tier fixture — search engines and readers both penalise pages that overstate significance, so accuracy protects long-term trust and rankings more than an inflated headline would.
 
 ## FAQ
 

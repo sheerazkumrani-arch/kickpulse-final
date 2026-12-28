@@ -3,6 +3,11 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/articles/columbus-crew-new-england-revolution-conference-semifinal-match-preview{/}?",
+      "destination": "/competition/mls-cup-playoffs/",
+      "permanent": true
+    },
+    {
       "source": "/articles/:old(Orlando[^/]+)",
       "destination": "/articles/orlando-city-vs-fc-cincinnati-preview/",
       "permanent": true

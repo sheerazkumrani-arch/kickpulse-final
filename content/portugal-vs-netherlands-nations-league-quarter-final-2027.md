@@ -1,8 +1,8 @@
 ---
-seo_title: "Netherlands vs Portugal: Dates, Kick-Off and Life After Ronaldo"
+seo_title: "Netherlands vs Portugal 2027: Dates, Times and Venues"
 title: "Can Portugal Win Without Ronaldo? Netherlands vs Portugal, the Nations League Tie With Everything on It"
 category: Match previews
-description: "Netherlands vs Portugal, Nations League quarter-final: 27 and 30 March 2027, 20:45 CET. Ronaldo has retired, so can Jorge Jesus's holders cope?"
+description: "Netherlands vs Portugal: 27 March in Rotterdam and 30 March 2027 in Porto, 20:45 CET. Kick-off times, venues and life after Ronaldo."
 date: 2026-11-21T21:00:00+05:00
 slug: portugal-vs-netherlands-nations-league-quarter-final-2027
 author: "KickPulse Editorial"
@@ -15,13 +15,14 @@ teams: "Portugal, Netherlands"
 players: "Cristiano Ronaldo"
 managers: "Jorge Jesus, Xavi"
 season: "2026-27"
+updated: "2026-12-29"
 ---
 
 # Can Portugal Win Without Ronaldo? Netherlands vs Portugal, the Nations League Tie With Everything on It
 
 ![Can Portugal win without Ronaldo? Netherlands vs Portugal Nations League quarter-final 2027 banner with four stats: 146 Ronaldo international goals, ten goals conceded each in six league games, 14 v 13 goals scored, and two legs on 27 and 30 March](/images/por-ned-nations-league-qf-2027-hero-banner.jpg)
 
-**Short answer:** Portugal can compete without Cristiano Ronaldo, but the evidence so far is mixed. Ronaldo retired on 5 November, and Jorge Jesus's side now meet Xavi's Netherlands in the Nations League quarter-finals: first leg Saturday 27 March 2027 in the Netherlands, return leg Tuesday 30 March in Portugal, both at 20:45 CET/CEST.
+**Short answer:** Portugal can compete without Cristiano Ronaldo, but the evidence so far is mixed. Ronaldo retired on 5 November, and Jorge Jesus's side now meet Xavi's Netherlands in the Nations League quarter-finals: first leg Saturday 27 March 2027 at De Kuip in Rotterdam, return leg Tuesday 30 March at Estádio do Dragão in Porto, both at 20:45 CET/CEST.
 
 Nobody could have scripted this. Fifteen days after Ronaldo walked away from Portugal following a row with his own coach, the draw in Nyon handed Jesus the one opponent that knows exactly what it feels like to lose a Nations League final to them. Portugal arrive as holders, with a new coach and no Ronaldo. The Netherlands arrive with a new coach and a fresh bruise. Follow the tie live on [KickPulse scores](https://kickpulse-football.vercel.app/).
 
@@ -31,10 +32,12 @@ Nobody could have scripted this. Fifteen days after Ronaldo walked away from Por
 
 | Leg | Date | Kick-off (CET/CEST) | UK | US Eastern | Pakistan |
 |---|---|---|---|---|---|
-| First leg, Netherlands | Sat 27 March | 20:45 | 19:45 | 15:45 | 00:45 (28 Mar) |
-| Second leg, Portugal | Tue 30 March | 20:45 | 19:45 | 14:45 | 23:45 |
+| First leg, Rotterdam (De Kuip) | Sat 27 March | 20:45 | 19:45 | 15:45 | 00:45 (28 Mar) |
+| Second leg, Porto (Dragão) | Tue 30 March | 20:45 | 19:45 | 14:45 | 23:45 |
 
 The winner plays Spain or France in a one-off semi-final on 9 or 10 June, which makes this tie two single matches away from the final.
+
+Porto is familiar ground: it is where Portugal beat the Netherlands 1-0 in the 2019 Nations League final. With the second leg there, a draw in Rotterdam would leave Portugal needing one home win.
 
 ## Portugal after Ronaldo: a team forced to grow up
 
@@ -72,8 +75,6 @@ The squads have changed. What has not changed is the mood: Portugal know how to 
 
 The league phase tells a strange story. Both sides conceded ten goals in six games. The Netherlands scored 14 and Portugal 13. Expect an open first leg, then a second leg where Portugal's home advantage matters. We are not picking a winner yet.
 
-Want more match analysis? Browse [Pitchside Notes](https://kickpulse-final.vercel.app/).
-
 ## Three things to watch
 
 **Portugal's back line.** They conceded in five of six league-phase games, and the Netherlands scored 14.
@@ -93,7 +94,7 @@ Want more match analysis? Browse [Pitchside Notes](https://kickpulse-final.verce
 The first leg is on Saturday 27 March 2027 in the Netherlands, and the second leg on Tuesday 30 March in Portugal, both at 20:45 CET/CEST.
 
 **Where will the matches be played?**
-The first leg is in the Netherlands and the second in Portugal. The stadiums have not been confirmed yet.
+The first leg is at De Kuip in Rotterdam and the second at Estádio do Dragão in Porto.
 
 **Is Ronaldo playing against the Netherlands?**
 No. He retired from international football on 5 November 2026.
