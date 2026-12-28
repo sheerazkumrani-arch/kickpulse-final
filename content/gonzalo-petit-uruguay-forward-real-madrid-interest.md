@@ -6,6 +6,7 @@ time: "20:57"
 author: Pitchside Notes Editorial
 lang: en
 category: Player Feature
+players: "Gonzalo Petit"
 tags: [Gonzalo Petit, Real Betis, Cádiz, Real Madrid, Uruguay, transfer news]
 image: "/images/gonzalo-petit-hero.jpg"
 imageAlt: "Gonzalo Petit profile graphic, Uruguayan forward linked with Real Madrid Castilla"
