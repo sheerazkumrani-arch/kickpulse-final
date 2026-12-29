@@ -4,5 +4,7 @@
 # Pakistan time | Home | Away | Competition | Why watch (one line) | Result
 # Leave Result empty until full time, then write it like 2-1
 # Times from 00:00 to 09:59 count as the night after the date above.
-date: 2026-12-28
-23:00 | Al Ahly | Al Ittihad Alexandria | Egyptian Premier League | Second hosts fourth, and the visitors are unbeaten in five league games. |
+date: 2026-12-29
+00:30 | Hull City | Leeds United | Premier League | Two points apart, and a home win would take Hull above Leeds. |
+00:30 | Tottenham | Brighton | Premier League | Third-placed Brighton arrive after a 4-0 win at Fulham. |
+01:15 | Everton | Manchester City | Premier League | A City win would cut Arsenal's lead to one point. |
