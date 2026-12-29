@@ -27,7 +27,7 @@ module.exports = function regression(OUT, SITE, ROOT, opt) {
   // 1c. (V3 Stage 01) every English article ABOUT a player/manager (name in its URL) needs a full hub section whose first card is a dedicated article.
   const P = (opt && opt.primary) || [];
   for (const [h, f] of [["/topics/players/", "players"], ["/topics/managers/", "managers"]]) { const pg = pages[h]; if (!pg || !P.length) continue;
-    P.filter((a) => a.lang === "en").forEach((a) => (a.primary[f] || []).forEach((n) => { const i = pg.indexOf(`<section class="sec" id="${opt.slug(n)}">`);
+    P.filter((a) => a.lang === "en").forEach((a) => (a.primary[f] || []).forEach((n) => { const i = pg.indexOf(`<section class="kp-person-card" id="${opt.slug(n)}">`);
       if (i < 0) { errors.push(`${h}: ${n} has a dedicated article (${a.slug}) but no section.`); return; }
       const first = (pg.slice(i).match(/href="\/articles\/([^/"]+)\//) || [])[1]; if (first && !P.some((x) => x.slug === first && (x.primary[f] || []).includes(n))) errors.push(`${h}: first card for ${n} is not a dedicated article.`); })); }
   // 2. canonical, hreflang, lang, dir
