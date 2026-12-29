@@ -57,3 +57,6 @@ Yes — United move out of the bottom three, though they remain only one point a
 
 ---
 **Sources:** Sky Sports ([match report](https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611)) · The Independent ([live match coverage](https://www.independent.co.uk/sport/football/manchester-united-nottingham-forest-live-stream-score-premier-league-result-b3108833.html))
+
+
+[Who is Matías Soulé, the Roma winger linked with United?](/articles/who-is-matias-soule/)
