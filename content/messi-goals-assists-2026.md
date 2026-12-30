@@ -10,6 +10,7 @@ players: Lionel Messi, Harry Kane, Kylian Mbappe, Lamine Yamal, Erling Haaland, 
 competition: International friendlies
 imageAlt: Top goal contributions ranking for 2026, Messi second behind Kane
 content_type: analysis
+translation: messi-buts-passes-2026, messi-goles-asistencias-2026
 key_takeaways: Messi had 62 goal contributions in 2026, 41 goals and 21 assists | Only Harry Kane finished above him, with at least 64 | Mbappé, Yamal and Haaland were the closest chasers
 ---
 
