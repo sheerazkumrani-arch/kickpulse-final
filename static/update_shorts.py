@@ -1,5 +1,5 @@
 """Adds new YouTube Shorts to the top of shorts.json. Existing entries are never changed."""
-import json, re, sys, urllib.request
+import json, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -30,6 +30,17 @@ def main(path, xml):
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(new)} new short(s) added")
 
-if __name__ == "__main__":
+def fetch_feed(tries=5, wait=20):
+    """YouTube's feed can fail for a short time, so try a few times before giving up."""
     request = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0"})
-    main(Path(sys.argv[1]), urllib.request.urlopen(request, timeout=30).read())
+    for attempt in range(1, tries + 1):
+        try:
+            return urllib.request.urlopen(request, timeout=30).read()
+        except OSError as error:
+            print(f"Feed attempt {attempt}/{tries} failed: {error}")
+            if attempt == tries:
+                raise
+            time.sleep(wait)
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]), fetch_feed())
