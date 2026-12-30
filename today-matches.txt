@@ -1,10 +1,14 @@
 # TODAY'S BIG MATCHES - edit this file only, then "Commit changes".
 # First line: the date in Pakistan (YYYY-MM-DD).
-# One match per line, parts separated by |
-# Pakistan time | Home | Away | Competition | Why watch (one line) | Result
-# Leave Result empty until full time, then write it like 2-1
+# Today's match:     Pakistan time | Home | Away | Competition | Why watch | Result
+# Yesterday's score: yesterday | Home | Score | Away
 # Times from 00:00 to 09:59 count as the night after the date above.
-date: 2026-12-29
-00:30 | Hull City | Leeds United | Premier League | Two points apart, and a home win would take Hull above Leeds. |
-00:30 | Tottenham | Brighton | Premier League | Third-placed Brighton arrive after a 4-0 win at Fulham. |
-01:15 | Everton | Manchester City | Premier League | A City win would cut Arsenal's lead to one point. |
+date: 2026-12-30
+01:15 | Aston Villa | Liverpool | Premier League | Fifth hosts fourth, with Villa unbeaten in 13 league games. |
+00:30 | Fulham | Arsenal | Premier League | The leaders visit a side fighting near the bottom. |
+00:30 | Manchester United | Sunderland | Premier League | United look to build on their 2-0 win over Nottingham Forest. |
+01:15 | Ipswich Town | Chelsea | Premier League | Bottom club Ipswich face a Chelsea side fresh from a 3-1 win. |
+
+yesterday | Hull City | 0-5 | Leeds United
+yesterday | Everton | 0-0 | Manchester City
+yesterday | Tottenham Hotspur | 1-1 | Brighton

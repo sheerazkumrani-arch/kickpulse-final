@@ -594,7 +594,8 @@ const todayBox = () => {
   const lines = raw.split(/\r?\n/).map((x) => x.trim()).filter((x) => x && !x.startsWith("#"));
   const date = ((lines.find((x) => /^date\s*:/i.test(x)) || "").split(":")[1] || "").trim();
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(date))) { console.log("today-matches.txt: date line is missing or wrong, box not shown."); return ""; }
-  const rows = lines.filter((x) => !/^date\s*:/i.test(x)).map((x) => {
+  const past = lines.filter((x) => /^yesterday\s*\|/i.test(x)).map((x) => x.split("|").map((y) => y.trim())).filter((p) => p[1] && p[2] && p[3]).map(([, h, score, a]) => `<li class="kp-t-past"><span>${esc(h)}</span><strong>${esc(score)}</strong><span>${esc(a)}</span></li>`).join("");
+  const rows = lines.filter((x) => !/^(date\s*:|yesterday\s*\|)/i.test(x)).map((x) => {
     const [time = "", home, away, comp = "", why = "", result = ""] = x.split("|").map((y) => y.trim());
     const t = time.match(/^([01]?\d|2[0-3]):([0-5]\d)$/);
     if (!t || !home || !away) { console.log("today-matches.txt: line skipped: " + x); return ""; }
@@ -603,7 +604,7 @@ const todayBox = () => {
   }).join("");
   if (!rows) return "";
   const nice = new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }).format(new Date(date));
-  return `<section class="kp-today" data-date="${date}" aria-labelledby="kp-today-title"><div class="kp-t-head"><h2 id="kp-today-title">Today's Big Matches</h2><time datetime="${date}">${esc(nice)}</time></div><ul>${rows}</ul><a class="kp-t-more" href="/todays-matches/">Daily match previews →</a></section><script>(function(){var b=document.querySelector('.kp-today');if(b&&new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()-216e5))>b.getAttribute('data-date'))b.querySelector('h2').textContent='Latest Big Matches'})()</script>`;
+  return `<section class="kp-today" data-date="${date}" aria-labelledby="kp-today-title"><div class="kp-t-head"><h2 id="kp-today-title">Today's Big Matches</h2><time datetime="${date}">${esc(nice)}</time></div><ul>${rows}</ul>${past ? `<h3 class="kp-t-sub">Yesterday's Results</h3><ul>${past}</ul>` : ""}<a class="kp-t-more" href="/todays-matches/">Daily match previews →</a></section><script>(function(){var b=document.querySelector('.kp-today');if(b&&new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()-216e5))>b.getAttribute('data-date'))b.querySelector('h2').textContent='Latest Big Matches'})()</script>`;
 };
 const dailyPreviewHub = () => {
   const editions = allArts.filter(a => a.dailyPreview && a.when && a.lang === "en" && !isRedirected(`/articles/${a.slug}/`))
