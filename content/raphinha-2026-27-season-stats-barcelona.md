@@ -117,6 +117,7 @@ Barcelona are second in the Champions League on 15 points, three behind Real Mad
 ## Related reading
 
 - [Lamine Yamal injury: how long is he out, and what does Barcelona lose?](/articles/lamine-yamal-hamstring-injury-barcelona-2026/)
+- [From Anfield to Madrid: the Barcelona wound that won't heal](/articles/anfield-to-madrid-barcelona-wound/)
 
 ## Frequently Asked Questions
 

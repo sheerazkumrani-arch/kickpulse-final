@@ -115,6 +115,7 @@ Earlier on Tuesday, Villarreal beat Sabah 4-2, with Ayoze Pérez scoring twice: 
 ## Related reading
 
 - [Raphinha 2026-27: Barcelona's talisman in numbers](/articles/raphinha-2026-27-season-stats-barcelona/)
+- [From Anfield to Madrid: the Barcelona wound that won't heal](/articles/anfield-to-madrid-barcelona-wound/)
 
 ## Sources
 
