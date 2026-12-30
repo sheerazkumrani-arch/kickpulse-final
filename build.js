@@ -604,7 +604,7 @@ const todayBox = () => {
   }).join("");
   if (!rows) return "";
   const nice = new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }).format(new Date(date));
-  return `<section class="kp-today" data-date="${date}" aria-labelledby="kp-today-title"><div class="kp-t-head"><h2 id="kp-today-title">Today's Big Matches</h2><time datetime="${date}">${esc(nice)}</time></div><ul>${rows}</ul>${past ? `<h3 class="kp-t-sub">Yesterday's Results</h3><ul>${past}</ul>` : ""}<a class="kp-t-more" href="/todays-matches/">Daily match previews →</a></section><script>(function(){var b=document.querySelector('.kp-today');if(b&&new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()-216e5))>b.getAttribute('data-date'))b.querySelector('h2').textContent='Latest Big Matches'})()</script>`;
+  return `<section class="kp-today" data-date="${date}" aria-labelledby="kp-today-title"><div class="kp-t-head"><h2 id="kp-today-title">Today's Big Matches</h2><time datetime="${date}">${esc(nice)}</time></div><div class="kp-t-body${past ? " has-past" : ""}"><ul class="kp-t-list">${rows}</ul>${past ? `<div class="kp-t-results"><h3 class="kp-t-sub">Yesterday's Results</h3><ul>${past}</ul></div>` : ""}</div><a class="kp-t-more" href="/todays-matches/">Daily match previews →</a></section><script>(function(){var b=document.querySelector('.kp-today');if(b&&new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()-216e5))>b.getAttribute('data-date'))b.querySelector('h2').textContent='Latest Big Matches'})()</script>`;
 };
 const dailyPreviewHub = () => {
   const editions = allArts.filter(a => a.dailyPreview && a.when && a.lang === "en" && !isRedirected(`/articles/${a.slug}/`))
