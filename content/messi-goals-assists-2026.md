@@ -31,21 +31,15 @@ Lionel Messi closed 2026 with 62 goal contributions for Inter Miami and Argentin
 
 For Inter Miami: 30 goals, 16 assists in 38 matches — a second straight MLS Golden Boot and third consecutive MVP award. For Argentina: 11 goals, 5 assists in 12 games, mostly from the World Cup, where he had 8 goals and 4 assists as Argentina reached the final before Spain won 1-0 after extra time.
 
-![Lionel Messi World Cup hat-trick against Algeria, 2026](/images/messi-goals-assists-2026-2.jpg)
-
 His hat-trick against Algeria on 16 June — his 200th cap — made him, at 39, the oldest player to score a World Cup hat-trick. Days later his brace against Austria made him the tournament's all-time leading scorer, before Argentina had even reached the knockouts.
 
 ## Why Harry Kane finished ahead of him
 
 Kane's year is measured across a season, not a calendar year: 73 goals and 8 assists in 65 games for Bayern and England between August 2025 and July 2026, winning him the 2026 Ballon d'Or. Within the 2026 calendar year alone his tally is at least 64 — enough to edge past Messi's 62. His case rests on consistency: he scored in 47 of 65 games across seven competitions, then capped the season with a hat-trick in the German Cup final.
 
-![Harry Kane German Cup final hat-trick, 2026](/images/messi-goals-assists-2026-3.jpg)
-
 ## Where Mbappé, Yamal and Haaland rank
 
 Mbappé finished on 60, built on a second straight World Cup Golden Boot: 10 goals, 4 assists in eight matches as France finished fourth, including a record 22nd World Cup goal. His signature moment came on the biggest stage, a brace against Senegal.
-
-![Kylian Mbappe World Cup brace against Senegal, 2026](/images/messi-goals-assists-2026-4.jpg)
 
 Yamal, 19, reached 59 and did what none of the others managed — he won the World Cup, finishing third in the Ballon d'Or voting behind Kane and Mbappé. His best scoring display came in February, a first senior hat-trick against Villarreal.
 
