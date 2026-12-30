@@ -2,6 +2,27 @@
  "_README": "Newest first. To add a Short, add one line at the top of \"shorts\": the id is the last part of the Short's link; articles lists the article file names (without .md).",
  "shorts": [
   {
+   "id": "ZZCTRnFAZyo",
+   "title": "¿Messi o Ronaldo? Goles y asistencias en 2026",
+   "articles": [
+    "messi-goles-asistencias-2026"
+   ]
+  },
+  {
+   "id": "JV_R4O8e-54",
+   "title": "Messi ou Ronaldo ? Buts et passes décisives 2026",
+   "articles": [
+    "messi-buts-passes-2026"
+   ]
+  },
+  {
+   "id": "jtvOEWIYvIQ",
+   "title": "Messi or Ronaldo? Most Goals and Assists in 2026",
+   "articles": [
+    "messi-goals-assists-2026"
+   ]
+  },
+  {
    "id": "xR3v7ZDotB0",
    "title": "Al Nassr vs Al Hilal: How Much Does Ronaldo Matter?",
    "articles": [
