@@ -131,7 +131,7 @@ Matchday 7 is on 19–20 January 2027, and the league phase ends with all 18 gam
 
 These are our assessments based on the current table, not predictions of results.
 
-Follow the [live table and scores](https://kickpulse-football.vercel.app/champions-league-live-scores/), and see our [Champions League Matchday 6 preview](https://kickpulse-final.vercel.app/articles/champions-league-matchday-6-preview-december-2026/) for how this round looked beforehand.
+Follow the [live table and scores](https://kickpulse-football.vercel.app/champions-league-live-scores/), and see our [Champions League Matchday 6 preview](https://kickpulse-final.vercel.app/articles/champions-league-matchday-6-preview-december-2026/) for how this round looked beforehand. Champions League upsets aren't the only small-club story of 2026 — see what happened after Torreense, Belgrano, Thun, Sirius and Aluminij all won major trophies this year, in our review of [small clubs' 2026 miracle seasons](https://kickpulse-final.vercel.app/articles/small-clubs-miracle-season-2026-review/).
 
 ## Frequently Asked Questions
 

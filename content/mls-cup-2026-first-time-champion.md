@@ -71,6 +71,7 @@ The higher seed hosts both Conference Finals. MLS Cup is hosted by the finalist 
 
 - [Who Will Host the 2026 MLS Cup Final? Every Possible Matchup and Stadium Explained](/articles/who-will-host-mls-cup-2026/)
 - [Five Finals, No MLS Cup: Can New England Revolution Finally End Their Championship Heartbreak?](/articles/new-england-revolution-mls-cup-final-history/)
+- [Small Clubs, Miracle Season: What Came Next for Torreense, Belgrano, Thun, Sirius and Aluminij](https://kickpulse-final.vercel.app/articles/small-clubs-miracle-season-2026-review/)
 
 ## Frequently Asked Questions
 

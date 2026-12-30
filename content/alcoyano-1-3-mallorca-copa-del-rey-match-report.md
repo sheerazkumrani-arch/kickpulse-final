@@ -73,7 +73,7 @@ Then, in the **108th minute**, Polish striker **Adam Buksa** found the decisive 
 
 ## Verdict: A Giant-Killer Almost Strikes Again
 
-Alcoyano already own a famous cup scalp, their 2020/21 win over Real Madrid, and for 107 minutes they looked capable of another. In the end, class, fresh legs and nerve carried **Mallorca** through, but the hosts leave El Collao with their heads high. Cup football lives for nights like this one.
+Alcoyano already own a famous cup scalp, their 2020/21 win over Real Madrid, and for 107 minutes they looked capable of another. In the end, class, fresh legs and nerve carried **Mallorca** through, but the hosts leave El Collao with their heads high. Cup football lives for nights like this one. Alcoyano's near-miss sits alongside a wider 2026 pattern of small clubs testing giants — see how [Torreense, Belgrano, Thun, Sirius and Aluminij fared after their own miracle wins](https://kickpulse-final.vercel.app/articles/small-clubs-miracle-season-2026-review/).
 
 ## FAQ: Alcoyano vs Mallorca
 
