@@ -1,4 +1,3 @@
----
 title: "Al Nassr 1-2 Al Wasl: Ten-Man Saudi Champions Stunned Without Ronaldo"
 description: "Al Nassr vs Al Wasl result and match timeline: Serginho and Taremi score, a costly goalkeeper error and a late red card."
 date: 2026-12-27
@@ -9,8 +8,6 @@ category: Match Report
 tags: [Al Nassr, Al Wasl, AFC Champions League Elite, Cristiano Ronaldo, Mehdi Taremi, Serginho]
 image: "/images/al-nassr-al-wasl-result-hero.jpg"
 imageAlt: "Al Nassr 1-2 Al Wasl result hero graphic, AFC Champions League Elite"
----
-
 **Quick answer:** Al Wasl won 2-1 at Al-Awwal Park, ending Al Nassr's five-match winning run and their chance to go top of the West Region. Serginho opened the scoring after a goalkeeper error, Mehdi Taremi doubled the lead, Mohammed Marran pulled one back in stoppage time, and Al Nassr finished with ten men after Salem Al-Najdi's second yellow card.
 
 ![Hero graphic: Al Nassr 1-2 Al Wasl final score, AFC Champions League Elite](/images/al-nassr-al-wasl-result-hero.jpg)
@@ -46,7 +43,6 @@ Substitute Mohammed Marran pulled one back in the third minute of stoppage time,
 Al Nassr finished with 64% possession but only 11 shots (5 on target) to Al Wasl's 11 shots (5 on target) — a reflection of a dominant-but-blunt night. Al Wasl committed 18 fouls to Al Nassr's 8 ([VAVEL live coverage](https://www.vavel.com/en/football/2026/12/27/1285225-al-nassr-vs-al-wasl-live-latest-score-goals-and-afc-champions-league-elite-updates.html)).
 
 | Stat | Al Nassr | Al Wasl |
-|---|---|---|
 | Possession | 64% | 36% |
 | Total shots | 11 | 11 |
 | Shots on target | 5 | 5 |
@@ -60,7 +56,6 @@ Al Nassr's five-match winning run in the competition is over. On 8 December, wit
 Both Al Nassr and Al Wasl now sit on 12 points from 6 matches, but Al Wasl move above Al Nassr into 4th place in the West Region on goal difference (+5 to +4). Al Qadsiah stay top on 14 points, with Al Ain and Al Hilal both on 13 ([Wikipedia: 2026-27 AFC Champions League Elite league stage tables](https://en.wikipedia.org/wiki/Template:2026%E2%80%9327_AFC_Champions_League_Elite_league_stage_tables)).
 
 | Position | Team | Played | Goal difference | Points |
-|---|---|---|---|---|
 | 1 | Al Qadsiah | 6 | +11 | 14 |
 | 2 | Al Ain | 6 | +10 | 13 |
 | 3 | Al Hilal | 6 | +4 | 13 |
@@ -71,24 +66,26 @@ Both Al Nassr and Al Wasl now sit on 12 points from 6 matches, but Al Wasl move 
 
 ## Pitchside Notes analysis
 
-One defeat does not prove Al Nassr cannot win without Ronaldo — they dominated possession and territory for long spells. But a costly individual error, a blunt finish from open play, and a second yellow card in the closing stages summed up a night where small margins went against a weakened side. Coach Ange Postecoglou now turns attention to protecting his remaining fit players before January's derby with Al Hilal, with Al Nassr's continental progress no longer in their own hands.
+One defeat does not prove Al Nassr cannot win without Ronaldo — they dominated possession and territory for long spells. But a costly individual error, a blunt finish from open play, and a second yellow card in the closing stages summed up a night where small margins went against a weakened side. Coach Ange Postecoglou now turns attention to protecting his remaining fit players before [January's derby with Al Hilal](/articles/al-nassr-al-hilal-1-january-2027/), with Al Nassr's continental progress no longer in their own hands.
 
 ## FAQ
 
 ### What was the Al Nassr vs Al Wasl score?
+
 Al Wasl won 2-1.
 
 ### Did Ronaldo play?
+
 No, he was out injured from the Saudi Super Cup final.
 
 ### Who scored for Al Wasl?
+
 Serginho (18', after a goalkeeping error) and Mehdi Taremi (66', assisted by Nicolás Giménez).
 
 ### Who scored for Al Nassr?
+
 Substitute Mohammed Marran, in the third minute of stoppage time (90+3'), assisted by Yassine Sallem.
 
 ### Who was sent off?
-Salem Al-Najdi, for Al Nassr, for a second yellow card in the 88th minute.
 
----
-**Sources:** VAVEL ([live match commentary and full-time stats](https://www.vavel.com/en/football/2026/12/27/1285225-al-nassr-vs-al-wasl-live-latest-score-goals-and-afc-champions-league-elite-updates.html)) · Goal ([goalkeeper error report](https://www.goal.com/en-za/news/video-al-nassr-goalkeeper-marks-return-after-417-days-out-with-costly-blunder-against-al-wasl/bltdac22c7875de64dd)) · Wikipedia ([updated West Region standings](https://en.wikipedia.org/wiki/Template:2026%E2%80%9327_AFC_Champions_League_Elite_league_stage_tables))
+Salem Al-Najdi, for Al Nassr, for a second yellow card in the 88th minute.

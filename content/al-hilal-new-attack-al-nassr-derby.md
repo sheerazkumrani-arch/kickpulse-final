@@ -1,4 +1,3 @@
----
 title: "Al Hilal's New Attack: Watkins, Martinelli and Summerville's Derby Test"
 description: "Can Watkins, Martinelli and Summerville break Al Nassr? A look at Al Hilal's new attack before the Riyadh derby."
 seo_title: "Al Hilal's New Attack: Watkins, Martinelli and Summerville's Derby Test"
@@ -12,8 +11,6 @@ tags: [Al Hilal, Al Nassr, Ollie Watkins, Gabriel Martinelli, Crysencio Summervi
 image: "/images/al-hilal-attack-hero.jpg"
 imageAlt: "Al Hilal's new attack graphic: Watkins, Martinelli and Summerville ahead of the Riyadh derby"
 slug: al-hilal-new-attack-al-nassr-derby
----
-
 ## Why This Derby Is a Test for Al Hilal's Attack
 
 **Quick answer:** Al Nassr host Al Hilal in the Riyadh derby on Friday, 1 January 2027, at Al Awwal Park. Kick-off is 19:30 Riyadh time, which is 21:30 in Pakistan, 22:00 in India and 16:30 in the UK. Al Hilal lead the Saudi Pro League on 43 points, three ahead of Al Nassr. Watkins (11 league goals) and Martinelli (9) lead their attack.
@@ -100,7 +97,7 @@ For Al Hilal's front three, that points to three openings. Martinelli can run at
 
 Last season Al Hilal won 3-1 in January 2026 ([Riyadh derby record](https://en.wikipedia.org/wiki/Riyadh_derby)), and the May meeting finished 1-1 ([World Soccer Talk](https://worldsoccertalk.com/news/cristiano-ronaldo-faces-potential-blow-in-afc-champions-league-two-and-spl-title-race-as-marcelo-brozovic-suffers-injury/)). Al Nassr went on to win the league.
 
-This season Al Hilal also have the edge in clean sheets, nine to six ([Goal](https://www.goal.com/en/news/verdict-reached-on-inzaghi-s-availability-for-al-nassr-showdown/blt7568f9c646acc177)). A derby in the first half of the season will not decide the title, but it can change the mood of the race.
+This season Al Hilal also have the edge in clean sheets, nine to six ([Goal](https://www.goal.com/en/news/verdict-reached-on-inzaghi-s-availability-for-al-nassr-showdown/blt7568f9c646acc177)). A derby in the first half of the season will not decide the title, but it can change the mood of the race. For the full head-to-head history, the points-table maths and our prediction, see our [Al Nassr vs Al Hilal derby preview](/articles/al-nassr-al-hilal-1-january-2027/).
 
 ## Three Battles That Could Decide the Derby
 
@@ -115,28 +112,33 @@ Al Hilal's new attack is producing: 23 league goals from three players is hard t
 ## FAQs
 
 ### When is the Al Hilal vs Al Nassr Riyadh derby?
+
 Friday, 1 January 2027, at Al Awwal Park, in round 17 of the Saudi Pro League. Al Nassr are the home side.
 
 ### What time is Al Nassr vs Al Hilal in Pakistan and India?
+
 Kick-off is 21:30 in Pakistan and 22:00 in India, which is 19:30 in Riyadh.
 
 ### Is Cristiano Ronaldo playing against Al Hilal?
+
 His place had not been officially confirmed at the time of writing. He missed the Al Wasl match, and reports differ on whether he is injured.
 
 ### How many career goals does Cristiano Ronaldo have?
+
 992 after the Saudi Super Cup final on 23 December 2026, or 991 by Opta's count.
 
 ### Who is Al Hilal's top scorer this season?
+
 Ollie Watkins, with 11 Saudi Pro League goals in 13 appearances. Gabriel Martinelli is next of the new forwards with 9.
 
 ### How many goals has Martinelli scored for Al Hilal?
+
 He has 9 league goals in 11 appearances, according to ESPN.
 
 ### Why are some Al Hilal fans unhappy with Simone Inzaghi?
+
 Some supporters feel the football does not match the quality of the squad. The 3-1 defeat to Al-Shamal and the 2-2 draw with Al Kholood added to the criticism.
 
 ### Will Simone Inzaghi be available for the derby?
-Reports say he has passed medical checks after emergency surgery and is expected back for the final training session before the match.
 
----
-**Sources:** ESPN, AFC, Yahoo Sports, Star News, ysscores, Goal, Jadwal Live, Yardbarker, The Union Star, World Soccer Talk, Wikipedia
+Reports say he has passed medical checks after emergency surgery and is expected back for the final training session before the match.
