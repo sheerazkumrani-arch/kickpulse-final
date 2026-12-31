@@ -55,7 +55,7 @@ Worth being precise here: in April 2026, Yamal tore the hamstring in his **left*
 
 The Copa del Rey round of 32 draw was scheduled for 4 December; reports beforehand pointed to a strong chance of a lower-division side such as Reus, Arosa, or Real Ávila. We're not naming one since it wasn't confirmed at the time of writing.
 
-Barcelona's earliest realistic return point is the league game at Espanyol, reported for 3 January 2027 — stated only as the earliest possibility, not a promise.
+Barcelona's earliest realistic return point is the league game at Espanyol, reported for 3 January 2027 — stated only as the earliest possibility, not a promise. See our full [Espanyol vs Barcelona derby preview and prediction](/articles/espanyol-vs-barcelona-catalan-derby-prediction-2027/) for the confirmed kick-off details.
 
 ## How good has his 2026-27 season been?
 

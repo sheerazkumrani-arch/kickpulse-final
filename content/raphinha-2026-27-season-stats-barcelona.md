@@ -112,7 +112,7 @@ It's too early to say. The 2027 award depends on the whole season, the Champions
 
 ## What's Next for Raphinha and Barcelona?
 
-Barcelona are second in the Champions League on 15 points, three behind Real Madrid, and finish the league phase against Como at home, according to the AP. In La Liga they lead, having scored 62 goals in 16 games, according to ESPN.
+Barcelona are second in the Champions League on 15 points, three behind Real Madrid, and finish the league phase against Como at home, according to the AP. In La Liga they lead, having scored 62 goals in 16 games, according to ESPN. Their next league assignment is the Catalan derby at Espanyol on 2 January 2027, Barcelona's first match of the new year — read our [derby preview and prediction](/articles/espanyol-vs-barcelona-catalan-derby-prediction-2027/) for the full build-up.
 
 ## Related reading
 
